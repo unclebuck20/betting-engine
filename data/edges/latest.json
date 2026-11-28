@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built_at": "2026-11-28T22:01:21.984839+00:00",
+  "built_at": "2026-11-28T23:01:55.881835+00:00",
   "nfl_history_games": 5599,
   "cfb_history_games": 3730,
-  "games": 42
+  "games": 44
  },
  "games": [
   {
@@ -692,30 +692,30 @@
    "league": "cfb",
    "id": "fc256824e407a09580ec73661749dc2e",
    "matchup": "Boise State Broncos @ Colorado State Rams",
-   "kickoff_pt": "Sat Nov 28 3:00 PM PST",
+   "kickoff_pt": "Sat Nov 28 3:05 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -21.0,
+   "fair_home_margin": -21.4,
    "best": [
     {
      "book": "lowvig",
      "side": "home",
      "home_line": 21.0,
      "price": 102,
-     "ev": 0.0019
+     "ev": -0.0135
+    },
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": 21.5,
+     "price": -105,
+     "ev": -0.0222
     },
     {
      "book": "pinnacle",
      "side": "home",
      "home_line": 21.5,
-     "price": -106,
-     "ev": -0.0101
-    },
-    {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": 21.0,
-     "price": -101,
-     "ev": -0.0126
+     "price": -105,
+     "ev": -0.0254
     }
    ]
   },
@@ -745,8 +745,8 @@
      "book": "pinnacle",
      "side": "home",
      "home_line": -5.5,
-     "price": -108,
-     "ev": -0.0212
+     "price": -109,
+     "ev": -0.0255
     }
    ]
   },
@@ -756,28 +756,28 @@
    "matchup": "San Diego State Aztecs @ Washington State Cougars",
    "kickoff_pt": "Sat Nov 28 3:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 4.4,
+   "fair_home_margin": 4.3,
    "best": [
     {
      "book": "lowvig",
      "side": "home",
      "home_line": -3.0,
-     "price": -114,
-     "ev": 0.0065
-    },
-    {
-     "book": "betrivers",
-     "side": "home",
-     "home_line": -3.0,
-     "price": -115,
-     "ev": 0.0028
+     "price": -108,
+     "ev": 0.0225
     },
     {
      "book": "betonlineag",
      "side": "home",
      "home_line": -3.0,
-     "price": -118,
-     "ev": -0.008
+     "price": -112,
+     "ev": 0.0065
+    },
+    {
+     "book": "betmgm",
+     "side": "home",
+     "home_line": -3.0,
+     "price": -115,
+     "ev": -0.0048
     }
    ]
   },
@@ -790,13 +790,6 @@
    "fair_home_margin": 24.6,
    "best": [
     {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": -23.5,
-     "price": -106,
-     "ev": 0.0035
-    },
-    {
      "book": "pinnacle",
      "side": "home",
      "home_line": -23.5,
@@ -804,11 +797,18 @@
      "ev": -0.0099
     },
     {
-     "book": "betonlineag",
+     "book": "betmgm",
      "side": "home",
      "home_line": -23.5,
      "price": -110,
      "ev": -0.0142
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -23.5,
+     "price": -111,
+     "ev": -0.0184
     }
    ]
   },
@@ -849,28 +849,28 @@
    "matchup": "Auburn Tigers @ Alabama Crimson Tide",
    "kickoff_pt": "Sat Nov 28 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 15.4,
+   "fair_home_margin": 13.9,
    "best": [
     {
      "book": "hardrockbet",
      "side": "away",
      "home_line": -14.5,
-     "price": -110,
-     "ev": -0.0214
+     "price": -120,
+     "ev": -0.0136
     },
     {
      "book": "lowvig",
-     "side": "away",
-     "home_line": -14.0,
-     "price": -102,
-     "ev": -0.0231
+     "side": "home",
+     "home_line": -13.5,
+     "price": -108,
+     "ev": -0.0248
     },
     {
      "book": "pinnacle",
-     "side": "home",
-     "home_line": -14.0,
-     "price": -109,
-     "ev": -0.0265
+     "side": "away",
+     "home_line": -13.5,
+     "price": -103,
+     "ev": -0.0271
     }
    ]
   },
@@ -911,28 +911,28 @@
    "matchup": "Washington Huskies @ Oregon Ducks",
    "kickoff_pt": "Sat Nov 28 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 13.9,
+   "fair_home_margin": 14.0,
    "best": [
-    {
-     "book": "hardrockbet",
-     "side": "home",
-     "home_line": -13.5,
-     "price": -105,
-     "ev": -0.0114
-    },
     {
      "book": "lowvig",
      "side": "away",
      "home_line": -13.5,
      "price": -101,
-     "ev": -0.0176
+     "ev": -0.0217
     },
     {
-     "book": "betmgm",
-     "side": "away",
-     "home_line": -14.0,
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -13.0,
      "price": -112,
-     "ev": -0.0212
+     "ev": -0.0231
+    },
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -13.5,
+     "price": -102,
+     "ev": -0.0264
     }
    ]
   },
@@ -942,28 +942,28 @@
    "matchup": "Arizona State Sun Devils @ Arizona Wildcats",
    "kickoff_pt": "Sat Nov 28 6:00 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 9.6,
+   "fair_home_margin": 9.8,
    "best": [
-    {
-     "book": "betrivers",
-     "side": "home",
-     "home_line": -8.5,
-     "price": -109,
-     "ev": 0.0
-    },
-    {
-     "book": "hardrockbet",
-     "side": "home",
-     "home_line": -8.5,
-     "price": -110,
-     "ev": -0.0043
-    },
     {
      "book": "espnbet",
      "side": "home",
      "home_line": -8.5,
      "price": -115,
-     "ev": -0.0249
+     "ev": -0.0216
+    },
+    {
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -8.5,
+     "price": -115,
+     "ev": -0.0216
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": -9.5,
+     "price": -110,
+     "ev": -0.0224
     }
    ]
   },
@@ -983,18 +983,18 @@
      "ev": 0.0081
     },
     {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": -4.5,
-     "price": -106,
-     "ev": 0.0035
-    },
-    {
      "book": "fanduel",
      "side": "away",
      "home_line": -4.5,
      "price": -108,
      "ev": -0.0056
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -4.0,
+     "price": -101,
+     "ev": -0.0095
     }
    ]
   },
@@ -1035,28 +1035,28 @@
    "matchup": "Texas State Bobcats @ Utah State Aggies",
    "kickoff_pt": "Sat Nov 28 6:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -8.0,
+   "fair_home_margin": -8.2,
    "best": [
+    {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": 7.5,
+     "price": 112,
+     "ev": -0.0047
+    },
     {
      "book": "espnbet",
      "side": "home",
      "home_line": 7.5,
      "price": -115,
-     "ev": 0.0046
+     "ev": -0.0081
     },
     {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": 7.5,
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": 6.5,
      "price": -120,
-     "ev": -0.0149
-    },
-    {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": 7.5,
-     "price": -120,
-     "ev": -0.0149
+     "ev": -0.0222
     }
    ]
   },
@@ -1069,11 +1069,18 @@
    "fair_home_margin": 0.7,
    "best": [
     {
-     "book": "betonlineag",
+     "book": "espnbet",
+     "side": "home",
+     "home_line": -1.5,
+     "price": 100,
+     "ev": -0.003
+    },
+    {
+     "book": "lowvig",
      "side": "home",
      "home_line": 0.0,
-     "price": -110,
-     "ev": -0.0135
+     "price": -111,
+     "ev": -0.0178
     },
     {
      "book": "betrivers",
@@ -1081,13 +1088,6 @@
      "home_line": -2.0,
      "price": -108,
      "ev": -0.0211
-    },
-    {
-     "book": "pinnacle",
-     "side": "away",
-     "home_line": -1.5,
-     "price": -106,
-     "ev": -0.0254
     }
    ]
   },
@@ -1124,6 +1124,37 @@
   },
   {
    "league": "cfb",
+   "id": "b1917ee07022b77bfd3b3d8be9123f28",
+   "matchup": "Jacksonville State Gamecocks @ Liberty Flames",
+   "kickoff_pt": "Fri Dec 4 3:00 PM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": 13.2,
+   "best": [
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -12.5,
+     "price": -106,
+     "ev": -0.0269
+    },
+    {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -12.5,
+     "price": -106,
+     "ev": -0.0297
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": -12.5,
+     "price": -110,
+     "ev": -0.0441
+    }
+   ]
+  },
+  {
+   "league": "cfb",
    "id": "948338a4774b4264af4f2c4b4d603099",
    "matchup": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
    "kickoff_pt": "Fri Dec 4 4:00 PM PST",
@@ -1132,6 +1163,13 @@
    "best": [
     {
      "book": "fanduel",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -110,
+     "ev": -0.0413
+    },
+    {
+     "book": "draftkings",
      "side": "home",
      "home_line": -3.5,
      "price": -110,
@@ -1200,11 +1238,11 @@
      "ev": -0.0004
     },
     {
-     "book": "betmgm",
+     "book": "betrivers",
      "side": "home",
      "home_line": -2.5,
-     "price": -112,
-     "ev": -0.0089
+     "price": -114,
+     "ev": -0.0171
     }
    ]
   },
@@ -1248,6 +1286,13 @@
    "fair_home_margin": 2.7,
    "best": [
     {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -120,
+     "ev": 0.017
+    },
+    {
      "book": "draftkings",
      "side": "home",
      "home_line": -2.5,
@@ -1256,13 +1301,6 @@
     },
     {
      "book": "betmgm",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -115,
-     "ev": -0.0211
-    },
-    {
-     "book": "espnbet",
      "side": "home",
      "home_line": -2.5,
      "price": -115,
@@ -1275,29 +1313,53 @@
    "id": "10779f897a0eba5e7c3d5805ba179cdf",
    "matchup": "Texas Longhorns @ Georgia Bulldogs",
    "kickoff_pt": "Sat Dec 5 1:00 PM PST",
-   "fair_source": "consensus",
-   "fair_home_margin": 6.875,
+   "fair_source": "sharp",
+   "fair_home_margin": 6.85,
    "best": [
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -7.5,
+     "price": -110,
+     "ev": -0.0022
+    },
     {
      "book": "betmgm",
      "side": "home",
      "home_line": -7.0,
      "price": -112,
-     "ev": -0.0186
+     "ev": -0.0248
     },
     {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -7.5,
-     "price": -115,
-     "ev": -0.0287
-    },
-    {
-     "book": "draftkings",
+     "book": "lowvig",
      "side": "home",
      "home_line": -7.5,
-     "price": 100,
-     "ev": -0.0391
+     "price": 104,
+     "ev": -0.0263
+    }
+   ]
+  },
+  {
+   "league": "cfb",
+   "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
+   "matchup": "Navy Midshipmen @ Army Black Knights",
+   "kickoff_pt": "Sat Dec 12 12:00 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": -0.5,
+   "best": [
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": 1.5,
+     "price": -116,
+     "ev": -0.0431
+    },
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 1.5,
+     "price": -104,
+     "ev": -0.0465
     }
    ]
   }
