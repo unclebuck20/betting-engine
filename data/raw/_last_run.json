@@ -1,10 +1,10 @@
 {
- "run_at": "2026-11-28T21:00:33.418580+00:00",
+ "run_at": "2026-11-28T22:00:36.334064+00:00",
  "sources": {
   "odds": {
-   "credits_left_before": 176,
+   "credits_left_before": 175,
    "cfb": {
-    "events": 48,
+    "events": 44,
     "books_seen": [
      "betmgm",
      "betonlineag",
@@ -17,10 +17,10 @@
      "lowvig",
      "pinnacle"
     ],
-    "events_with_pinnacle": 29,
+    "events_with_pinnacle": 24,
     "cost": "1"
    },
-   "credits_left_after": 175
+   "credits_left_after": 174
   },
   "nflverse_games": {
    "rows_total": 7548,
@@ -31,21 +31,15 @@
   "injuries_nfl": {
    "rows": 800,
    "teams": 32,
-   "newest": "2026-11-28T19:19Z"
+   "newest": "2026-11-28T21:50Z"
   },
   "injuries_cfb": {
    "rows": 3,
    "teams": 3,
    "newest": "2022-11-26T22:30Z"
-  },
-  "cfbd": {
-   "week": 13,
-   "season_type": "regular",
-   "games": 104,
-   "fbs_games": 69,
-   "games_with_lines": 78,
-   "calls": 3
   }
  },
- "failed_sources": []
+ "failed_sources": [
+  "fetch_cfbd"
+ ]
 }
