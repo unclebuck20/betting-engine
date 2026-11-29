@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-29T21:00:43.250378+00:00",
-  "previous_pull": "2026-11-29T20:47:45.237381+00:00",
-  "matched_absences": 44
+  "injury_pull": "2026-11-29T22:00:41.483852+00:00",
+  "previous_pull": "2026-11-29T21:00:43.250378+00:00",
+  "matched_absences": 47
  },
  "teams": {
   "ATL": {
@@ -89,9 +89,17 @@
    "new_absences": []
   },
   "CIN": {
-   "adj_points": 0.5,
+   "adj_points": 1.5,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-29T21:33Z",
+     "note": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of the contest, according"
+    },
     {
      "player": "Tee Higgins",
      "pos": "WR",
@@ -101,8 +109,17 @@
      "note": "Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-29T21:33Z",
+     "note": "Bengals coach Zac Taylor noted following Sunday's 19-9 win over the Saints that Burrow is dealing with some ankle soreness in the wake of the contest, according"
+    }
+   ]
   },
   "CLE": {
    "adj_points": 0.24,
@@ -193,8 +210,8 @@
      "pos": "G",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-11-29T20:38Z",
-     "note": "questionable"
+     "updated": "2026-11-29T20:43Z",
+     "note": "Ingram (shoulder) has been ruled out for the rest of Sunday's game against the Ravens."
     },
     {
      "player": "Jake Hansen",
@@ -233,15 +250,15 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-11-29T20:49Z",
-     "note": "Strange is being evaluated for a concussion during Sunday's game against the Titans."
+     "updated": "2026-11-29T21:02Z",
+     "note": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LAC": {
-   "adj_points": 5.0,
+   "adj_points": 5.12,
    "qb_out": true,
    "absences": [
     {
@@ -275,10 +292,27 @@
      "points": 0.25,
      "updated": "2026-11-29T19:37Z",
      "note": "inactive"
+    },
+    {
+     "player": "Travis Burke",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T21:46Z",
+     "note": "Burke (head) is questionable to return to Sunday's game against the Patriots."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Travis Burke",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T21:46Z",
+     "note": "Burke (head) is questionable to return to Sunday's game against the Patriots."
+    }
+   ]
   },
   "LA": {
    "adj_points": 0.42,
@@ -305,14 +339,14 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.62,
+   "adj_points": 0.24,
    "qb_out": false,
    "absences": [
     {
      "player": "Malik Washington",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
+     "status": "Questionable",
+     "points": 0.12,
      "updated": "2026-11-29T20:19Z",
      "note": "Washington (knee) won't return to Sunday's game against the Jets."
     },
@@ -325,7 +359,7 @@
      "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "MIN": {
@@ -391,6 +425,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "NYJ": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "David Bailey",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T21:42Z",
+     "note": "Head coach Aaron Glenn told reporters after Sunday's 23-12 win over the Dolphins that Bailey will undergo an MRI on his knee, Brian Costello of the New York Pos"
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "David Bailey",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T21:42Z",
+     "note": "Head coach Aaron Glenn told reporters after Sunday's 23-12 win over the Dolphins that Bailey will undergo an MRI on his knee, Brian Costello of the New York Pos"
+    }
+   ]
   },
   "PHI": {
    "adj_points": 0.35,
