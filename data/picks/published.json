@@ -34164,7 +34164,7 @@
   ],
   "odds_pulled_at": "2026-11-22T23:30:30.644114+00:00",
   "published_at": "2026-11-22T23:30:36.958488+00:00",
-  "status": "moved",
+  "status": "started",
   "history": [
    [
     "2026-11-22T23:30:36.958488+00:00",
@@ -34294,7 +34294,7 @@
   ],
   "odds_pulled_at": "2026-11-22T23:30:30.644114+00:00",
   "published_at": "2026-11-22T23:30:36.958488+00:00",
-  "status": "moved",
+  "status": "started",
   "history": [
    [
     "2026-11-22T23:30:36.958488+00:00",
@@ -34408,7 +34408,7 @@
   "held": false,
   "odds_pulled_at": "2026-11-22T23:30:30.644114+00:00",
   "published_at": "2026-11-22T23:30:36.958488+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-11-22T23:30:36.958488+00:00",
@@ -34646,7 +34646,7 @@
   "held": false,
   "odds_pulled_at": "2026-11-23T00:30:30.448285+00:00",
   "published_at": "2026-11-23T00:30:37.427796+00:00",
-  "status": "moved",
+  "status": "started",
   "history": [
    [
     "2026-11-23T00:30:37.427796+00:00",
@@ -35111,7 +35111,7 @@
   "held": false,
   "odds_pulled_at": "2026-11-25T23:00:36.500105+00:00",
   "published_at": "2026-11-25T23:00:54.741868+00:00",
-  "status": "moved",
+  "status": "started",
   "history": [
    [
     "2026-11-25T23:00:54.741868+00:00",
@@ -36079,7 +36079,7 @@
   "flags": [],
   "odds_pulled_at": "2026-11-29T17:00:37.095554+00:00",
   "published_at": "2026-11-29T17:00:54.720465+00:00",
-  "status": "live",
+  "status": "started",
   "history": [
    [
     "2026-11-29T17:00:54.720465+00:00",
@@ -36107,6 +36107,147 @@
    "book": "draftkings",
    "why": "Pinnacle's fair total is 47.5; DraftKings has Under 47.5 (-110). Our model projects 43.6 points from both offenses' efficiency and pace.",
    "flags": []
+  }
+ },
+ "c94419ba8fb818fc36a5b21b526aab75|Under": {
+  "id": "c94419ba8fb818fc36a5b21b526aab75",
+  "pick_key": "c94419ba8fb818fc36a5b21b526aab75|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "DET passing vs ATL pass D: +0.09 EPA/play vs average",
+   "ATL passing vs DET pass D: -0.07 EPA/play vs average"
+  ],
+  "matchup": "Detroit Lions @ Atlanta Falcons",
+  "kickoff_utc": "2026-12-06T18:00:00Z",
+  "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 51.5,
+  "price": -110,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306115&selectionId=7017917",
+  "fair_line": 51.0,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 6.91,
+  "units": 0.5,
+  "price_floor": 50.0,
+  "floor_text": "Good to under 50 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 51.2,
+  "model_home_margin": 47.0,
+  "model_weight": 0.261,
+  "hours_to_kick": 168.0,
+  "signals": [],
+  "why": "The market average's fair total is 51; FanDuel has Under 51.5 (-110). Our model projects 47.0 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-11-29T17:00:37.095554+00:00",
+  "published_at": "2026-11-29T18:00:52.459278+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-11-29T18:00:52.459278+00:00",
+    51.5,
+    -110,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 51.5,
+   "price": -110,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306115&selectionId=7017917",
+   "ev_pct": 6.91,
+   "confidence": 56.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 6.91,
+   "confidence": 56.0,
+   "line": 51.5,
+   "price": -110,
+   "book": "fanduel",
+   "why": "The market average's fair total is 51; FanDuel has Under 51.5 (-110). Our model projects 47.0 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "0236f9aa68d65ea03bd1ca025b749c20|Under": {
+  "id": "0236f9aa68d65ea03bd1ca025b749c20",
+  "pick_key": "0236f9aa68d65ea03bd1ca025b749c20|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "Jacksonville Jaguars @ Chicago Bears",
+  "kickoff_utc": "2026-12-06T18:00:00Z",
+  "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 50.5,
+  "price": -110,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306105&selectionId=7017917",
+  "fair_line": 51.0,
+  "open_line": null,
+  "confidence": 55.8,
+  "ev_pct": 6.46,
+  "units": 0.5,
+  "price_floor": 49.5,
+  "floor_text": "Good to under 49.5 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 50.8,
+  "model_home_margin": 45.7,
+  "model_weight": 0.304,
+  "hours_to_kick": 168.0,
+  "signals": [],
+  "why": "The market average's fair total is 51; FanDuel has Under 50.5 (-110). Our model projects 45.7 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-11-29T17:00:37.095554+00:00",
+  "published_at": "2026-11-29T18:00:52.459278+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-11-29T18:00:52.459278+00:00",
+    50.5,
+    -110,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 50.5,
+   "price": -110,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306105&selectionId=7017917",
+   "ev_pct": 6.46,
+   "confidence": 55.8
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 6.46,
+   "confidence": 55.8,
+   "line": 50.5,
+   "price": -110,
+   "book": "fanduel",
+   "why": "The market average's fair total is 51; FanDuel has Under 50.5 (-110). Our model projects 45.7 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
   }
  }
 }
