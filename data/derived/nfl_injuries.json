@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-29T18:00:30.632231+00:00",
-  "previous_pull": "2026-11-29T17:00:37.095554+00:00",
-  "matched_absences": 38
+  "injury_pull": "2026-11-29T19:00:46.093809+00:00",
+  "previous_pull": "2026-11-29T18:00:30.632231+00:00",
+  "matched_absences": 40
  },
  "teams": {
   "ATL": {
@@ -169,7 +169,7 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.4,
+   "adj_points": 0.52,
    "qb_out": false,
    "absences": [
     {
@@ -179,10 +179,27 @@
      "points": 0.4,
      "updated": "2026-11-29T16:37Z",
      "note": "inactive"
+    },
+    {
+     "player": "Will Anderson Jr.",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T18:40Z",
+     "note": "Anderson (eye) is questionable to return to Sunday's game against the Ravens."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Will Anderson Jr.",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T18:40Z",
+     "note": "Anderson (eye) is questionable to return to Sunday's game against the Ravens."
+    }
+   ]
   },
   "JAX": {
    "adj_points": 0.5,
@@ -271,6 +288,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "MIA": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Malik Washington",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T18:37Z",
+     "note": "Washington sustained a knee injury during Sunday's game against the Jets."
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Malik Washington",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T18:37Z",
+     "note": "Washington sustained a knee injury during Sunday's game against the Jets."
+    }
+   ]
   },
   "MIN": {
    "adj_points": 0.75,
