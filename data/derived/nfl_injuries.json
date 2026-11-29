@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-29T19:30:27.824078+00:00",
-  "previous_pull": "2026-11-29T19:00:46.093809+00:00",
-  "matched_absences": 41
+  "injury_pull": "2026-11-29T20:30:40.845583+00:00",
+  "previous_pull": "2026-11-29T19:30:27.824078+00:00",
+  "matched_absences": 42
  },
  "teams": {
   "ATL": {
@@ -33,7 +33,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.3,
+   "adj_points": 0.36,
    "qb_out": false,
    "absences": [
     {
@@ -43,10 +43,27 @@
      "points": 0.3,
      "updated": "2026-11-29T16:32Z",
      "note": "inactive"
+    },
+    {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-11-29T20:17Z",
+     "note": "Green has been diagnosed with a stinger and is being evaluated for a possible question. He is questionable to return to Sunday's game against the Texans."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-11-29T20:17Z",
+     "note": "Green has been diagnosed with a stinger and is being evaluated for a possible question. He is questionable to return to Sunday's game against the Texans."
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.25,
@@ -185,29 +202,20 @@
      "pos": "DE",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-11-29T18:40Z",
-     "note": "Anderson (eye) is questionable to return to Sunday's game against the Ravens."
+     "updated": "2026-11-29T19:39Z",
+     "note": "Anderson (eye) has been ruled out for the rest of Sunday's game against the Ravens."
     },
     {
      "player": "Jake Hansen",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-11-29T19:02Z",
-     "note": "Hansen (back) is questionable to return to Sunday's game against the Ravens."
+     "updated": "2026-11-29T19:43Z",
+     "note": "Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens."
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": [
-    {
-     "player": "Jake Hansen",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-29T19:02Z",
-     "note": "Hansen (back) is questionable to return to Sunday's game against the Ravens."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "JAX": {
    "adj_points": 0.5,
@@ -226,7 +234,7 @@
    "new_absences": []
   },
   "LAC": {
-   "adj_points": 4.64,
+   "adj_points": 5.0,
    "qb_out": true,
    "absences": [
     {
@@ -234,43 +242,35 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-11-27T22:24Z",
-     "note": "Herbert (concussion) has been ruled out for Sunday's game against the Patriots."
+     "updated": "2026-11-29T19:37Z",
+     "note": "inactive"
+    },
+    {
+     "player": "Tarheeb Still",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-11-29T19:50Z",
+     "note": "Still (ankle) is inactive for Sunday's game against the Patriots."
+    },
+    {
+     "player": "Akheem Mesidor",
+     "pos": "LB",
+     "status": "Out",
+     "points": 0.25,
+     "updated": "2026-11-29T19:54Z",
+     "note": "Mesidor (ankle) is inactive for Sunday's game against the Patriots."
     },
     {
      "player": "Daiyan Henley",
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-11-28T01:08Z",
-     "note": "Henley (knee) is listed as out for Sunday's game versus New England, Omar Navarro of the Chargers' official site reports."
-    },
-    {
-     "player": "Akheem Mesidor",
-     "pos": "LB",
-     "status": "Doubtful",
-     "points": 0.21,
-     "updated": "2026-11-28T01:13Z",
-     "note": "Mesidor (ankle) is listed as doubtful for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports."
-    },
-    {
-     "player": "Tarheeb Still",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-28T01:22Z",
-     "note": "Still (ankle) is officially listed as questionable for Sunday's game versus the Patriots, Omar Navarro of the Chargers' official site reports."
-    },
-    {
-     "player": "Tuli Tuipulotu",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-28T01:31Z",
-     "note": "Tuipulotu (ankle) is listed as questionable for Sunday's game against the Patriots, Omar Navarro of the Chargers' official site reports."
+     "updated": "2026-11-29T19:37Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.36,
    "new_absences": []
   },
   "LA": {
@@ -298,20 +298,37 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.12,
+   "adj_points": 0.62,
    "qb_out": false,
    "absences": [
     {
      "player": "Malik Washington",
      "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-11-29T20:19Z",
+     "note": "Washington (knee) won't return to Sunday's game against the Jets."
+    },
+    {
+     "player": "Austin Jackson",
+     "pos": "T",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-11-29T18:37Z",
-     "note": "Washington sustained a knee injury during Sunday's game against the Jets."
+     "updated": "2026-11-29T20:04Z",
+     "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Austin Jackson",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T20:04Z",
+     "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets."
+    }
+   ]
   },
   "MIN": {
    "adj_points": 0.75,
@@ -346,8 +363,8 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-11-23T20:26Z",
-     "note": "For now, Maye -- who suffered a fractured right fibula during a Week 10 loss to the Lions -- remains on the Patriots' 53-man roster rather than injured reserve,"
+     "updated": "2026-11-29T19:42Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -418,7 +435,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 5.03,
+   "adj_points": 4.85,
    "qb_out": true,
    "absences": [
     {
@@ -434,8 +451,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-11-27T23:00Z",
-     "note": "Watkins (groin) has been ruled out for Sunday's game against the Seahawks."
+     "updated": "2026-11-29T20:00Z",
+     "note": "inactive"
     },
     {
      "player": "Colton McKivitz",
@@ -444,25 +461,9 @@
      "points": 0.35,
      "updated": "2026-11-26T03:03Z",
      "note": "McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday."
-    },
-    {
-     "player": "Upton Stout",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-26T02:33Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Dre Greenlaw",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-28T01:50Z",
-     "note": "Greenlaw (neck) is officially listed as questionable for Sunday's game versus the Seahawks."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.18,
    "new_absences": []
   },
   "SEA": {
@@ -474,15 +475,15 @@
      "pos": "T",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-11-26T00:44Z",
-     "note": "Lucas (ankle) has been ruled out for Sunday's game against the 49ers, Brady Henderson of ESPN.com reports."
+     "updated": "2026-11-29T20:03Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
-   "adj_points": 0.5,
+   "adj_points": 0.69,
    "qb_out": false,
    "absences": [
     {
@@ -492,10 +493,43 @@
      "points": 0.5,
      "updated": "2026-11-29T16:32Z",
      "note": "inactive"
+    },
+    {
+     "player": "Alontae Taylor",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T19:51Z",
+     "note": "Taylor (neck) is questionable to return to Sunday's game against the Jaguars."
+    },
+    {
+     "player": "Chandler Zavala",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T19:53Z",
+     "note": "Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.19,
+   "new_absences": [
+    {
+     "player": "Alontae Taylor",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T19:51Z",
+     "note": "Taylor (neck) is questionable to return to Sunday's game against the Jaguars."
+    },
+    {
+     "player": "Chandler Zavala",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T19:53Z",
+     "note": "Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville."
+    }
+   ]
   },
   "WAS": {
    "adj_points": 0.5,
@@ -506,8 +540,8 @@
      "pos": "CB",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-11-27T23:50Z",
-     "note": "Robertson (ankle) has been ruled out for Sunday's game against the Cardinals, John Keim of ESPN.com reports."
+     "updated": "2026-11-29T19:59Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
