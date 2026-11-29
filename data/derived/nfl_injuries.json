@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-29T20:30:40.845583+00:00",
-  "previous_pull": "2026-11-29T19:30:27.824078+00:00",
-  "matched_absences": 42
+  "injury_pull": "2026-11-29T20:47:45.237381+00:00",
+  "previous_pull": "2026-11-29T20:30:40.845583+00:00",
+  "matched_absences": 44
  },
  "teams": {
   "ATL": {
@@ -33,7 +33,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.36,
+   "adj_points": 0.3,
    "qb_out": false,
    "absences": [
     {
@@ -43,27 +43,10 @@
      "points": 0.3,
      "updated": "2026-11-29T16:32Z",
      "note": "inactive"
-    },
-    {
-     "player": "Mike Green",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-29T20:17Z",
-     "note": "Green has been diagnosed with a stinger and is being evaluated for a possible question. He is questionable to return to Sunday's game against the Texans."
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": [
-    {
-     "player": "Mike Green",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-29T20:17Z",
-     "note": "Green has been diagnosed with a stinger and is being evaluated for a possible question. He is questionable to return to Sunday's game against the Texans."
-    }
-   ]
+   "delta_since_last_pull": -0.06,
+   "new_absences": []
   },
   "CAR": {
    "adj_points": 0.25,
@@ -186,7 +169,7 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.58,
+   "adj_points": 0.65,
    "qb_out": false,
    "absences": [
     {
@@ -206,6 +189,14 @@
      "note": "Anderson (eye) has been ruled out for the rest of Sunday's game against the Ravens."
     },
     {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T20:38Z",
+     "note": "questionable"
+    },
+    {
      "player": "Jake Hansen",
      "pos": "LB",
      "status": "Questionable",
@@ -214,11 +205,20 @@
      "note": "Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T20:38Z",
+     "note": "questionable"
+    }
+   ]
   },
   "JAX": {
-   "adj_points": 0.5,
+   "adj_points": 0.66,
    "qb_out": false,
    "absences": [
     {
@@ -228,10 +228,43 @@
      "points": 0.5,
      "updated": "2026-11-29T16:34Z",
      "note": "inactive"
+    },
+    {
+     "player": "Walker Little",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-11-29T20:29Z",
+     "note": "Little (knee) has been ruled out for the rest of Sunday's game against the Titans."
+    },
+    {
+     "player": "Brenton Strange",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T20:38Z",
+     "note": "Strange (undisclosed) went to the medical tent during Sunday's game against the Titans, Turron Davenport of ESPN reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.16,
+   "new_absences": [
+    {
+     "player": "Walker Little",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-11-29T20:29Z",
+     "note": "Little (knee) has been ruled out for the rest of Sunday's game against the Titans."
+    },
+    {
+     "player": "Brenton Strange",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-11-29T20:38Z",
+     "note": "Strange (undisclosed) went to the medical tent during Sunday's game against the Titans, Turron Davenport of ESPN reports."
+    }
+   ]
   },
   "LAC": {
    "adj_points": 5.0,
@@ -270,7 +303,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.36,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
@@ -318,17 +351,8 @@
      "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.5,
-   "new_absences": [
-    {
-     "player": "Austin Jackson",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-29T20:04Z",
-     "note": "Jackson (knee) is questionable to return to Sunday's game against the Jets."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "MIN": {
    "adj_points": 0.75,
@@ -463,7 +487,7 @@
      "note": "McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday."
     }
    ],
-   "delta_since_last_pull": -0.18,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SEA": {
@@ -511,25 +535,8 @@
      "note": "Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville."
     }
    ],
-   "delta_since_last_pull": 0.19,
-   "new_absences": [
-    {
-     "player": "Alontae Taylor",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-29T19:51Z",
-     "note": "Taylor (neck) is questionable to return to Sunday's game against the Jaguars."
-    },
-    {
-     "player": "Chandler Zavala",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-11-29T19:53Z",
-     "note": "Zavala (hamstring) is questionable to return to Sunday's game against Jacksonville."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "WAS": {
    "adj_points": 0.5,
