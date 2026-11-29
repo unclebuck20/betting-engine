@@ -35626,21 +35626,27 @@
   "held": false,
   "odds_pulled_at": "2026-11-28T22:00:36.334064+00:00",
   "published_at": "2026-11-28T22:01:24.479178+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-11-28T22:01:24.479178+00:00",
     4.5,
     -108,
     "fanduel"
+   ],
+   [
+    "2026-11-29T01:02:29.513387+00:00",
+    4.5,
+    -114,
+    "fanduel"
    ]
   ],
   "current": {
    "line": 4.5,
-   "price": -108,
+   "price": -114,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.627837641&selectionId=1339616",
-   "ev_pct": 2.2,
+   "ev_pct": -0.39,
    "confidence": 53.1
   },
   "scout": {
@@ -35653,14 +35659,84 @@
    ]
   },
   "latest": {
-   "tier": "lean",
-   "ev_pct": 2.2,
+   "tier": "pass",
+   "ev_pct": -0.39,
    "confidence": 53.1,
    "line": 4.5,
-   "price": -108,
+   "price": -114,
    "book": "fanduel",
-   "why": "Pinnacle makes Nevada +5; FanDuel has +4.5 (-108). Our in-season power ratings have Nevada 2.6 pts better than the market.",
+   "why": "Pinnacle makes Nevada +5; FanDuel has +4.5 (-114). Our in-season power ratings have Nevada 2.6 pts better than the market.",
    "flags": []
+  }
+ },
+ "12e7bc89aa0d4e8b7670d859e27b4aa2|North Texas Mean Green": {
+  "id": "12e7bc89aa0d4e8b7670d859e27b4aa2",
+  "pick_key": "12e7bc89aa0d4e8b7670d859e27b4aa2|North Texas Mean Green",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "sat",
+  "tier": "play",
+  "edges": [],
+  "matchup": "North Texas Mean Green @ UTSA Roadrunners",
+  "kickoff_utc": "2026-12-06T01:00:00Z",
+  "kickoff_pt": "Sat Dec 5, 5:00 PM PST",
+  "side": "North Texas Mean Green",
+  "opponent": "UTSA Roadrunners",
+  "side_is_home": false,
+  "line": 7.5,
+  "price": -110,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC87470540P750_3",
+  "fair_line": 6.0,
+  "open_line": -1.5,
+  "confidence": 57.4,
+  "ev_pct": 9.53,
+  "units": 2.0,
+  "price_floor": 7.0,
+  "floor_text": "Good to +7 at -110",
+  "fair_source": "sharp",
+  "market_home_margin": 6.0,
+  "model_home_margin": 1.5,
+  "model_weight": 0.1,
+  "hours_to_kick": 168.0,
+  "signals": [],
+  "why": "BetOnline/LowVig makes North Texas +6; DraftKings has +7.5 (-110). Our in-season power ratings have North Texas 4.5 pts better than the market. SP+ agrees with our ratings on the direction.",
+  "flags": [
+   "college injuries not checked yet"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-11-29T01:00:38.647626+00:00",
+  "published_at": "2026-11-29T01:02:29.513387+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-11-29T01:02:29.513387+00:00",
+    7.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 7.5,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87470540P750_3",
+   "ev_pct": 9.53,
+   "confidence": 57.4
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 9.53,
+   "confidence": 57.4,
+   "line": 7.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "BetOnline/LowVig makes North Texas +6; DraftKings has +7.5 (-110). Our in-season power ratings have North Texas 4.5 pts better than the market. SP+ agrees with our ratings on the direction.",
+   "flags": [
+    "college injuries not checked yet"
+   ]
   }
  }
 }
