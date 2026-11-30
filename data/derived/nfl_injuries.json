@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 592,
   "teams_with_qb": 32,
-  "injury_pull": "2026-11-30T19:00:48.240961+00:00",
-  "previous_pull": "2026-11-30T18:00:34.888794+00:00",
-  "matched_absences": 41
+  "injury_pull": "2026-11-30T20:00:48.092859+00:00",
+  "previous_pull": "2026-11-30T19:00:48.240961+00:00",
+  "matched_absences": 42
  },
  "teams": {
   "ATL": {
@@ -69,7 +69,7 @@
      "note": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN reports."
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CIN": {
@@ -97,16 +97,16 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 3.9,
+   "adj_points": 4.5,
    "qb_out": true,
    "absences": [
     {
      "player": "Deshaun Watson",
      "pos": "QB",
-     "status": "Doubtful",
-     "points": 3.4,
-     "updated": "2026-11-30T12:29Z",
-     "note": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson w"
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-11-30T19:02Z",
+     "note": "Watson will undergo season-ending surgery to repair a fractured left tibial plateau and lateral ligaments, Kelsey Russo of the Browns' official site reports."
     },
     {
      "player": "Denzel Boston",
@@ -117,7 +117,7 @@
      "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.6,
    "new_absences": []
   },
   "DET": {
@@ -328,6 +328,31 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "NO": {
+   "adj_points": 1.0,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Tyler Shough",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-29T23:05Z",
+     "note": "Shough completed 20 of 38 passes for 238 yards and one touchdown with one interception in Sunday's 19-9 loss to the Bengals. He added 17 rushing yards on four c"
+    }
+   ],
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Tyler Shough",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-29T23:05Z",
+     "note": "Shough completed 20 of 38 passes for 238 yards and one touchdown with one interception in Sunday's 19-9 loss to the Bengals. He added 17 rushing yards on four c"
+    }
+   ]
+  },
   "NYG": {
    "adj_points": 0.51,
    "qb_out": false,
@@ -417,7 +442,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 4.33,
+   "adj_points": 4.54,
    "qb_out": true,
    "absences": [
     {
@@ -427,6 +452,14 @@
      "points": 4.0,
      "updated": "2026-11-30T16:36Z",
      "note": "out"
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Doubtful",
+     "points": 0.3,
+     "updated": "2026-11-30T00:12Z",
+     "note": "Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports."
     },
     {
      "player": "Deebo Samuel Sr.",
@@ -443,17 +476,9 @@
      "points": 0.12,
      "updated": "2026-11-29T23:48Z",
      "note": "Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports."
-    },
-    {
-     "player": "Dominick Puni",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-11-30T00:12Z",
-     "note": "Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.21,
    "new_absences": []
   },
   "TEN": {
@@ -493,7 +518,7 @@
      "note": "Williams is expected to have surgery on his meniscus in the coming days, Ian Rapoport of NFL Network reports."
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   }
  }
