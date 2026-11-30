@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-29T23:30:40.427267+00:00",
-  "previous_pull": "2026-11-29T23:00:46.660907+00:00",
-  "matched_absences": 48
+  "injury_pull": "2026-11-30T00:30:36.248854+00:00",
+  "previous_pull": "2026-11-29T23:30:40.427267+00:00",
+  "matched_absences": 51
  },
  "teams": {
   "ATL": {
@@ -113,27 +113,19 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 0.24,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
      "player": "Denzel Boston",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-29T14:07Z",
-     "note": "Boston (quadriceps) remains listed as questionable for Sunday's game against the Raiders but is considered a \"long shot\" to play, barring a surprise, Jeremy Fow"
-    },
-    {
-     "player": "Austin Barber",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-11-28T02:28Z",
-     "note": "Barber (knee) is listed as questionable for Sunday's game against the Raiders, Scott Petrak of the Elyria Chronicle-Telegram reports."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-11-29T23:58Z",
+     "note": "Boston (quadriceps) is inactive for Sunday's game against the Raiders."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.26,
    "new_absences": []
   },
   "DET": {
@@ -369,7 +361,7 @@
    "new_absences": []
   },
   "NE": {
-   "adj_points": 4.0,
+   "adj_points": 4.12,
    "qb_out": true,
    "absences": [
     {
@@ -379,10 +371,27 @@
      "points": 4.0,
      "updated": "2026-11-29T19:42Z",
      "note": "inactive"
+    },
+    {
+     "player": "Mack Hollins",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-30T00:09Z",
+     "note": "Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Mack Hollins",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-30T00:09Z",
+     "note": "Hollins sustained an ankle injury during Sunday's 35-10 win at the Chargers."
+    }
+   ]
   },
   "NYG": {
    "adj_points": 0.92,
@@ -409,21 +418,12 @@
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-11-29T22:17Z",
-     "note": "Skattebo rushed 13 times for 53 yards and caught his lone target for 10 yards in Sunday's 34-30 win over the Colts."
+     "updated": "2026-11-29T23:24Z",
+     "note": "Skattebo said he tweaked his calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports."
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Cam Skattebo",
-     "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-11-29T22:17Z",
-     "note": "Skattebo rushed 13 times for 53 yards and caught his lone target for 10 yards in Sunday's 34-30 win over the Colts."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYJ": {
    "adj_points": 0.12,
@@ -434,8 +434,8 @@
      "pos": "DE",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-11-29T21:42Z",
-     "note": "Head coach Aaron Glenn told reporters after Sunday's 23-12 win over the Dolphins that Bailey will undergo an MRI on his knee, Brian Costello of the New York Pos"
+     "updated": "2026-11-29T21:23Z",
+     "note": "Bailey (knee) is questionable to return for Sunday's game against the Dolphins."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -482,7 +482,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 4.85,
+   "adj_points": 5.06,
    "qb_out": true,
    "absences": [
     {
@@ -508,10 +508,43 @@
      "points": 0.35,
      "updated": "2026-11-26T03:03Z",
      "note": "McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday."
+    },
+    {
+     "player": "Renardo Green",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T23:48Z",
+     "note": "Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports."
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-11-30T00:12Z",
+     "note": "Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports."
     }
    ],
-   "delta_since_last_pull": -0.09,
-   "new_absences": []
+   "delta_since_last_pull": 0.21,
+   "new_absences": [
+    {
+     "player": "Renardo Green",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T23:48Z",
+     "note": "Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports."
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-11-30T00:12Z",
+     "note": "Puni (knee) is questionable to return to Sunday's game against the Seahawks, Eric Branch of the San Francisco Chronicle reports."
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.5,
@@ -526,7 +559,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
@@ -562,7 +595,7 @@
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.5,
+   "adj_points": 0.62,
    "qb_out": false,
    "absences": [
     {
@@ -572,10 +605,27 @@
      "points": 0.5,
      "updated": "2026-11-29T19:59Z",
      "note": "inactive"
+    },
+    {
+     "player": "Antonio Williams",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T23:59Z",
+     "note": "Williams (knee) is questionable to return to Sunday's game against the Cardinals, JP Finlay of NBC Sports Washington reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Antonio Williams",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-29T23:59Z",
+     "note": "Williams (knee) is questionable to return to Sunday's game against the Cardinals, JP Finlay of NBC Sports Washington reports."
+    }
+   ]
   }
  }
 }
