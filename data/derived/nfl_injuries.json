@@ -1,11 +1,11 @@
 {
  "meta": {
   "season": 2026,
-  "starters_identified": 581,
-  "teams_with_qb": 31,
-  "injury_pull": "2026-11-30T12:00:40.923563+00:00",
-  "previous_pull": "2026-11-30T11:00:36.577000+00:00",
-  "matched_absences": 52
+  "starters_identified": 592,
+  "teams_with_qb": 32,
+  "injury_pull": "2026-11-30T13:00:44.870632+00:00",
+  "previous_pull": "2026-11-30T12:00:40.923563+00:00",
+  "matched_absences": 40
  },
  "teams": {
   "ATL": {
@@ -26,22 +26,6 @@
      "status": "Out",
      "points": 0.35,
      "updated": "2026-11-29T16:34Z",
-     "note": "inactive"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "BAL": {
-   "adj_points": 0.3,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Olaivavega Ioane",
-     "pos": "G",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-11-29T16:32Z",
      "note": "inactive"
     }
    ],
@@ -113,16 +97,16 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 1.5,
-   "qb_out": false,
+   "adj_points": 3.9,
+   "qb_out": true,
    "absences": [
     {
      "player": "Deshaun Watson",
      "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-11-30T04:50Z",
-     "note": "Watson (undisclosed) has a \"significant\" injury, Browns coach Todd Monken said after Sunday's 16-13 loss to Las Vegas, Mary Kay Cabot of the Cleveland Plain Dea"
+     "status": "Doubtful",
+     "points": 3.4,
+     "updated": "2026-11-30T12:29Z",
+     "note": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson w"
     },
     {
      "player": "Denzel Boston",
@@ -133,7 +117,7 @@
      "note": "Boston (quadriceps) is inactive for Sunday's game against the Raiders."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 2.4,
    "new_absences": []
   },
   "DET": {
@@ -177,17 +161,9 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.65,
+   "adj_points": 0.25,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Keylan Rutledge",
-     "pos": "C",
-     "status": "Out",
-     "points": 0.4,
-     "updated": "2026-11-29T16:37Z",
-     "note": "inactive"
-    },
     {
      "player": "Will Anderson Jr.",
      "pos": "DE",
@@ -217,7 +193,7 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.66,
+   "adj_points": 0.87,
    "qb_out": false,
    "absences": [
     {
@@ -231,8 +207,8 @@
     {
      "player": "Walker Little",
      "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
+     "status": "Doubtful",
+     "points": 0.3,
      "updated": "2026-11-29T20:29Z",
      "note": "Little (knee) has been ruled out for the rest of Sunday's game against the Titans."
     },
@@ -245,11 +221,11 @@
      "note": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.21,
    "new_absences": []
   },
   "LAC": {
-   "adj_points": 5.07,
+   "adj_points": 4.07,
    "qb_out": true,
    "absences": [
     {
@@ -257,30 +233,6 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-11-29T19:37Z",
-     "note": "inactive"
-    },
-    {
-     "player": "Tarheeb Still",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-29T19:50Z",
-     "note": "Still (ankle) is inactive for Sunday's game against the Patriots."
-    },
-    {
-     "player": "Akheem Mesidor",
-     "pos": "LB",
-     "status": "Out",
-     "points": 0.25,
-     "updated": "2026-11-29T19:54Z",
-     "note": "Mesidor (ankle) is inactive for Sunday's game against the Patriots."
-    },
-    {
-     "player": "Daiyan Henley",
-     "pos": "LB",
-     "status": "Out",
-     "points": 0.25,
      "updated": "2026-11-29T19:37Z",
      "note": "inactive"
     },
@@ -345,7 +297,7 @@
    "new_absences": []
   },
   "MIN": {
-   "adj_points": 0.75,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
@@ -355,31 +307,15 @@
      "points": 0.5,
      "updated": "2026-11-29T16:35Z",
      "note": "inactive"
-    },
-    {
-     "player": "Blake Cashman",
-     "pos": "LB",
-     "status": "Out",
-     "points": 0.25,
-     "updated": "2026-11-29T16:40Z",
-     "note": "Cashman (back) is inactive for Sunday's game against the Falcons."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
-   "adj_points": 4.12,
-   "qb_out": true,
+   "adj_points": 0.12,
+   "qb_out": false,
    "absences": [
-    {
-     "player": "Drake Maye",
-     "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
-     "updated": "2026-11-29T19:42Z",
-     "note": "inactive"
-    },
     {
      "player": "Mack Hollins",
      "pos": "WR",
@@ -393,17 +329,9 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.92,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Greg Newsome II",
-     "pos": "CB",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-11-25T00:42Z",
-     "note": "The Giants placed Newsome (ankle) on injured reserve Tuesday, Dan Salomone of the team's official site reports."
-    },
     {
      "player": "Shelby Harris",
      "pos": "DL",
@@ -481,7 +409,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 5.06,
+   "adj_points": 4.33,
    "qb_out": true,
    "absences": [
     {
@@ -493,20 +421,12 @@
      "note": "Adam Schefter of ESPN reported on Sunday NFL Countdown that Purdy (ankle) \"is not guaranteed to make it back\" for a Week 13 road matchup with the Giants on Sund"
     },
     {
-     "player": "Jordan Watkins",
+     "player": "Deebo Samuel Sr.",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-29T20:00Z",
-     "note": "inactive"
-    },
-    {
-     "player": "Colton McKivitz",
-     "pos": "OL",
-     "status": "Injured Reserve",
-     "points": 0.35,
-     "updated": "2026-11-26T03:03Z",
-     "note": "McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday."
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-11-30T01:32Z",
+     "note": "Samuel secured six of eight targets for 87 yards and rushed five times for 22 yards in the 49ers' 20-17 win over the Seahawks on Sunday. However, he suffered a "
     },
     {
      "player": "Renardo Green",
@@ -528,34 +448,10 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "SEA": {
-   "adj_points": 0.5,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Abraham Lucas",
-     "pos": "T",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-29T20:03Z",
-     "note": "inactive"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "TEN": {
-   "adj_points": 0.69,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Cor'Dale Flott",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-29T16:32Z",
-     "note": "inactive"
-    },
     {
      "player": "Alontae Taylor",
      "pos": "CB",
@@ -577,17 +473,9 @@
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.62,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Amik Robertson",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-29T19:59Z",
-     "note": "inactive"
-    },
     {
      "player": "Antonio Williams",
      "pos": "WR",
