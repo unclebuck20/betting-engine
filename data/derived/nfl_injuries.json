@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 581,
   "teams_with_qb": 31,
-  "injury_pull": "2026-11-30T04:30:46.144258+00:00",
-  "previous_pull": "2026-11-30T03:30:55.402807+00:00",
-  "matched_absences": 51
+  "injury_pull": "2026-11-30T05:30:38.250558+00:00",
+  "previous_pull": "2026-11-30T04:30:46.144258+00:00",
+  "matched_absences": 52
  },
  "teams": {
   "ATL": {
@@ -113,9 +113,17 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 0.5,
+   "adj_points": 1.5,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Deshaun Watson",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-30T04:50Z",
+     "note": "Watson (undisclosed) has a \"significant\" injury, Browns coach Todd Monken said after Sunday's 16-13 loss to Vegas, Mary Kay Cabot of the Cleveland Plain Dealer "
+    },
     {
      "player": "Denzel Boston",
      "pos": "WR",
@@ -125,8 +133,17 @@
      "note": "Boston (quadriceps) is inactive for Sunday's game against the Raiders."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Deshaun Watson",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-11-30T04:50Z",
+     "note": "Watson (undisclosed) has a \"significant\" injury, Browns coach Todd Monken said after Sunday's 16-13 loss to Vegas, Mary Kay Cabot of the Cleveland Plain Dealer "
+    }
+   ]
   },
   "DET": {
    "adj_points": 0.8,
