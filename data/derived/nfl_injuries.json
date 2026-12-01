@@ -1,59 +1,51 @@
 {
  "meta": {
   "season": 2026,
-  "starters_identified": 592,
+  "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-01T11:30:31.706228+00:00",
-  "previous_pull": "2026-12-01T10:30:37.628540+00:00",
-  "matched_absences": 46
+  "injury_pull": "2026-12-01T15:00:33.951312+00:00",
+  "previous_pull": "2026-12-01T11:30:31.706228+00:00",
+  "matched_absences": 45
  },
  "teams": {
   "ATL": {
-   "adj_points": 0.85,
+   "adj_points": 0.21,
    "qb_out": false,
    "absences": [
     {
      "player": "Jahan Dotson",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T16:09Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     },
     {
      "player": "Matthew Bergeron",
      "pos": "OL",
-     "status": "Out",
-     "points": 0.35,
-     "updated": "2026-11-30T16:09Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.64,
    "new_absences": []
   },
   "CAR": {
-   "adj_points": 0.75,
+   "adj_points": 0.06,
    "qb_out": false,
    "absences": [
     {
-     "player": "Marco Wilson",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T23:56Z",
-     "note": "inactive"
-    },
-    {
      "player": "Patrick Jones II",
      "pos": "LB",
-     "status": "Out",
-     "points": 0.25,
-     "updated": "2026-11-30T23:56Z",
-     "note": "inactive"
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.19,
    "new_absences": []
   },
   "CHI": {
@@ -81,7 +73,7 @@
    "new_absences": []
   },
   "CIN": {
-   "adj_points": 1.5,
+   "adj_points": 1.12,
    "qb_out": false,
    "absences": [
     {
@@ -95,17 +87,17 @@
     {
      "player": "Tee Higgins",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
+     "status": "Questionable",
+     "points": 0.12,
      "updated": "2026-11-30T20:13Z",
      "note": "Coach Zac Taylor noted Monday that  Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 4.5,
+   "adj_points": 4.12,
    "qb_out": true,
    "absences": [
     {
@@ -119,13 +111,13 @@
     {
      "player": "Denzel Boston",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T16:13Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "DAL": {
@@ -145,27 +137,27 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.8,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
     {
      "player": "DJ Wonnum",
      "pos": "DE",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T16:17Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     },
     {
      "player": "Chuck Clark",
      "pos": "S",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-11-30T16:17Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.61,
    "new_absences": []
   },
   "GB": {
@@ -217,17 +209,9 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.92,
+   "adj_points": 0.54,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Parker Washington",
-     "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T16:22Z",
-     "note": "out"
-    },
     {
      "player": "Walker Little",
      "pos": "OL",
@@ -235,6 +219,14 @@
      "points": 0.35,
      "updated": "2026-11-30T15:00Z",
      "note": "The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report."
+    },
+    {
+     "player": "Parker Washington",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     },
     {
      "player": "Brenton Strange",
@@ -245,7 +237,7 @@
      "note": "Strange (concussion) has been ruled out for the rest of Sunday's game against the Titans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "KC": {
@@ -265,14 +257,14 @@
    "new_absences": []
   },
   "LAC": {
-   "adj_points": 4.07,
-   "qb_out": true,
+   "adj_points": 1.07,
+   "qb_out": false,
    "absences": [
     {
      "player": "Justin Herbert",
      "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
+     "status": "Questionable",
+     "points": 1.0,
      "updated": "2026-11-30T23:41Z",
      "note": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports."
     },
@@ -285,7 +277,7 @@
      "note": "Taylor (concussion) has been ruled out for the rest of Sunday's game against the Patriots, Noah Furtado of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -3.0,
    "new_absences": []
   },
   "LA": {
@@ -345,19 +337,19 @@
    "new_absences": []
   },
   "MIN": {
-   "adj_points": 0.5,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
      "player": "Christian Darrisaw",
      "pos": "T",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-11-30T16:29Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "NE": {
@@ -393,16 +385,16 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.51,
+   "adj_points": 0.25,
    "qb_out": false,
    "absences": [
     {
      "player": "Shelby Harris",
      "pos": "DL",
-     "status": "Out",
-     "points": 0.35,
-     "updated": "2026-11-30T16:32Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-01T12:33Z",
+     "note": "questionable"
     },
     {
      "player": "Francis Mauigoa",
@@ -421,7 +413,7 @@
      "note": "Skattebo said he tweaked his right calf during Sunday's 34-30 win at Indianapolis, Ryan Dunleavy of the New York Post reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.26,
    "new_absences": []
   },
   "NYJ": {
@@ -481,14 +473,14 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 4.54,
-   "qb_out": true,
+   "adj_points": 1.54,
+   "qb_out": false,
    "absences": [
     {
      "player": "Brock Purdy",
      "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
+     "status": "Questionable",
+     "points": 1.0,
      "updated": "2026-11-30T21:19Z",
      "note": "Head coach Kyle Shanahan said Purdy (ankle) \"had a good weekend\" with his rehab, and the team will see how he's feeling Wednesday before determining if he's rea"
     },
@@ -517,7 +509,7 @@
      "note": "Green (knee) is questionable to return to Sunday's game against the Seahawks, Nick Wagoner of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -3.0,
    "new_absences": []
   },
   "TEN": {
