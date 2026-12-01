@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-01T18:00:48.393031+00:00",
-  "previous_pull": "2026-12-01T15:00:33.951312+00:00",
+  "injury_pull": "2026-12-01T21:01:02.493028+00:00",
+  "previous_pull": "2026-12-01T18:00:48.393031+00:00",
   "matched_absences": 46
  },
  "teams": {
@@ -103,10 +103,10 @@
     {
      "player": "Deshaun Watson",
      "pos": "QB",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 4.0,
      "updated": "2026-11-30T23:32Z",
-     "note": "Watson, who suffered a fractured left tibial plateau and lateral ligament damage during Sunday night's loss to the Raiders, also suffered a torn ACL, Tom Peliss"
+     "note": "Watson (knee) was diagnosed with a torn ACL in addition to a fractured left tibial plateau and lateral ligament damage after undergoing an MRI on Monday, Tom Pe"
     },
     {
      "player": "Denzel Boston",
@@ -297,8 +297,8 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-01T00:20Z",
-     "note": "Higbee (chest) was limited in Monday's practice, Sarah Barshop of ESPN.com reports."
+     "updated": "2026-12-01T20:11Z",
+     "note": "Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jac"
     },
     {
      "player": "Myles Garrett",
@@ -369,19 +369,19 @@
    "new_absences": []
   },
   "NO": {
-   "adj_points": 1.0,
-   "qb_out": false,
+   "adj_points": 4.0,
+   "qb_out": true,
    "absences": [
     {
      "player": "Tyler Shough",
      "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-11-30T19:53Z",
-     "note": "Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengal"
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-01T19:45Z",
+     "note": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 3.0,
    "new_absences": []
   },
   "NYG": {
@@ -498,7 +498,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-11-30T21:13Z",
-     "note": "Coach Kyle Shanahan noted Monday that Samuel (shoulder), who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESP"
+     "note": "Coach Kyle Shanahan noted Monday that Samuel, who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN.com repor"
     },
     {
      "player": "Renardo Green",
@@ -557,17 +557,8 @@
      "note": "Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideout will \"b"
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Treylon Burks",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-01T16:02Z",
-     "note": "Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideout will \"b"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   }
  }
 }
