@@ -35916,18 +35916,18 @@
    "price": -110,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC87470540P750_3",
-   "ev_pct": 1.69,
-   "confidence": 53.3
+   "ev_pct": -0.22,
+   "confidence": 52.3
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 1.69,
-   "confidence": 53.3,
+   "ev_pct": -0.22,
+   "confidence": 52.3,
    "line": 7.5,
    "price": -110,
    "book": "fanduel",
-   "why": "Pinnacle makes North Texas +7; FanDuel has +7.5 (-110). Our in-season power ratings have North Texas 5.4 pts better than the market. The line opened -1.5 and has moved toward UTSA.",
+   "why": "Pinnacle makes North Texas +7; FanDuel has +7.5 (-110). Our in-season power ratings have North Texas 5.4 pts better than the market.",
    "flags": [
     "college injuries not checked yet"
    ]
@@ -37218,6 +37218,73 @@
     "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
     "college injuries not checked yet"
    ]
+  }
+ },
+ "0db4646c964ecdff19957373fe707546|Under": {
+  "id": "0db4646c964ecdff19957373fe707546",
+  "pick_key": "0db4646c964ecdff19957373fe707546|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "mnf",
+  "tier": "play",
+  "edges": [
+   "SEA passing vs DAL pass D: +0.08 EPA/play vs average"
+  ],
+  "matchup": "Dallas Cowboys @ Seattle Seahawks",
+  "kickoff_utc": "2026-12-08T01:15:00Z",
+  "kickoff_pt": "Mon Dec 7, 5:15 PM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 51.5,
+  "price": -105,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306239&selectionId=7017917",
+  "fair_line": 52.0,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 9.33,
+  "units": 2.5,
+  "price_floor": 50.0,
+  "floor_text": "Good to under 50 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": 52.0,
+  "model_home_margin": 46.2,
+  "model_weight": 0.304,
+  "hours_to_kick": 165.7,
+  "signals": [],
+  "why": "Pinnacle's fair total is 52; FanDuel has Under 51.5 (-105). Our model projects 46.2 points from both offenses' efficiency and pace.",
+  "flags": [],
+  "odds_pulled_at": "2026-12-01T00:30:29.408108+00:00",
+  "published_at": "2026-12-01T03:30:43.125935+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-01T03:30:43.125935+00:00",
+    51.5,
+    -105,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 51.5,
+   "price": -105,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306239&selectionId=7017917",
+   "ev_pct": 9.33,
+   "confidence": 56.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 9.33,
+   "confidence": 56.0,
+   "line": 51.5,
+   "price": -105,
+   "book": "fanduel",
+   "why": "Pinnacle's fair total is 52; FanDuel has Under 51.5 (-105). Our model projects 46.2 points from both offenses' efficiency and pace.",
+   "flags": []
   }
  }
 }
