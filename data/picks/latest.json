@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-12-01T21:01:18.556064+00:00",
+  "built_at": "2026-12-02T00:30:44.705073+00:00",
   "odds_pulled_at": {
    "nfl": "2026-12-01T11:30:31.706228+00:00",
    "cfb": "2026-12-01T11:30:31.706228+00:00"
@@ -245,7 +245,7 @@
   },
   "sun": {
    "games": 22,
-   "passed": 16,
+   "passed": 17,
    "best_pass": null,
    "cap_applied_from": null,
    "picks": [
@@ -672,83 +672,8 @@
       "line": 15.5,
       "price": -110,
       "book": "fanduel",
-      "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
+      "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
       "flags": []
-     }
-    },
-    {
-     "id": "1ccb61b811b7aae4270df22a67e6459f",
-     "pick_key": "1ccb61b811b7aae4270df22a67e6459f|Green Bay Packers",
-     "market": "spread",
-     "league": "nfl",
-     "slot": "sun",
-     "tier": "lean",
-     "edges": [
-      "NO passing vs GB pass D: -0.14 EPA/play vs average",
-      "GB passing vs NO pass D: +0.09 EPA/play vs average"
-     ],
-     "matchup": "Green Bay Packers @ New Orleans Saints",
-     "kickoff_utc": "2026-12-06T18:00:00Z",
-     "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
-     "side": "Green Bay Packers",
-     "opponent": "New Orleans Saints",
-     "side_is_home": false,
-     "line": -6.5,
-     "price": -115,
-     "book": "fanduel",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
-     "fair_line": -9.0,
-     "open_line": null,
-     "confidence": 54.7,
-     "ev_pct": 2.26,
-     "units": 0.5,
-     "price_floor": -7.0,
-     "floor_text": "Good to -7 at -110",
-     "fair_source": "pinnacle",
-     "market_home_margin": -9.0,
-     "model_home_margin": -4.1,
-     "model_weight": 0.298,
-     "hours_to_kick": 117.0,
-     "signals": [
-      "injury_news"
-     ],
-     "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market. NO: new injury news since our last check is worth ~1.8 pts the sharp line hasn't absorbed yet.",
-     "flags": [
-      "our NFL model leans the other way by 4.9 pts"
-     ],
-     "inj_check": null,
-     "held": false,
-     "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00",
-     "published_at": "2026-12-01T21:01:18.556064+00:00",
-     "status": "live",
-     "history": [
-      [
-       "2026-12-01T21:01:18.556064+00:00",
-       -6.5,
-       -115,
-       "fanduel"
-      ]
-     ],
-     "current": {
-      "line": -6.5,
-      "price": -115,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
-      "ev_pct": 2.26,
-      "confidence": 54.7
-     },
-     "scout": null,
-     "latest": {
-      "tier": "lean",
-      "ev_pct": 2.26,
-      "confidence": 54.7,
-      "line": -6.5,
-      "price": -115,
-      "book": "fanduel",
-      "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market. NO: new injury news since our last check is worth ~1.8 pts the sharp line hasn't absorbed yet.",
-      "flags": [
-       "our NFL model leans the other way by 4.9 pts"
-      ]
      }
     },
     {
@@ -1055,6 +980,79 @@
       "price": -105,
       "book": "draftkings",
       "why": "Pinnacle's fair total is 45; DraftKings has Over 44.5 (-105). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
+      "flags": []
+     }
+    },
+    {
+     "id": "1ccb61b811b7aae4270df22a67e6459f",
+     "pick_key": "1ccb61b811b7aae4270df22a67e6459f|Green Bay Packers",
+     "market": "spread",
+     "league": "nfl",
+     "slot": "sun",
+     "tier": "lean",
+     "edges": [
+      "NO passing vs GB pass D: -0.14 EPA/play vs average",
+      "GB passing vs NO pass D: +0.09 EPA/play vs average"
+     ],
+     "matchup": "Green Bay Packers @ New Orleans Saints",
+     "kickoff_utc": "2026-12-06T18:00:00Z",
+     "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
+     "side": "Green Bay Packers",
+     "opponent": "New Orleans Saints",
+     "side_is_home": false,
+     "line": -6.5,
+     "price": -115,
+     "book": "fanduel",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
+     "fair_line": -9.0,
+     "open_line": null,
+     "confidence": 54.7,
+     "ev_pct": 2.26,
+     "units": 0.5,
+     "price_floor": -7.0,
+     "floor_text": "Good to -7 at -110",
+     "fair_source": "pinnacle",
+     "market_home_margin": -9.0,
+     "model_home_margin": -4.1,
+     "model_weight": 0.298,
+     "hours_to_kick": 117.0,
+     "signals": [
+      "injury_news"
+     ],
+     "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market. NO: new injury news since our last check is worth ~1.8 pts the sharp line hasn't absorbed yet.",
+     "flags": [
+      "our NFL model leans the other way by 4.9 pts"
+     ],
+     "inj_check": null,
+     "held": false,
+     "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00",
+     "published_at": "2026-12-01T21:01:18.556064+00:00",
+     "status": "faded",
+     "history": [
+      [
+       "2026-12-01T21:01:18.556064+00:00",
+       -6.5,
+       -115,
+       "fanduel"
+      ]
+     ],
+     "current": {
+      "line": -6.5,
+      "price": -115,
+      "book": "fanduel",
+      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
+      "ev_pct": -2.69,
+      "confidence": 52.0
+     },
+     "scout": null,
+     "latest": {
+      "tier": "pass",
+      "ev_pct": -2.69,
+      "confidence": 52.0,
+      "line": -6.5,
+      "price": -115,
+      "book": "fanduel",
+      "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market.",
       "flags": []
      }
     },
@@ -1406,7 +1404,7 @@
      }
     }
    ],
-   "units_live": 8.0
+   "units_live": 7.5
   },
   "snf": {
    "games": 2,
@@ -1442,7 +1440,7 @@
     "market_home_margin": 39.2,
     "model_home_margin": 43.6,
     "model_weight": 0.275,
-    "hours_to_kick": 124.3,
+    "hours_to_kick": 120.8,
     "signals": [],
     "why": "Pinnacle's fair total is 39; DraftKings has Over 40.5 (-108). Our model projects 43.6 points from both offenses' efficiency and pace.",
     "flags": [],
@@ -1454,7 +1452,7 @@
   },
   "mnf": {
    "games": 2,
-   "passed": 1,
+   "passed": 0,
    "best_pass": null,
    "cap_applied_from": null,
    "picks": [
@@ -1524,9 +1522,79 @@
       "why": "Pinnacle's fair total is 52; FanDuel has Under 51.5 (-105). Our model projects 46.3 points from both offenses' efficiency and pace.",
       "flags": []
      }
+    },
+    {
+     "id": "0db4646c964ecdff19957373fe707546",
+     "pick_key": "0db4646c964ecdff19957373fe707546|Dallas Cowboys",
+     "market": "spread",
+     "league": "nfl",
+     "slot": "mnf",
+     "tier": "play",
+     "edges": [
+      "SEA passing vs DAL pass D: +0.08 EPA/play vs average"
+     ],
+     "matchup": "Dallas Cowboys @ Seattle Seahawks",
+     "kickoff_utc": "2026-12-08T01:15:00Z",
+     "kickoff_pt": "Mon Dec 7, 5:15 PM PST",
+     "side": "Dallas Cowboys",
+     "opponent": "Seattle Seahawks",
+     "side_is_home": false,
+     "line": 6.5,
+     "price": -105,
+     "book": "draftkings",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695453P650_3",
+     "fair_line": 7.0,
+     "open_line": null,
+     "confidence": 56.0,
+     "ev_pct": 9.33,
+     "units": 2.5,
+     "price_floor": 4.0,
+     "floor_text": "Good to +4 at -110",
+     "fair_source": "pinnacle",
+     "market_home_margin": 7.0,
+     "model_home_margin": 5.1,
+     "model_weight": -0.0,
+     "hours_to_kick": 144.7,
+     "signals": [
+      "injury_news"
+     ],
+     "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market. SEA: Drew Lock (injured reserve) since our last check is worth ~2.5 pts the sharp line hasn't absorbed yet.",
+     "flags": [],
+     "inj_check": null,
+     "held": false,
+     "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00",
+     "published_at": "2026-12-02T00:30:44.705073+00:00",
+     "status": "live",
+     "history": [
+      [
+       "2026-12-02T00:30:44.705073+00:00",
+       6.5,
+       -105,
+       "draftkings"
+      ]
+     ],
+     "current": {
+      "line": 6.5,
+      "price": -105,
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695453P650_3",
+      "ev_pct": 9.33,
+      "confidence": 56.0
+     },
+     "scout": null,
+     "latest": {
+      "tier": "play",
+      "ev_pct": 9.33,
+      "confidence": 56.0,
+      "line": 6.5,
+      "price": -105,
+      "book": "draftkings",
+      "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market. SEA: Drew Lock (injured reserve) since our last check is worth ~2.5 pts the sharp line hasn't absorbed yet.",
+      "flags": []
+     }
     }
    ],
-   "units_live": 2.5
+   "units_live": 5.0
   },
   "fri": {
    "games": 5,
@@ -1560,7 +1628,7 @@
     "market_home_margin": 7.0,
     "model_home_margin": 7.9,
     "model_weight": 0.028,
-    "hours_to_kick": 77.0,
+    "hours_to_kick": 73.5,
     "signals": [],
     "why": "Pinnacle makes New Mexico -7; FanDuel has -6.5 (-124). The line opened -3.5 and has moved toward New Mexico.",
     "flags": [
@@ -1929,7 +1997,7 @@
    "market_home_margin": -1.1,
    "model_home_margin": 4.6,
    "model_weight": 0.31,
-   "hours_to_kick": 52.2,
+   "hours_to_kick": 48.7,
    "signals": [],
    "why": "Pinnacle makes Rams +1; FanDuel has +2.5 (-110). Our NFL model makes Rams -4.5, 5.7 pts better than the market.",
    "flags": [],
@@ -1966,7 +2034,7 @@
    "market_home_margin": 43.9,
    "model_home_margin": 50.9,
    "model_weight": 0.249,
-   "hours_to_kick": 52.2,
+   "hours_to_kick": 48.7,
    "signals": [],
    "why": "Pinnacle's fair total is 44; FanDuel has Over 43.5 (-108). Our model projects 50.9 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [
@@ -2007,7 +2075,7 @@
    "market_home_margin": -5.4,
    "model_home_margin": -7.7,
    "model_weight": 0.068,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle makes Lions -5.5; DraftKings has -5.5 (-107). Our NFL model makes Lions -7.5, 2.3 pts better than the market.",
    "flags": [],
@@ -2047,7 +2115,7 @@
    "market_home_margin": 52.1,
    "model_home_margin": 46.8,
    "model_weight": 0.312,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 52; DraftKings has Under 52.5 (-108). Our model projects 46.8 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2082,7 +2150,7 @@
    "market_home_margin": 4.5,
    "model_home_margin": 3.4,
    "model_weight": -0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle makes Jaguars +4.5; FanDuel has +3.5 (-110). Our NFL model makes Jaguars +3.5, 1.1 pts better than the market.",
    "flags": [],
@@ -2119,7 +2187,7 @@
    "market_home_margin": 47.5,
    "model_home_margin": 46.2,
    "model_weight": -0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 47.5; FanDuel has Under 47.5 (-110). Our model projects 46.2 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2157,7 +2225,7 @@
    "market_home_margin": -9.0,
    "model_home_margin": -7.6,
    "model_weight": 0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle makes Bengals -9; FanDuel has -7.5 (+100). Our NFL model makes Bengals -7.5, 1.4 pts worse than the market.",
    "flags": [],
@@ -2197,7 +2265,7 @@
    "market_home_margin": 43.3,
    "model_home_margin": 44.8,
    "model_weight": 0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 43.5; DraftKings has Over 43.5 (-102). Our model projects 44.8 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2235,9 +2303,9 @@
    "market_home_margin": 15.0,
    "model_home_margin": 12.4,
    "model_weight": 0.111,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
-   "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
+   "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
@@ -2275,7 +2343,7 @@
    "market_home_margin": 34.4,
    "model_home_margin": 40.9,
    "model_weight": 0.27,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 34.5; FanDuel has Over 36.5 (-105). Our model projects 40.9 points from both offenses' efficiency and pace.",
    "flags": [
@@ -2290,7 +2358,7 @@
    "market": "spread",
    "league": "nfl",
    "slot": "sun",
-   "tier": "lean",
+   "tier": "pass",
    "edges": [
     "NO passing vs GB pass D: -0.14 EPA/play vs average",
     "GB passing vs NO pass D: +0.09 EPA/play vs average"
@@ -2307,23 +2375,19 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
    "fair_line": -9.0,
    "open_line": null,
-   "confidence": 54.7,
-   "ev_pct": 2.26,
-   "units": 0.5,
-   "price_floor": -7.0,
-   "floor_text": "Good to -7 at -110",
+   "confidence": 52.0,
+   "ev_pct": -2.69,
+   "units": 0.0,
+   "price_floor": null,
+   "floor_text": "Only at -6.5 -109 or better",
    "fair_source": "pinnacle",
    "market_home_margin": -9.0,
    "model_home_margin": -4.1,
    "model_weight": 0.298,
-   "hours_to_kick": 117.0,
-   "signals": [
-    "injury_news"
-   ],
-   "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market. NO: new injury news since our last check is worth ~1.8 pts the sharp line hasn't absorbed yet.",
-   "flags": [
-    "our NFL model leans the other way by 4.9 pts"
-   ],
+   "hours_to_kick": 113.5,
+   "signals": [],
+   "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market.",
+   "flags": [],
    "inj_check": null,
    "held": false,
    "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00"
@@ -2360,7 +2424,7 @@
    "market_home_margin": 44.8,
    "model_home_margin": 47.5,
    "model_weight": 0.127,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 45; DraftKings has Over 44.5 (-105). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [],
@@ -2397,7 +2461,7 @@
    "market_home_margin": 7.3,
    "model_home_margin": 8.1,
    "model_weight": 0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "The market average makes Chargers +7.5; DraftKings has +7 (-107).",
    "flags": [
@@ -2438,7 +2502,7 @@
    "market_home_margin": 39.3,
    "model_home_margin": 40.0,
    "model_weight": 0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "The market average's fair total is 39.5; DraftKings has Under 40.5 (-109).",
    "flags": [
@@ -2477,7 +2541,7 @@
    "market_home_margin": -5.4,
    "model_home_margin": -7.4,
    "model_weight": -0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle makes Giants +5.5; DraftKings has +6 (-112). Our NFL model makes Giants +7.5, 2.0 pts worse than the market.",
    "flags": [],
@@ -2516,7 +2580,7 @@
    "market_home_margin": 46.2,
    "model_home_margin": 47.5,
    "model_weight": 0.0,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 46; FanDuel has Under 46.5 (-110). Our model projects 47.5 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2554,7 +2618,7 @@
    "market_home_margin": -5.2,
    "model_home_margin": -7.3,
    "model_weight": 0.02,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle makes Titans +5; FanDuel has +5.5 (-105). Our NFL model makes Titans +7.5, 2.1 pts worse than the market.",
    "flags": [],
@@ -2594,7 +2658,7 @@
    "market_home_margin": 48.7,
    "model_home_margin": 44.8,
    "model_weight": 0.242,
-   "hours_to_kick": 117.0,
+   "hours_to_kick": 113.5,
    "signals": [],
    "why": "Pinnacle's fair total is 48.5; DraftKings has Under 48.5 (-109). Our model projects 44.8 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2632,7 +2696,7 @@
    "market_home_margin": -4.8,
    "model_home_margin": -1.0,
    "model_weight": 0.235,
-   "hours_to_kick": 120.1,
+   "hours_to_kick": 116.6,
    "signals": [],
    "why": "Pinnacle makes Cardinals +5; DraftKings has +4.5 (-106). Our NFL model makes Cardinals +1, 3.8 pts better than the market.",
    "flags": [],
@@ -2672,7 +2736,7 @@
    "market_home_margin": 37.3,
    "model_home_margin": 40.3,
    "model_weight": 0.162,
-   "hours_to_kick": 120.1,
+   "hours_to_kick": 116.6,
    "signals": [],
    "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 40.3 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2711,7 +2775,7 @@
    "market_home_margin": -11.4,
    "model_home_margin": -3.8,
    "model_weight": 0.23,
-   "hours_to_kick": 120.4,
+   "hours_to_kick": 116.9,
    "signals": [],
    "why": "Pinnacle makes Patriots +11.5; FanDuel has +9.5 (+100). Our NFL model makes Patriots +4, 7.6 pts better than the market.",
    "flags": [],
@@ -2752,7 +2816,7 @@
    "market_home_margin": 43.0,
    "model_home_margin": 42.1,
    "model_weight": -0.0,
-   "hours_to_kick": 120.4,
+   "hours_to_kick": 116.9,
    "signals": [],
    "why": "Pinnacle's fair total is 43; FanDuel has Over 43.5 (+100).",
    "flags": [],
@@ -2790,7 +2854,7 @@
    "market_home_margin": 6.8,
    "model_home_margin": 7.6,
    "model_weight": 0.0,
-   "hours_to_kick": 120.4,
+   "hours_to_kick": 116.9,
    "signals": [],
    "why": "The market average makes Vikings -7; FanDuel has -6.5 (-106).",
    "flags": [
@@ -2832,7 +2896,7 @@
    "market_home_margin": 43.4,
    "model_home_margin": 44.7,
    "model_weight": 0.0,
-   "hours_to_kick": 120.4,
+   "hours_to_kick": 116.9,
    "signals": [],
    "why": "The market average's fair total is 43.5; DraftKings has Under 43.5 (-102). Our model projects 44.7 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [
@@ -2871,7 +2935,7 @@
    "market_home_margin": -2.1,
    "model_home_margin": -2.3,
    "model_weight": -0.0,
-   "hours_to_kick": 124.3,
+   "hours_to_kick": 120.8,
    "signals": [],
    "why": "Pinnacle makes Steelers +2; FanDuel has +3 (-115).",
    "flags": [],
@@ -2910,7 +2974,7 @@
    "market_home_margin": 39.2,
    "model_home_margin": 43.6,
    "model_weight": 0.275,
-   "hours_to_kick": 124.3,
+   "hours_to_kick": 120.8,
    "signals": [],
    "why": "Pinnacle's fair total is 39; DraftKings has Over 40.5 (-108). Our model projects 43.6 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2922,7 +2986,7 @@
    "market": "spread",
    "league": "nfl",
    "slot": "mnf",
-   "tier": "pass",
+   "tier": "play",
    "edges": [
     "SEA passing vs DAL pass D: +0.08 EPA/play vs average"
    ],
@@ -2938,18 +3002,20 @@
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695453P650_3",
    "fair_line": 7.0,
    "open_line": null,
-   "confidence": 49.0,
-   "ev_pct": -4.24,
-   "units": 0.0,
-   "price_floor": null,
-   "floor_text": "Only at +6.5 +104 or better",
+   "confidence": 56.0,
+   "ev_pct": 9.33,
+   "units": 2.5,
+   "price_floor": 4.0,
+   "floor_text": "Good to +4 at -110",
    "fair_source": "pinnacle",
    "market_home_margin": 7.0,
    "model_home_margin": 5.1,
    "model_weight": -0.0,
-   "hours_to_kick": 148.2,
-   "signals": [],
-   "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market.",
+   "hours_to_kick": 144.7,
+   "signals": [
+    "injury_news"
+   ],
+   "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market. SEA: Drew Lock (injured reserve) since our last check is worth ~2.5 pts the sharp line hasn't absorbed yet.",
    "flags": [],
    "inj_check": null,
    "held": false,
@@ -2986,7 +3052,7 @@
    "market_home_margin": 52.0,
    "model_home_margin": 46.3,
    "model_weight": 0.307,
-   "hours_to_kick": 148.2,
+   "hours_to_kick": 144.7,
    "signals": [],
    "why": "Pinnacle's fair total is 52; FanDuel has Under 51.5 (-105). Our model projects 46.3 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -3021,7 +3087,7 @@
    "market_home_margin": 13.4,
    "model_home_margin": 20.3,
    "model_weight": 0.028,
-   "hours_to_kick": 74.0,
+   "hours_to_kick": 70.5,
    "signals": [],
    "why": "Pinnacle makes Liberty -13.5; FanDuel has -12.5 (-112). Our in-season power ratings have Liberty 6.9 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": [
@@ -3060,7 +3126,7 @@
    "market_home_margin": 2.3,
    "model_home_margin": 14.1,
    "model_weight": 0.028,
-   "hours_to_kick": 75.0,
+   "hours_to_kick": 71.5,
    "signals": [
     "steam"
    ],
@@ -3103,7 +3169,7 @@
    "market_home_margin": 18.1,
    "model_home_margin": 9.2,
    "model_weight": 0.06,
-   "hours_to_kick": 76.0,
+   "hours_to_kick": 72.5,
    "signals": [
     "steam"
    ],
@@ -3144,7 +3210,7 @@
    "market_home_margin": 2.0,
    "model_home_margin": 2.9,
    "model_weight": 0.1,
-   "hours_to_kick": 76.0,
+   "hours_to_kick": 72.5,
    "signals": [],
    "why": "Pinnacle makes Texas Tech +2; DraftKings has +2.5 (-102).",
    "flags": [
@@ -3183,7 +3249,7 @@
    "market_home_margin": 7.0,
    "model_home_margin": 7.9,
    "model_weight": 0.028,
-   "hours_to_kick": 77.0,
+   "hours_to_kick": 73.5,
    "signals": [],
    "why": "Pinnacle makes New Mexico -7; FanDuel has -6.5 (-124). The line opened -3.5 and has moved toward New Mexico.",
    "flags": [
@@ -3222,7 +3288,7 @@
    "market_home_margin": -8.6,
    "model_home_margin": -10.7,
    "model_weight": 0.028,
-   "hours_to_kick": 92.0,
+   "hours_to_kick": 88.5,
    "signals": [],
    "why": "Pinnacle makes Toledo -8.5; FanDuel has -7.5 (+100). Our in-season power ratings have Toledo 2.1 pts better than the market.",
    "flags": [
@@ -3261,7 +3327,7 @@
    "market_home_margin": 4.3,
    "model_home_margin": -8.3,
    "model_weight": 0.1,
-   "hours_to_kick": 92.0,
+   "hours_to_kick": 88.5,
    "signals": [],
    "why": "Pinnacle makes Wake Forest +4.5; FanDuel has +3.5 (-114). Our in-season power ratings have Wake Forest 12.6 pts better than the market.",
    "flags": [
@@ -3301,7 +3367,7 @@
    "market_home_margin": 10.1,
    "model_home_margin": 13.8,
    "model_weight": 0.028,
-   "hours_to_kick": 96.0,
+   "hours_to_kick": 92.5,
    "signals": [
     "steam"
    ],
@@ -3341,8 +3407,8 @@
    "fair_source": "pinnacle",
    "market_home_margin": 14.9,
    "model_home_margin": 12.8,
-   "model_weight": 0.053,
-   "hours_to_kick": 100.0,
+   "model_weight": 0.052,
+   "hours_to_kick": 96.5,
    "signals": [],
    "why": "Pinnacle makes UCLA +15; FanDuel has +14.5 (-116). Our in-season power ratings have UCLA 2.1 pts better than the market.",
    "flags": [
@@ -3381,7 +3447,7 @@
    "market_home_margin": 6.8,
    "model_home_margin": 1.6,
    "model_weight": 0.1,
-   "hours_to_kick": 100.0,
+   "hours_to_kick": 96.5,
    "signals": [],
    "why": "Pinnacle makes North Texas +7; FanDuel has +7.5 (-110). Our in-season power ratings have North Texas 5.2 pts better than the market. The line opened -1.5 and has moved toward UTSA.",
    "flags": [

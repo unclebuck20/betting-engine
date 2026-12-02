@@ -36878,7 +36878,7 @@
    "line": 15.5,
    "price": -110,
    "book": "fanduel",
-   "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
+   "why": "Pinnacle makes Dolphins +15; FanDuel has +15.5 (-110). Our NFL model makes Dolphins +12.5, 2.6 pts better than the market. MIA is without Malik Washington (WR, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -37537,7 +37537,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00",
   "published_at": "2026-12-01T21:01:18.556064+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-01T21:01:18.556064+00:00",
@@ -37551,21 +37551,89 @@
    "price": -115,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
-   "ev_pct": 2.26,
-   "confidence": 54.7
+   "ev_pct": -2.69,
+   "confidence": 52.0
   },
   "scout": null,
   "latest": {
-   "tier": "lean",
-   "ev_pct": 2.26,
-   "confidence": 54.7,
+   "tier": "pass",
+   "ev_pct": -2.69,
+   "confidence": 52.0,
    "line": -6.5,
    "price": -115,
    "book": "fanduel",
-   "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market. NO: new injury news since our last check is worth ~1.8 pts the sharp line hasn't absorbed yet.",
-   "flags": [
-    "our NFL model leans the other way by 4.9 pts"
+   "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market.",
+   "flags": []
+  }
+ },
+ "0db4646c964ecdff19957373fe707546|Dallas Cowboys": {
+  "id": "0db4646c964ecdff19957373fe707546",
+  "pick_key": "0db4646c964ecdff19957373fe707546|Dallas Cowboys",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "mnf",
+  "tier": "play",
+  "edges": [
+   "SEA passing vs DAL pass D: +0.08 EPA/play vs average"
+  ],
+  "matchup": "Dallas Cowboys @ Seattle Seahawks",
+  "kickoff_utc": "2026-12-08T01:15:00Z",
+  "kickoff_pt": "Mon Dec 7, 5:15 PM PST",
+  "side": "Dallas Cowboys",
+  "opponent": "Seattle Seahawks",
+  "side_is_home": false,
+  "line": 6.5,
+  "price": -105,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695453P650_3",
+  "fair_line": 7.0,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 9.33,
+  "units": 2.5,
+  "price_floor": 4.0,
+  "floor_text": "Good to +4 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": 7.0,
+  "model_home_margin": 5.1,
+  "model_weight": -0.0,
+  "hours_to_kick": 144.7,
+  "signals": [
+   "injury_news"
+  ],
+  "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market. SEA: Drew Lock (injured reserve) since our last check is worth ~2.5 pts the sharp line hasn't absorbed yet.",
+  "flags": [],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-01T11:30:31.706228+00:00",
+  "published_at": "2026-12-02T00:30:44.705073+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-02T00:30:44.705073+00:00",
+    6.5,
+    -105,
+    "draftkings"
    ]
+  ],
+  "current": {
+   "line": 6.5,
+   "price": -105,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695453P650_3",
+   "ev_pct": 9.33,
+   "confidence": 56.0
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 9.33,
+   "confidence": 56.0,
+   "line": 6.5,
+   "price": -105,
+   "book": "draftkings",
+   "why": "Pinnacle makes Cowboys +7; DraftKings has +6.5 (-105). Our NFL model makes Cowboys +5, 1.9 pts better than the market. SEA: Drew Lock (injured reserve) since our last check is worth ~2.5 pts the sharp line hasn't absorbed yet.",
+   "flags": []
   }
  }
 }
