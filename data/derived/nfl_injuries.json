@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-04T22:00:34.462292+00:00",
-  "previous_pull": "2026-12-04T21:00:33.521120+00:00",
-  "matched_absences": 76
+  "injury_pull": "2026-12-04T23:00:38.595876+00:00",
+  "previous_pull": "2026-12-04T22:00:34.462292+00:00",
+  "matched_absences": 69
  },
  "teams": {
   "ATL": {
@@ -105,8 +105,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-04T20:05Z",
-     "note": "Burrow (ankle) is listed as questionable for Sunday's game against the Browns."
+     "updated": "2026-12-04T17:34Z",
+     "note": "Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of Bengals.com reports."
     },
     {
      "player": "Tee Higgins",
@@ -281,19 +281,19 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.06,
+   "adj_points": 0.25,
    "qb_out": false,
    "absences": [
     {
      "player": "Jake Hansen",
      "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-11-29T19:43Z",
-     "note": "Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens."
+     "status": "Out",
+     "points": 0.25,
+     "updated": "2026-12-04T22:24Z",
+     "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.19,
    "new_absences": []
   },
   "JAX": {
@@ -325,7 +325,7 @@
      "note": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
     }
    ],
-   "delta_since_last_pull": 0.49,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "KC": {
@@ -437,7 +437,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.44,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIN": {
@@ -549,7 +549,7 @@
      "note": "Carter (neck) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports."
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYJ": {
@@ -569,9 +569,17 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.8,
+   "adj_points": 0.72,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Marcus Epps",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-04T22:00Z",
+     "note": "out"
+    },
     {
      "player": "Dallas Goedert",
      "pos": "TE",
@@ -587,45 +595,13 @@
      "points": 0.12,
      "updated": "2026-12-04T21:15Z",
      "note": "Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona."
-    },
-    {
-     "player": "Markel Bell",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-02T22:52Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Drew Kendall",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-02T22:53Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Cooper DeJean",
-     "pos": "DB",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-03T01:58Z",
-     "note": "DeJean (concussion) was a limited participant in Wednesday's practice,"
-    },
-    {
-     "player": "Marcus Epps",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-03T01:54Z",
-     "note": "Epps (foot) didn't participate in Philadelphia's practice Wednesday."
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": -0.08,
    "new_absences": []
   },
   "SF": {
-   "adj_points": 1.26,
+   "adj_points": 0.68,
    "qb_out": false,
    "absences": [
     {
@@ -639,25 +615,9 @@
     {
      "player": "Dominick Puni",
      "pos": "OL",
-     "status": "Doubtful",
-     "points": 0.3,
-     "updated": "2026-12-01T01:17Z",
-     "note": "Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports."
-    },
-    {
-     "player": "Renardo Green",
-     "pos": "CB",
      "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-04T00:54Z",
-     "note": "Green (knee) was a limited participant at practice Thursday."
-    },
-    {
-     "player": "Upton Stout",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-02T23:15Z",
+     "points": 0.09,
+     "updated": "2026-12-04T22:36Z",
      "note": "questionable"
     },
     {
@@ -667,25 +627,9 @@
      "points": 0.09,
      "updated": "2026-12-03T02:02Z",
      "note": "Buckner (neck) did not participate in the 49ers' practice Wednesday, Matt Barrows of The Athletic reports."
-    },
-    {
-     "player": "Ji'Ayir Brown",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-03T22:41Z",
-     "note": "Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports."
-    },
-    {
-     "player": "Dre Greenlaw",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-03T21:52Z",
-     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.58,
    "new_absences": []
   },
   "SEA": {
@@ -805,7 +749,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   }
  }
