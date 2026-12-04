@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-04T21:00:33.521120+00:00",
-  "previous_pull": "2026-12-04T18:30:35.937962+00:00",
-  "matched_absences": 83
+  "injury_pull": "2026-12-04T22:00:34.462292+00:00",
+  "previous_pull": "2026-12-04T21:00:33.521120+00:00",
+  "matched_absences": 76
  },
  "teams": {
   "ATL": {
@@ -45,17 +45,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 1.32,
-   "new_absences": [
-    {
-     "player": "Michael Penix Jr.",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-04T18:43Z",
-     "note": "Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "CAR": {
    "adj_points": 0.24,
@@ -134,25 +125,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 1.06,
-   "new_absences": [
-    {
-     "player": "Joe Burrow",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-04T20:05Z",
-     "note": "Burrow (ankle) is listed as questionable for Sunday's game against the Browns."
-    },
-    {
-     "player": "Demetrius Knight Jr.",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-04T20:09Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "CLE": {
    "adj_points": 4.48,
@@ -207,7 +181,7 @@
      "note": "Graham (shoulder) was a limited participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports."
     }
    ],
-   "delta_since_last_pull": -0.24,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DAL": {
@@ -271,7 +245,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "GB": {
@@ -279,12 +253,20 @@
    "qb_out": false,
    "absences": [
     {
+     "player": "Matthew Golden",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-04T21:30Z",
+     "note": "Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports."
+    },
+    {
      "player": "Christian Watson",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-04T17:55Z",
-     "note": "Watson (concussion/rib) is practicing Friday and appears on track to clear concussion protocol before Sunday's game at New Orleans, Rob Demovsky of ESPN.com rep"
+     "updated": "2026-12-04T21:21Z",
+     "note": "Watson (concussion) is listed as questionable for Sunday's game against the Saints."
     },
     {
      "player": "Keisean Nixon",
@@ -293,14 +275,6 @@
      "points": 0.12,
      "updated": "2026-12-03T22:18Z",
      "note": "questionable"
-    },
-    {
-     "player": "Matthew Golden",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T22:00Z",
-     "note": "Golden (ankle) was listed as a limited participant on Thursday's injury report, Matt Schneidman of The Athletic reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -323,9 +297,17 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.66,
+   "adj_points": 1.15,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Parker Washington",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-04T21:15Z",
+     "note": "Washington (shoulder) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
+    },
     {
      "player": "Walker Little",
      "pos": "OL",
@@ -335,31 +317,15 @@
      "note": "The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report."
     },
     {
-     "player": "Parker Washington",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-04T17:28Z",
-     "note": "Washington (shoulder) wasn't spotted at practice Friday, Ryan O'Halloran of the Florida Times-Union reports."
-    },
-    {
-     "player": "Jakobi Meyers",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T22:49Z",
-     "note": "Meyers (ankle) remained limited at practice Thursday."
-    },
-    {
      "player": "Brenton Strange",
      "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-03T17:46Z",
-     "note": "Strange (concussion) wasn't seen at Thursday's practice,  Ryan O'Halloran of The Florida Times-Union reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-04T21:19Z",
+     "note": "Strange (concussion) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.49,
    "new_absences": []
   },
   "KC": {
@@ -403,8 +369,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-03T23:12Z",
-     "note": "Harris (back) remained limited at practice Thursday."
+     "updated": "2026-12-04T21:50Z",
+     "note": "Harris (back) is listed as questionable for Sunday's game at Tampa Bay."
     },
     {
      "player": "Travis Burke",
@@ -415,17 +381,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.3,
-   "new_absences": [
-    {
-     "player": "Logan Taylor",
-     "pos": "G",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-04T19:18Z",
-     "note": "out"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "LA": {
    "adj_points": 1.35,
@@ -436,8 +393,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-04T05:04Z",
-     "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orang"
+     "updated": "2026-12-04T21:45Z",
+     "note": "Stafford (shoulder) did not undergo any tests or evaluations on his shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN reports."
     },
     {
      "player": "Bill Murray",
@@ -452,7 +409,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 1.54,
+   "adj_points": 1.1,
    "qb_out": false,
    "absences": [
     {
@@ -472,55 +429,15 @@
      "note": "The Dolphins placed Washington (knee) on injured reserve Tuesday."
     },
     {
-     "player": "Jason Marshall Jr.",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T02:11Z",
-     "note": "Marshall (shoulder) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
-    },
-    {
-     "player": "Chris Johnson",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T02:06Z",
-     "note": "Johnson (toe) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports."
-    },
-    {
      "player": "Aaron Brewer",
      "pos": "C",
      "status": "Questionable",
      "points": 0.1,
      "updated": "2026-12-02T23:28Z",
      "note": "questionable"
-    },
-    {
-     "player": "Greg Dulcich",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-04T00:26Z",
-     "note": "Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports."
-    },
-    {
-     "player": "Dante Trader Jr.",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-02T23:28Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Jacob Rodriguez",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-03T02:02Z",
-     "note": "Rodriguez (hand) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.44,
    "new_absences": []
   },
   "MIN": {
@@ -568,7 +485,7 @@
      "note": "Elliss (foot) did not participate in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": -0.24,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NO": {
@@ -584,20 +501,28 @@
      "note": "Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhil"
     }
    ],
-   "delta_since_last_pull": -0.14,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.46,
+   "adj_points": 0.69,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Cam Skattebo",
+     "pos": "RB",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-04T21:21Z",
+     "note": "Skattebo (calf) has been ruled out for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+    },
     {
      "player": "Malik Nabers",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-04T17:22Z",
-     "note": "Nabers (heel) isn't doing much at Friday's practice but may still play Sunday against the 49ers, according to Art Stapleton of Newsday."
+     "updated": "2026-12-04T21:25Z",
+     "note": "Nabers (heel) is listed as questionable for Sunday's contest against the 49ers, Dan Salomone of the Giants' official site reports."
     },
     {
      "player": "Deonte Banks",
@@ -616,14 +541,6 @@
      "note": "Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports."
     },
     {
-     "player": "Cam Skattebo",
-     "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-04T17:10Z",
-     "note": "Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN reports."
-    },
-    {
      "player": "Abdul Carter",
      "pos": "LB",
      "status": "Questionable",
@@ -632,7 +549,7 @@
      "note": "Carter (neck) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "NYJ": {
@@ -652,24 +569,24 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.76,
+   "adj_points": 0.8,
    "qb_out": false,
    "absences": [
     {
      "player": "Dallas Goedert",
      "pos": "TE",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-03T20:00Z",
-     "note": "Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-04T21:37Z",
+     "note": "Goedert (shoulder) has been ruled out for Sunday's contest in Arizona."
     },
     {
      "player": "DeVonta Smith",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-04T17:25Z",
-     "note": "Smith (glute/elbow) was on the field warming up Friday for a second straight day, Brooks Kubena of The Athletic reports."
+     "updated": "2026-12-04T21:15Z",
+     "note": "Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona."
     },
     {
      "player": "Markel Bell",
@@ -704,7 +621,7 @@
      "note": "Epps (foot) didn't participate in Philadelphia's practice Wednesday."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.04,
    "new_absences": []
   },
   "SF": {
@@ -716,8 +633,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-04T20:57Z",
-     "note": "out"
+     "updated": "2026-12-04T21:12Z",
+     "note": "Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports."
     },
     {
      "player": "Dominick Puni",
@@ -768,7 +685,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.62,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SEA": {
@@ -848,24 +765,13 @@
      "note": "out"
     },
     {
-     "player": "Alontae Taylor",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-04T20:53Z",
-     "note": "questionable"
-    },
-    {
      "player": "Carnell Tate",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-03T21:06Z",
-     "note": "Tate (shoulder/neck) was listed as a limited participant on Thursday's injury report."
-    }
-   ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
+     "updated": "2026-12-04T21:03Z",
+     "note": "Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday."
+    },
     {
      "player": "Alontae Taylor",
      "pos": "CB",
@@ -874,10 +780,12 @@
      "updated": "2026-12-04T20:53Z",
      "note": "questionable"
     }
-   ]
+   ],
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.69,
+   "adj_points": 0.57,
    "qb_out": false,
    "absences": [
     {
@@ -889,14 +797,6 @@
      "note": "Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports."
     },
     {
-     "player": "Treylon Burks",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T21:35Z",
-     "note": "Burks (hip) was a limited participant in Thursday's practice."
-    },
-    {
      "player": "Lucas Patrick",
      "pos": "G",
      "status": "Questionable",
@@ -905,21 +805,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "PIT": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
    "delta_since_last_pull": -0.12,
-   "new_absences": []
-  },
-  "BUF": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.07,
    "new_absences": []
   }
  }
