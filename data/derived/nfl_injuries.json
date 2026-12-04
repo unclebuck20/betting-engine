@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-04T04:00:38.461445+00:00",
-  "previous_pull": "2026-12-04T00:30:59.150451+00:00",
-  "matched_absences": 89
+  "injury_pull": "2026-12-04T05:30:32.186268+00:00",
+  "previous_pull": "2026-12-04T04:00:38.461445+00:00",
+  "matched_absences": 91
  },
  "teams": {
   "ATL": {
@@ -417,9 +417,17 @@
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.35,
+   "adj_points": 1.41,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Matthew Stafford",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-04T05:04Z",
+     "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orang"
+    },
     {
      "player": "Bill Murray",
      "pos": "OL",
@@ -427,10 +435,35 @@
      "points": 0.35,
      "updated": "2026-11-29T01:39Z",
      "note": "The Rams placed Murray (Achilles) on injured reserve Saturday."
+    },
+    {
+     "player": "Myles Garrett",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-04T05:03Z",
+     "note": "Garrett said after Thursday's Week 13 loss to Kansas City that he hurt both of his hamstrings at different points during the game but added that he expects to b"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.06,
+   "new_absences": [
+    {
+     "player": "Matthew Stafford",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-04T05:04Z",
+     "note": "Head coach Sean McVay said following Thursday's loss to the Chiefs that he thinks Stafford (shoulder) \"will get imaging done\" Friday, Adam Grosbard of The Orang"
+    },
+    {
+     "player": "Myles Garrett",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-04T05:03Z",
+     "note": "Garrett said after Thursday's Week 13 loss to Kansas City that he hurt both of his hamstrings at different points during the game but added that he expects to b"
+    }
+   ]
   },
   "MIA": {
    "adj_points": 1.16,
@@ -805,17 +838,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Renardo Green",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-04T00:54Z",
-     "note": "Green (knee) was a limited participant at practice Thursday."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SEA": {
    "adj_points": 4.31,
