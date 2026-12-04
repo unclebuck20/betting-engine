@@ -35435,7 +35435,7 @@
   "held": false,
   "odds_pulled_at": "2026-11-27T00:30:38.792647+00:00",
   "published_at": "2026-11-27T01:30:39.771550+00:00",
-  "status": "live",
+  "status": "started",
   "history": [
    [
     "2026-11-27T01:30:39.771550+00:00",
@@ -35573,7 +35573,7 @@
   "flags": [],
   "odds_pulled_at": "2026-11-27T00:30:38.792647+00:00",
   "published_at": "2026-11-27T08:30:36.030179+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-11-27T08:30:36.030179+00:00",
@@ -38002,6 +38002,75 @@
     "model total is 6.6 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ]
+  }
+ },
+ "01548e41e7ba5318bb25c9bc2a32f73d|New England Patriots": {
+  "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+  "pick_key": "01548e41e7ba5318bb25c9bc2a32f73d|New England Patriots",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "thu",
+  "tier": "play",
+  "edges": [
+   "NE passing vs MIN pass D: -0.18 EPA/play vs average",
+   "NE QB faces pressure on ~19% of dropbacks"
+  ],
+  "matchup": "Minnesota Vikings @ New England Patriots",
+  "kickoff_utc": "2026-12-11T01:15:00Z",
+  "kickoff_pt": "Thu Dec 10, 5:15 PM PST",
+  "side": "New England Patriots",
+  "opponent": "Minnesota Vikings",
+  "side_is_home": true,
+  "line": 6.5,
+  "price": -110,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243516&selectionId=50204",
+  "fair_line": 5.5,
+  "open_line": null,
+  "confidence": 54.5,
+  "ev_pct": 3.98,
+  "units": 1.0,
+  "price_floor": 6.0,
+  "floor_text": "Good to +6 at -110",
+  "fair_source": "sharp",
+  "market_home_margin": -5.3,
+  "model_home_margin": -2.9,
+  "model_weight": 0.089,
+  "hours_to_kick": 165.2,
+  "signals": [],
+  "why": "BetOnline/LowVig makes Patriots +5.5; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 2.4 pts better than the market.",
+  "flags": [],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-04T00:30:59.150451+00:00",
+  "published_at": "2026-12-04T04:01:21.089846+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-04T04:01:21.089846+00:00",
+    6.5,
+    -110,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 6.5,
+   "price": -110,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243516&selectionId=50204",
+   "ev_pct": 3.98,
+   "confidence": 54.5
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 3.98,
+   "confidence": 54.5,
+   "line": 6.5,
+   "price": -110,
+   "book": "fanduel",
+   "why": "BetOnline/LowVig makes Patriots +5.5; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 2.4 pts better than the market.",
+   "flags": []
   }
  }
 }

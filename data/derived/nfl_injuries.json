@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-04T00:30:59.150451+00:00",
-  "previous_pull": "2026-12-03T23:30:31.035109+00:00",
-  "matched_absences": 88
+  "injury_pull": "2026-12-04T04:00:38.461445+00:00",
+  "previous_pull": "2026-12-04T00:30:59.150451+00:00",
+  "matched_absences": 89
  },
  "teams": {
   "ATL": {
@@ -157,6 +157,14 @@
      "note": "The Browns placed Watson (knee) on injured reserve Tuesday."
     },
     {
+     "player": "Jerry Jeudy",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-04T00:29Z",
+     "note": "Jeudy (hip) was a limited participant at the Browns' practice Thursday."
+    },
+    {
      "player": "KC Concepcion",
      "pos": "WR",
      "status": "Questionable",
@@ -171,14 +179,6 @@
      "points": 0.12,
      "updated": "2026-12-03T18:28Z",
      "note": "Boston (quadriceps) isn't practicing Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports."
-    },
-    {
-     "player": "Jerry Jeudy",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-02T21:58Z",
-     "note": "Jeudy (hip) was limited in Wednesday's practice, Daniel Oyefusi of ESPN.com reports."
     },
     {
      "player": "Austin Barber",
@@ -381,7 +381,7 @@
      "note": "Ezeudu (foot) is officially listed as inactive for Thursday's game against the Rams."
     }
    ],
-   "delta_since_last_pull": 0.26,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LAC": {
@@ -413,7 +413,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
@@ -481,8 +481,8 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-02T23:40Z",
-     "note": "Dulcich (knee) was limited at practice Wednesday, David Furones of the South Florida Sun Sentinel reports."
+     "updated": "2026-12-04T00:26Z",
+     "note": "Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports."
     },
     {
      "player": "Dante Trader Jr.",
@@ -529,8 +529,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-02T22:31Z",
-     "note": "Hollins (ankle) was limited at practice Wednesday."
+     "updated": "2026-12-04T00:25Z",
+     "note": "Hollins (ankle) was a limited participant at the Patriots' practice Thursday."
     },
     {
      "player": "Morgan Moses",
@@ -625,8 +625,8 @@
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-01T01:12Z",
-     "note": "Mauigoa (shoulder) said Monday that he was \"fine\" after missing the last three snaps of Sunday's game at Indianapolis, Dan Duggan of The Athletic reports."
+     "updated": "2026-12-04T01:09Z",
+     "note": "Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports."
     },
     {
      "player": "Cam Skattebo",
@@ -634,7 +634,7 @@
      "status": "Questionable",
      "points": 0.07,
      "updated": "2026-12-03T21:14Z",
-     "note": "Skattebo (calf) did not participate in Thursday's practice for a second straight day."
+     "note": "Skattebo (calf) didn't participate in Thursday's practice."
     },
     {
      "player": "Abdul Carter",
@@ -737,7 +737,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 1.76,
+   "adj_points": 1.88,
    "qb_out": false,
    "absences": [
     {
@@ -755,6 +755,14 @@
      "points": 0.3,
      "updated": "2026-12-01T01:17Z",
      "note": "Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports."
+    },
+    {
+     "player": "Renardo Green",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-04T00:54Z",
+     "note": "Green (knee) was a limited participant at practice Thursday."
     },
     {
      "player": "Deebo Samuel Sr.",
@@ -797,8 +805,17 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Renardo Green",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-04T00:54Z",
+     "note": "Green (knee) was a limited participant at practice Thursday."
+    }
+   ]
   },
   "SEA": {
    "adj_points": 4.31,
@@ -817,8 +834,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
+     "updated": "2026-12-04T00:31Z",
+     "note": "Kupp (hip) was a limited participant at practice Thursday, John Boyle of the Seahawks' official site reports."
     },
     {
      "player": "Anthony Bradford",
@@ -829,57 +846,24 @@
      "note": "questionable"
     },
     {
-     "player": "Ernest Jones IV",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
-    },
-    {
      "player": "DeMarcus Lawrence",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
+     "updated": "2026-12-04T01:03Z",
+     "note": "Lawrence (shoulder) was a limited participant at practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
+    },
+    {
+     "player": "Ernest Jones IV",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-04T00:59Z",
+     "note": "Jones (knee) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
     }
    ],
-   "delta_since_last_pull": 0.31,
-   "new_absences": [
-    {
-     "player": "Cooper Kupp",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Anthony Bradford",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-03T23:37Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Ernest Jones IV",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
-    },
-    {
-     "player": "DeMarcus Lawrence",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-03T23:38Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "TEN": {
    "adj_points": 0.43,
