@@ -36709,7 +36709,7 @@
   "open_line": null,
   "confidence": 56.0,
   "ev_pct": 4.7,
-  "units": 1.0,
+  "units": 1.5,
   "price_floor": 3.5,
   "floor_text": "Good to +3.5 at -110",
   "fair_source": "consensus",
@@ -36758,18 +36758,18 @@
    "price": -110,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695549P450_1",
-   "ev_pct": 3.76,
-   "confidence": 54.4
+   "ev_pct": 4.85,
+   "confidence": 54.9
   },
   "scout": null,
   "latest": {
    "tier": "play",
-   "ev_pct": 3.76,
-   "confidence": 54.4,
+   "ev_pct": 4.85,
+   "confidence": 54.9,
    "line": 4.5,
    "price": -110,
    "book": "draftkings",
-   "why": "Pinnacle makes Cardinals +5; DraftKings has +4.5 (-110). Our NFL model makes Cardinals +1, 4.0 pts better than the market.",
+   "why": "Pinnacle makes Cardinals +5; DraftKings has +4.5 (-110). Our NFL model makes Cardinals +0.5, 4.5 pts better than the market.",
    "flags": []
   }
  },
@@ -37049,18 +37049,18 @@
    "price": -106,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306196&selectionId=50201",
-   "ev_pct": 2.38,
+   "ev_pct": 2.4,
    "confidence": 52.7
   },
   "scout": null,
   "latest": {
    "tier": "lean",
-   "ev_pct": 2.38,
+   "ev_pct": 2.4,
    "confidence": 52.7,
    "line": 16.5,
    "price": -106,
    "book": "fanduel",
-   "why": "Pinnacle makes Dolphins +16.5; FanDuel has +16.5 (-106). Our NFL model makes Dolphins +13, 3.8 pts better than the market. MIA is without Malik Washington (WR, injured reserve); injuries are worth ~0.7 pts to them by our injury model.",
+   "why": "Pinnacle makes Dolphins +16.5; FanDuel has +16.5 (-106). Our NFL model makes Dolphins +13, 3.6 pts better than the market. MIA is without Austin Jackson (T, out); injuries are worth ~0.9 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -38112,6 +38112,143 @@
    "price": -110,
    "book": "fanduel",
    "why": "BetOnline/LowVig makes Patriots +5.5; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 2.4 pts better than the market.",
+   "flags": []
+  }
+ },
+ "ae3429e95ee704c7fd001cade20072d0|Washington Commanders": {
+  "id": "ae3429e95ee704c7fd001cade20072d0",
+  "pick_key": "ae3429e95ee704c7fd001cade20072d0|Washington Commanders",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "play",
+  "edges": [
+   "TEN passing vs WAS pass D: -0.10 EPA/play vs average",
+   "WAS passing vs TEN pass D: +0.07 EPA/play vs average"
+  ],
+  "matchup": "Washington Commanders @ Tennessee Titans",
+  "kickoff_utc": "2026-12-06T18:00:00Z",
+  "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
+  "side": "Washington Commanders",
+  "opponent": "Tennessee Titans",
+  "side_is_home": false,
+  "line": -3.5,
+  "price": -112,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695682N350_3",
+  "fair_line": -4.0,
+  "open_line": null,
+  "confidence": 54.6,
+  "ev_pct": 3.3,
+  "units": 1.0,
+  "price_floor": -4.0,
+  "floor_text": "Good to -4 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": -4.1,
+  "model_home_margin": -7.9,
+  "model_weight": 0.24,
+  "hours_to_kick": 47.5,
+  "signals": [],
+  "why": "Pinnacle makes Commanders -4; DraftKings has -3.5 (-112). Our NFL model makes Commanders -8, 3.8 pts better than the market. TEN is without Dan Moore Jr. (T, out); injuries are worth ~0.9 pts to them by our injury model.",
+  "flags": [],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-04T15:00:38.463282+00:00",
+  "published_at": "2026-12-04T18:30:42.465409+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-04T18:30:42.465409+00:00",
+    -3.5,
+    -112,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": -3.5,
+   "price": -112,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695682N350_3",
+   "ev_pct": 3.3,
+   "confidence": 54.6
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 3.3,
+   "confidence": 54.6,
+   "line": -3.5,
+   "price": -112,
+   "book": "draftkings",
+   "why": "Pinnacle makes Commanders -4; DraftKings has -3.5 (-112). Our NFL model makes Commanders -8, 3.8 pts better than the market. TEN is without Dan Moore Jr. (T, out); injuries are worth ~0.9 pts to them by our injury model.",
+   "flags": []
+  }
+ },
+ "f4897f48a5351881280f7598bd826408|Over": {
+  "id": "f4897f48a5351881280f7598bd826408",
+  "pick_key": "f4897f48a5351881280f7598bd826408|Over",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "ARI passing vs PHI pass D: -0.10 EPA/play vs average",
+   "PHI passing vs ARI pass D: -0.07 EPA/play vs average"
+  ],
+  "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+  "kickoff_utc": "2026-12-06T21:05:00Z",
+  "kickoff_pt": "Sun Dec 6, 1:05 PM PST",
+  "side": "Over",
+  "opponent": "",
+  "side_is_home": true,
+  "line": 38.5,
+  "price": -104,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695549O3850_1",
+  "fair_line": 37.5,
+  "open_line": null,
+  "confidence": 52.0,
+  "ev_pct": 2.02,
+  "units": 0.5,
+  "price_floor": null,
+  "floor_text": "Only at 38.5 -108 or better",
+  "fair_source": "pinnacle",
+  "market_home_margin": 37.4,
+  "model_home_margin": 40.7,
+  "model_weight": 0.201,
+  "hours_to_kick": 50.6,
+  "signals": [],
+  "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 40.7 points from both offenses' efficiency and pace.",
+  "flags": [],
+  "odds_pulled_at": "2026-12-04T15:00:38.463282+00:00",
+  "published_at": "2026-12-04T18:30:42.465409+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-04T18:30:42.465409+00:00",
+    38.5,
+    -104,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 38.5,
+   "price": -104,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695549O3850_1",
+   "ev_pct": 2.02,
+   "confidence": 52.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 2.02,
+   "confidence": 52.0,
+   "line": 38.5,
+   "price": -104,
+   "book": "draftkings",
+   "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 40.7 points from both offenses' efficiency and pace.",
    "flags": []
   }
  }
