@@ -2,7 +2,7 @@
  "params": {
   "cfb_weight_open": 0.1,
   "cfb_weight_close": 0.0283,
-  "nfl_injury_scale": 0.6141,
+  "nfl_injury_scale": 0.522,
   "play_ev": 0.0325,
   "lean_ev": 0.02
  },
@@ -125,8 +125,15 @@
    "from": 0.7225,
    "to": 0.6141,
    "evidence": "NFL picks driven by injury news: avg closing-line value -2.17% over 15 picks"
+  },
+  {
+   "date": "2026-12-05",
+   "param": "nfl_injury_scale",
+   "from": 0.6141,
+   "to": 0.522,
+   "evidence": "NFL picks driven by injury news: avg closing-line value -1.27% over 16 picks"
   }
  ],
- "updated_at": "2026-11-29T19:01:09.995203+00:00",
+ "updated_at": "2026-12-05T19:01:57.779400+00:00",
  "last_run_note": "1 change(s)"
 }
