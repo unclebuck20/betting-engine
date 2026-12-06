@@ -3,15 +3,23 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-06T17:30:39.950474+00:00",
-  "previous_pull": "2026-12-06T16:30:41.994969+00:00",
-  "matched_absences": 42
+  "injury_pull": "2026-12-06T19:30:31.291371+00:00",
+  "previous_pull": "2026-12-06T17:30:39.950474+00:00",
+  "matched_absences": 46
  },
  "teams": {
   "ATL": {
-   "adj_points": 0.5,
-   "qb_out": false,
+   "adj_points": 4.5,
+   "qb_out": true,
    "absences": [
+    {
+     "player": "Michael Penix Jr.",
+     "pos": "QB",
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-06T18:56Z",
+     "note": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports."
+    },
     {
      "player": "Jahan Dotson",
      "pos": "WR",
@@ -21,8 +29,17 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -1.21,
-   "new_absences": []
+   "delta_since_last_pull": 4.0,
+   "new_absences": [
+    {
+     "player": "Michael Penix Jr.",
+     "pos": "QB",
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-06T18:56Z",
+     "note": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports."
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.24,
@@ -61,7 +78,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.09,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CIN": {
@@ -85,7 +102,7 @@
      "note": "Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns."
     }
    ],
-   "delta_since_last_pull": -0.62,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CLE": {
@@ -101,7 +118,7 @@
      "note": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repai"
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DAL": {
@@ -121,7 +138,7 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.75,
+   "adj_points": 0.87,
    "qb_out": false,
    "absences": [
     {
@@ -139,10 +156,27 @@
      "points": 0.25,
      "updated": "2026-12-06T01:33Z",
      "note": "Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports."
+    },
+    {
+     "player": "Penei Sewell",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-06T19:03Z",
+     "note": "Sewell (knee) has been ruled out for the rest of Sunday's game against the Falcons, Nolan Bianchi of The Detroit News reports."
     }
    ],
-   "delta_since_last_pull": 0.08,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Penei Sewell",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-06T19:03Z",
+     "note": "Sewell (knee) has been ruled out for the rest of Sunday's game against the Falcons, Nolan Bianchi of The Detroit News reports."
+    }
+   ]
   },
   "HOU": {
    "adj_points": 0.25,
@@ -221,7 +255,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -1.24,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
@@ -353,8 +387,8 @@
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-06T16:42Z",
-     "note": "inactive"
+     "updated": "2026-12-06T17:28Z",
+     "note": "Mauigoa (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
     },
     {
      "player": "Cam Skattebo",
@@ -373,7 +407,7 @@
      "note": "Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.21,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYJ": {
@@ -425,7 +459,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.85,
+   "adj_points": 0.92,
    "qb_out": false,
    "absences": [
     {
@@ -441,12 +475,29 @@
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-06T16:41Z",
-     "note": "inactive"
+     "updated": "2026-12-06T17:29Z",
+     "note": "Puni (knee) is inactive for Sunday's game against the Giants, Brooke Evans reports."
+    },
+    {
+     "player": "Malik Mustapha",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-06T18:29Z",
+     "note": "Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports."
     }
    ],
-   "delta_since_last_pull": 0.17,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Malik Mustapha",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-06T18:29Z",
+     "note": "Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports."
+    }
+   ]
   },
   "SEA": {
    "adj_points": 4.3,
@@ -509,13 +560,21 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.26,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.5,
+   "adj_points": 1.5,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Jayden Daniels",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-06T19:05Z",
+     "note": "Daniels (ankle) is questionable to return to Sunday's game against the Titans."
+    },
     {
      "player": "Antonio Williams",
      "pos": "WR",
@@ -525,15 +584,17 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.07,
-   "new_absences": []
-  },
-  "GB": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.36,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Jayden Daniels",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-06T19:05Z",
+     "note": "Daniels (ankle) is questionable to return to Sunday's game against the Titans."
+    }
+   ]
   }
  }
 }
