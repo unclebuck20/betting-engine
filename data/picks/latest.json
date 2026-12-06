@@ -1,8 +1,8 @@
 {
  "meta": {
-  "built_at": "2026-12-06T15:30:37.883474+00:00",
+  "built_at": "2026-12-06T16:30:48.820941+00:00",
   "odds_pulled_at": {
-   "nfl": "2026-12-06T15:30:32.386853+00:00",
+   "nfl": "2026-12-06T16:30:41.994969+00:00",
    "cfb": "2026-12-06T00:00:37.355008+00:00"
   },
   "params": {
@@ -30,7 +30,7 @@
  "board": {
   "sun": {
    "games": 22,
-   "passed": 17,
+   "passed": 16,
    "best_pass": null,
    "cap_applied_from": null,
    "picks": [
@@ -240,7 +240,7 @@
       "line": 3.5,
       "price": 100,
       "book": "fanduel",
-      "why": "Pinnacle makes Cardinals +4.5; FanDuel has +3.5 (+100). Our NFL model makes Cardinals +0.5, 4.0 pts better than the market.",
+      "why": "Pinnacle makes Cardinals +4.5; FanDuel has +3.5 (+100). Our NFL model makes Cardinals +0.5, 3.9 pts better than the market.",
       "flags": []
      }
     },
@@ -321,14 +321,20 @@
        17.5,
        -119,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       16.5,
+       101,
+       "draftkings"
       ]
      ],
      "current": {
-      "line": 17.5,
-      "price": -119,
+      "line": 16.5,
+      "price": 101,
       "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695718P1750_3",
-      "ev_pct": 5.41,
+      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695718P1650_3",
+      "ev_pct": 5.91,
       "confidence": 52.7
      },
      "scout": {
@@ -342,12 +348,98 @@
      },
      "latest": {
       "tier": "play",
-      "ev_pct": 5.41,
+      "ev_pct": 5.91,
       "confidence": 52.7,
       "line": 16.5,
+      "price": 101,
+      "book": "draftkings",
+      "why": "Pinnacle makes Dolphins +17; DraftKings has +16.5 (+101). Our NFL model makes Dolphins +12.5, 4.4 pts better than the market. MIA is without Austin Jackson (T, out); injuries are worth ~0.6 pts to them by our injury model.",
+      "flags": []
+     }
+    },
+    {
+     "id": "f4897f48a5351881280f7598bd826408",
+     "pick_key": "f4897f48a5351881280f7598bd826408|Over",
+     "market": "total",
+     "league": "nfl",
+     "slot": "sun",
+     "tier": "lean",
+     "edges": [
+      "ARI passing vs PHI pass D: -0.10 EPA/play vs average",
+      "PHI passing vs ARI pass D: -0.07 EPA/play vs average"
+     ],
+     "matchup": "Philadelphia Eagles @ Arizona Cardinals",
+     "kickoff_utc": "2026-12-06T21:05:00Z",
+     "kickoff_pt": "Sun Dec 6, 1:05 PM PST",
+     "side": "Over",
+     "opponent": "",
+     "side_is_home": true,
+     "line": 38.5,
+     "price": -104,
+     "book": "draftkings",
+     "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695549O3850_1",
+     "fair_line": 37.5,
+     "open_line": null,
+     "confidence": 52.0,
+     "ev_pct": 2.02,
+     "units": 1.0,
+     "price_floor": null,
+     "floor_text": "Only at 38.5 -108 or better",
+     "fair_source": "pinnacle",
+     "market_home_margin": 37.4,
+     "model_home_margin": 40.7,
+     "model_weight": 0.201,
+     "hours_to_kick": 50.6,
+     "signals": [],
+     "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 40.7 points from both offenses' efficiency and pace.",
+     "flags": [],
+     "odds_pulled_at": "2026-12-04T15:00:38.463282+00:00",
+     "published_at": "2026-12-04T18:30:42.465409+00:00",
+     "status": "live",
+     "history": [
+      [
+       "2026-12-04T18:30:42.465409+00:00",
+       38.5,
+       -104,
+       "draftkings"
+      ],
+      [
+       "2026-12-05T11:30:48.481922+00:00",
+       37.5,
+       -116,
+       "draftkings"
+      ],
+      [
+       "2026-12-06T15:01:31.307214+00:00",
+       38.5,
+       -105,
+       "fanduel"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       38.5,
+       100,
+       "fanduel"
+      ]
+     ],
+     "current": {
+      "line": 38.5,
       "price": 100,
       "book": "fanduel",
-      "why": "Pinnacle makes Dolphins +17; FanDuel has +16.5 (+100). Our NFL model makes Dolphins +12.5, 4.5 pts better than the market. MIA is without Austin Jackson (T, out); injuries are worth ~0.6 pts to them by our injury model.",
+      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306188&selectionId=7017916",
+      "ev_pct": 3.34,
+      "confidence": 51.7
+     },
+     "inj_check": null,
+     "scout": null,
+     "latest": {
+      "tier": "play",
+      "ev_pct": 3.34,
+      "confidence": 51.7,
+      "line": 38.5,
+      "price": 100,
+      "book": "fanduel",
+      "why": "Pinnacle's fair total is 37.5; FanDuel has Over 38.5 (+100). Our model projects 40.7 points from both offenses' efficiency and pace.",
       "flags": []
      }
     },
@@ -439,8 +531,8 @@
       "price": -115,
       "book": "fanduel",
       "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306198&selectionId=7017916",
-      "ev_pct": 3.13,
-      "confidence": 52.1
+      "ev_pct": 2.05,
+      "confidence": 54.6
      },
      "inj_check": null,
      "scout": {
@@ -454,12 +546,12 @@
      },
      "latest": {
       "tier": "lean",
-      "ev_pct": 3.13,
-      "confidence": 52.1,
-      "line": 37.5,
-      "price": -102,
-      "book": "draftkings",
-      "why": "Pinnacle's fair total is 36.5; DraftKings has Over 37.5 (-102). Our model projects 40.9 points from both offenses' efficiency and pace.",
+      "ev_pct": 2.05,
+      "confidence": 54.6,
+      "line": 36.5,
+      "price": -115,
+      "book": "fanduel",
+      "why": "Pinnacle's fair total is 36; FanDuel has Over 36.5 (-115). Our model projects 40.9 points from both offenses' efficiency and pace.",
       "flags": []
      }
     },
@@ -522,14 +614,20 @@
        -3.5,
        -115,
        "fanduel"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       -3.5,
+       -114,
+       "draftkings"
       ]
      ],
      "current": {
       "line": -3.5,
-      "price": -115,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306173&selectionId=42568622",
-      "ev_pct": 2.02,
+      "price": -114,
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695682N350_3",
+      "ev_pct": 2.44,
       "confidence": 54.6
      },
      "scout": {
@@ -543,12 +641,12 @@
      },
      "latest": {
       "tier": "lean",
-      "ev_pct": 2.02,
+      "ev_pct": 2.44,
       "confidence": 54.6,
       "line": -3.5,
-      "price": -115,
-      "book": "fanduel",
-      "why": "Pinnacle makes Commanders -4; FanDuel has -3.5 (-115). Our NFL model makes Commanders -8, 4.1 pts better than the market. TEN is without Chimere Dike (WR, injured reserve); injuries are worth ~0.8 pts to them by our injury model.",
+      "price": -114,
+      "book": "draftkings",
+      "why": "Pinnacle makes Commanders -4; DraftKings has -3.5 (-114). Our NFL model makes Commanders -8, 4.1 pts better than the market. TEN is without Chimere Dike (WR, injured reserve); injuries are worth ~0.8 pts to them by our injury model.",
       "flags": []
      }
     },
@@ -632,15 +730,21 @@
        6.0,
        -113,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       6.0,
+       -110,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 6.0,
-      "price": -113,
+      "price": -110,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695592P600_3",
-      "ev_pct": -1.53,
-      "confidence": 49.2
+      "ev_pct": null,
+      "confidence": null
      },
      "scout": null,
      "latest": {
@@ -838,15 +942,21 @@
        39.5,
        -112,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       39.5,
+       -103,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 39.5,
-      "price": -112,
+      "price": -103,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695523O3950_1",
-      "ev_pct": 6.0,
-      "confidence": 56.0
+      "ev_pct": 9.42,
+      "confidence": 55.5
      },
      "inj_check": null,
      "scout": {
@@ -860,14 +970,14 @@
      },
      "latest": {
       "tier": "pass",
-      "ev_pct": 6.0,
-      "confidence": 56.0,
+      "ev_pct": 9.42,
+      "confidence": 55.5,
       "line": 39.5,
-      "price": -112,
+      "price": -103,
       "book": "draftkings",
-      "why": "Pinnacle's fair total is 38.5; DraftKings has Over 39.5 (-112). Our model projects 44.8 points from both offenses' efficiency and pace.",
+      "why": "Pinnacle's fair total is 38; DraftKings has Over 39.5 (-103). Our model projects 44.8 points from both offenses' efficiency and pace.",
       "flags": [
-       "model total is 6.3 pts off the market; usually missing weather or injury news",
+       "model total is 6.8 pts off the market; usually missing weather or injury news",
        "totals backtest: 6+ pt disagreements went 45-54"
       ]
      }
@@ -953,26 +1063,32 @@
        44.5,
        -115,
        "fanduel"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       44.5,
+       -115,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 44.5,
       "price": -115,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306145&selectionId=7017916",
-      "ev_pct": -1.48,
-      "confidence": 52.7
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695604O4450_1",
+      "ev_pct": -2.78,
+      "confidence": 52.0
      },
      "inj_check": null,
      "scout": null,
      "latest": {
       "tier": "pass",
-      "ev_pct": -1.48,
-      "confidence": 52.7,
+      "ev_pct": -2.78,
+      "confidence": 52.0,
       "line": 44.5,
       "price": -115,
-      "book": "fanduel",
-      "why": "Pinnacle's fair total is 46; FanDuel has Over 44.5 (-115). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
+      "book": "draftkings",
+      "why": "Pinnacle's fair total is 45.5; DraftKings has Over 44.5 (-115). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
       "flags": []
      }
     },
@@ -1051,13 +1167,19 @@
        -6.0,
        -113,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       -6.5,
+       -105,
+       "fanduel"
       ]
      ],
      "current": {
-      "line": -6.0,
-      "price": -113,
-      "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695604N600_3",
+      "line": -6.5,
+      "price": -105,
+      "book": "fanduel",
+      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306143&selectionId=50192",
       "ev_pct": null,
       "confidence": null
      },
@@ -1070,86 +1192,6 @@
       "price": -115,
       "book": "fanduel",
       "why": "Pinnacle makes Packers -9; FanDuel has -6.5 (-115). Our NFL model makes Packers -4, 4.9 pts worse than the market.",
-      "flags": []
-     }
-    },
-    {
-     "id": "f4897f48a5351881280f7598bd826408",
-     "pick_key": "f4897f48a5351881280f7598bd826408|Over",
-     "market": "total",
-     "league": "nfl",
-     "slot": "sun",
-     "tier": "lean",
-     "edges": [
-      "ARI passing vs PHI pass D: -0.10 EPA/play vs average",
-      "PHI passing vs ARI pass D: -0.07 EPA/play vs average"
-     ],
-     "matchup": "Philadelphia Eagles @ Arizona Cardinals",
-     "kickoff_utc": "2026-12-06T21:05:00Z",
-     "kickoff_pt": "Sun Dec 6, 1:05 PM PST",
-     "side": "Over",
-     "opponent": "",
-     "side_is_home": true,
-     "line": 38.5,
-     "price": -104,
-     "book": "draftkings",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695549O3850_1",
-     "fair_line": 37.5,
-     "open_line": null,
-     "confidence": 52.0,
-     "ev_pct": 2.02,
-     "units": 0.5,
-     "price_floor": null,
-     "floor_text": "Only at 38.5 -108 or better",
-     "fair_source": "pinnacle",
-     "market_home_margin": 37.4,
-     "model_home_margin": 40.7,
-     "model_weight": 0.201,
-     "hours_to_kick": 50.6,
-     "signals": [],
-     "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 40.7 points from both offenses' efficiency and pace.",
-     "flags": [],
-     "odds_pulled_at": "2026-12-04T15:00:38.463282+00:00",
-     "published_at": "2026-12-04T18:30:42.465409+00:00",
-     "status": "faded",
-     "history": [
-      [
-       "2026-12-04T18:30:42.465409+00:00",
-       38.5,
-       -104,
-       "draftkings"
-      ],
-      [
-       "2026-12-05T11:30:48.481922+00:00",
-       37.5,
-       -116,
-       "draftkings"
-      ],
-      [
-       "2026-12-06T15:01:31.307214+00:00",
-       38.5,
-       -105,
-       "fanduel"
-      ]
-     ],
-     "current": {
-      "line": 38.5,
-      "price": -105,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306188&selectionId=7017916",
-      "ev_pct": 1.54,
-      "confidence": 52.0
-     },
-     "inj_check": null,
-     "scout": null,
-     "latest": {
-      "tier": "pass",
-      "ev_pct": 1.54,
-      "confidence": 52.0,
-      "line": 38.5,
-      "price": -105,
-      "book": "fanduel",
-      "why": "Pinnacle's fair total is 37.5; FanDuel has Over 38.5 (-105). Our model projects 40.7 points from both offenses' efficiency and pace.",
       "flags": []
      }
     },
@@ -1373,13 +1415,19 @@
        42.5,
        -105,
        "fanduel"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       42.5,
+       -102,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 42.5,
-      "price": -105,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306105&selectionId=7017917",
+      "price": -102,
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695473U4250_3",
       "ev_pct": null,
       "confidence": null
      },
@@ -1515,11 +1563,17 @@
        41.5,
        -109,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       41.5,
+       -106,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 41.5,
-      "price": -109,
+      "price": -106,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695682U4150_3",
       "ev_pct": null,
@@ -1634,25 +1688,31 @@
        -7.0,
        -115,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       -7.0,
+       -112,
+       "fanduel"
       ]
      ],
      "current": {
       "line": -7.0,
-      "price": -115,
-      "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695540N700_3",
-      "ev_pct": -0.92,
+      "price": -112,
+      "book": "fanduel",
+      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306153&selectionId=43010249",
+      "ev_pct": 0.25,
       "confidence": 53.0
      },
      "scout": null,
      "latest": {
       "tier": "pass",
-      "ev_pct": -0.92,
+      "ev_pct": 0.25,
       "confidence": 53.0,
       "line": -7.0,
-      "price": -115,
-      "book": "draftkings",
-      "why": "Pinnacle makes 49ers -9; DraftKings has -7 (-115). Our NFL model makes 49ers -7.5, 1.4 pts worse than the market. SF is without Deebo Samuel Sr. (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
+      "price": -112,
+      "book": "fanduel",
+      "why": "Pinnacle makes 49ers -9; FanDuel has -7 (-112). Our NFL model makes 49ers -7.5, 1.4 pts worse than the market. SF is without Deebo Samuel Sr. (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
       "flags": []
      }
     },
@@ -1747,11 +1807,17 @@
        7.0,
        -101,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       7.0,
+       -104,
+       "draftkings"
       ]
      ],
      "current": {
       "line": 7.0,
-      "price": -101,
+      "price": -104,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695523P700_1",
       "ev_pct": null,
@@ -1872,11 +1938,17 @@
        -6.5,
        -113,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       -6.5,
+       -115,
+       "draftkings"
       ]
      ],
      "current": {
       "line": -6.5,
-      "price": -113,
+      "price": -115,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695521N650_3",
       "ev_pct": null,
@@ -1895,7 +1967,7 @@
      }
     }
    ],
-   "units_live": 5.5
+   "units_live": 6.5
   },
   "snf": {
    "games": 2,
@@ -1917,13 +1989,13 @@
     "opponent": "",
     "side_is_home": true,
     "line": 36.5,
-    "price": -109,
-    "book": "draftkings",
-    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695495O3650_1",
+    "price": -105,
+    "book": "fanduel",
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306228&selectionId=7017916",
     "fair_line": 35.0,
     "open_line": null,
     "confidence": 53.1,
-    "ev_pct": 1.9,
+    "ev_pct": 3.76,
     "units": 0.0,
     "price_floor": 36.5,
     "floor_text": "Good to over 36.5 at -110",
@@ -1931,14 +2003,14 @@
     "market_home_margin": 35.0,
     "model_home_margin": 43.6,
     "model_weight": 0.203,
-    "hours_to_kick": 9.8,
+    "hours_to_kick": 8.8,
     "signals": [],
-    "why": "Pinnacle's fair total is 35; DraftKings has Over 36.5 (-109). Our model projects 43.6 points from both offenses' efficiency and pace.",
+    "why": "Pinnacle's fair total is 35; FanDuel has Over 36.5 (-105). Our model projects 43.6 points from both offenses' efficiency and pace.",
     "flags": [
      "model total is 8.6 pts off the market; usually missing weather or injury news",
      "totals backtest: 6+ pt disagreements went 45-54"
     ],
-    "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+    "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
    },
    "cap_applied_from": null,
    "picks": [
@@ -2028,26 +2100,32 @@
        36.5,
        -109,
        "draftkings"
+      ],
+      [
+       "2026-12-06T16:30:48.820941+00:00",
+       36.5,
+       -105,
+       "fanduel"
       ]
      ],
      "current": {
       "line": 36.5,
-      "price": -109,
-      "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695495O3650_1",
-      "ev_pct": 1.9,
+      "price": -105,
+      "book": "fanduel",
+      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306228&selectionId=7017916",
+      "ev_pct": 3.76,
       "confidence": 53.1
      },
      "inj_check": null,
      "scout": null,
      "latest": {
       "tier": "pass",
-      "ev_pct": 1.9,
+      "ev_pct": 3.76,
       "confidence": 53.1,
       "line": 36.5,
-      "price": -109,
-      "book": "draftkings",
-      "why": "Pinnacle's fair total is 35; DraftKings has Over 36.5 (-109). Our model projects 43.6 points from both offenses' efficiency and pace.",
+      "price": -105,
+      "book": "fanduel",
+      "why": "Pinnacle's fair total is 35; FanDuel has Over 36.5 (-105). Our model projects 43.6 points from both offenses' efficiency and pace.",
       "flags": [
        "model total is 8.6 pts off the market; usually missing weather or injury news",
        "totals backtest: 6+ pt disagreements went 45-54"
@@ -2091,14 +2169,14 @@
     "market_home_margin": 52.3,
     "model_home_margin": 46.3,
     "model_weight": 0.291,
-    "hours_to_kick": 33.7,
+    "hours_to_kick": 32.7,
     "signals": [],
     "why": "Pinnacle's fair total is 52.5; DraftKings has Under 51.5 (-107). Our model projects 46.3 points from both offenses' efficiency and pace.",
     "flags": [
      "model total is 6.0 pts off the market; usually missing weather or injury news",
      "totals backtest: 6+ pt disagreements went 45-54"
     ],
-    "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+    "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
    },
    "cap_applied_from": null,
    "picks": [
@@ -2277,8 +2355,49 @@
   },
   "thu": {
    "games": 2,
-   "passed": 1,
-   "best_pass": null,
+   "passed": 2,
+   "best_pass": {
+    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+    "pick_key": "01548e41e7ba5318bb25c9bc2a32f73d|New England Patriots",
+    "market": "spread",
+    "league": "nfl",
+    "slot": "thu",
+    "tier": "pass",
+    "edges": [
+     "NE passing vs MIN pass D: -0.18 EPA/play vs average",
+     "NE QB faces pressure on ~19% of dropbacks"
+    ],
+    "matchup": "Minnesota Vikings @ New England Patriots",
+    "kickoff_utc": "2026-12-11T01:15:00Z",
+    "kickoff_pt": "Thu Dec 10, 5:15 PM PST",
+    "side": "New England Patriots",
+    "opponent": "Minnesota Vikings",
+    "side_is_home": true,
+    "line": 6.5,
+    "price": -110,
+    "book": "fanduel",
+    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243516&selectionId=50204",
+    "fair_line": 6.0,
+    "open_line": null,
+    "confidence": 53.2,
+    "ev_pct": 1.55,
+    "units": 0.0,
+    "price_floor": 6.5,
+    "floor_text": "Good to +6.5 at -110",
+    "fair_source": "consensus",
+    "market_home_margin": -5.8,
+    "model_home_margin": -2.8,
+    "model_weight": 0.17,
+    "hours_to_kick": 104.7,
+    "signals": [],
+    "why": "The market average makes Patriots +6; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 3.0 pts better than the market.",
+    "flags": [
+     "no sharp book has this game, so the fair line is a market average"
+    ],
+    "inj_check": null,
+    "held": false,
+    "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
+   },
    "cap_applied_from": null,
    "picks": [
     {
@@ -2321,7 +2440,7 @@
      "held": false,
      "odds_pulled_at": "2026-12-04T00:30:59.150451+00:00",
      "published_at": "2026-12-04T04:01:21.089846+00:00",
-     "status": "live",
+     "status": "faded",
      "history": [
       [
        "2026-12-04T04:01:21.089846+00:00",
@@ -2335,23 +2454,25 @@
       "price": -110,
       "book": "fanduel",
       "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243516&selectionId=50204",
-      "ev_pct": 3.98,
-      "confidence": 54.5
+      "ev_pct": 1.55,
+      "confidence": 53.2
      },
      "scout": null,
      "latest": {
-      "tier": "play",
-      "ev_pct": 3.98,
-      "confidence": 54.5,
+      "tier": "pass",
+      "ev_pct": 1.55,
+      "confidence": 53.2,
       "line": 6.5,
       "price": -110,
       "book": "fanduel",
-      "why": "BetOnline/LowVig makes Patriots +5.5; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 2.6 pts better than the market.",
-      "flags": []
+      "why": "The market average makes Patriots +6; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 3.0 pts better than the market.",
+      "flags": [
+       "no sharp book has this game, so the fair line is a market average"
+      ]
      }
     }
    ],
-   "units_live": 1.0
+   "units_live": 0
   },
   "sat": {
    "games": 1,
@@ -2385,7 +2506,7 @@
     "market_home_margin": 0.0,
     "model_home_margin": 2.2,
     "model_weight": 0.064,
-    "hours_to_kick": 148.5,
+    "hours_to_kick": 147.5,
     "signals": [],
     "why": "BetOnline/LowVig makes Army PK; FanDuel has +1.5 (-120). Our in-season power ratings have Army 2.2 pts better than the market.",
     "flags": [
@@ -2419,27 +2540,27 @@
    "opponent": "Detroit Lions",
    "side_is_home": true,
    "line": 6.5,
-   "price": -105,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306113&selectionId=50199",
+   "price": -104,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695521P650_1",
    "fair_line": 6.0,
    "open_line": null,
-   "confidence": 49.8,
-   "ev_pct": -2.77,
+   "confidence": 50.4,
+   "ev_pct": -1.21,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at +6.5 +101 or better",
+   "floor_text": "Only at +6.5 -101 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": -6.1,
+   "market_home_margin": -5.9,
    "model_home_margin": -7.7,
    "model_weight": -0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle makes Falcons +6; FanDuel has +6.5 (-105). Our NFL model makes Falcons +7.5, 1.6 pts worse than the market.",
+   "why": "Pinnacle makes Falcons +6; DraftKings has +6.5 (-104). Our NFL model makes Falcons +7.5, 1.8 pts worse than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "c94419ba8fb818fc36a5b21b526aab75",
@@ -2473,14 +2594,14 @@
    "market_home_margin": 55.5,
    "model_home_margin": 46.8,
    "model_weight": 0.2,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
    "why": "Pinnacle's fair total is 55.5; DraftKings has Under 54.5 (-108). Our model projects 46.8 points from both offenses' efficiency and pace.",
    "flags": [
     "model total is 8.7 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -2511,13 +2632,13 @@
    "market_home_margin": 3.7,
    "model_home_margin": 3.7,
    "model_weight": -0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
    "why": "Pinnacle makes Jaguars +3.5; DraftKings has +3 (-101). JAX is without Parker Washington (WR, out); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -2534,25 +2655,25 @@
    "opponent": "",
    "side_is_home": true,
    "line": 42.5,
-   "price": -111,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695473O4250_1",
-   "fair_line": 42.0,
+   "price": -114,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306105&selectionId=7017916",
+   "fair_line": 43.0,
    "open_line": null,
-   "confidence": 52.2,
-   "ev_pct": -0.86,
+   "confidence": 52.8,
+   "ev_pct": -0.8,
    "units": 0.0,
-   "price_floor": null,
-   "floor_text": "Only at 42.5 -109 or better",
+   "price_floor": 42.5,
+   "floor_text": "Good to over 42.5 at -110",
    "fair_source": "pinnacle",
-   "market_home_margin": 42.2,
+   "market_home_margin": 42.8,
    "model_home_margin": 46.1,
-   "model_weight": 0.246,
-   "hours_to_kick": 2.5,
+   "model_weight": 0.201,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle's fair total is 42; DraftKings has Over 42.5 (-111). Our model projects 46.1 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 43; FanDuel has Over 42.5 (-114). Our model projects 46.1 points from both offenses' efficiency and pace.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "b447fab53534af892f98a74eae26c1c6",
@@ -2586,13 +2707,13 @@
    "market_home_margin": -9.0,
    "model_home_margin": -7.5,
    "model_weight": 0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
    "why": "Pinnacle makes Bengals -9; FanDuel has -7 (-110). Our NFL model makes Bengals -7.5, 1.5 pts worse than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "b447fab53534af892f98a74eae26c1c6",
@@ -2612,28 +2733,28 @@
    "opponent": "",
    "side_is_home": true,
    "line": 39.5,
-   "price": -112,
+   "price": -103,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695523O3950_1",
-   "fair_line": 38.5,
+   "fair_line": 38.0,
    "open_line": null,
-   "confidence": 56.0,
-   "ev_pct": 6.0,
+   "confidence": 55.5,
+   "ev_pct": 9.42,
    "units": 0.0,
-   "price_floor": 40.5,
-   "floor_text": "Good to over 40.5 at -110",
+   "price_floor": 40.0,
+   "floor_text": "Good to over 40 at -110",
    "fair_source": "pinnacle",
-   "market_home_margin": 38.5,
+   "market_home_margin": 38.0,
    "model_home_margin": 44.8,
-   "model_weight": 0.279,
-   "hours_to_kick": 2.5,
+   "model_weight": 0.258,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle's fair total is 38.5; DraftKings has Over 39.5 (-112). Our model projects 44.8 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 38; DraftKings has Over 39.5 (-103). Our model projects 44.8 points from both offenses' efficiency and pace.",
    "flags": [
-    "model total is 6.3 pts off the market; usually missing weather or injury news",
+    "model total is 6.8 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "Burrow (ankle) questionable but expected to play; rain and 12-18 mph wind forecast since Dec 4, before line posted at 40.5. Watch Burrow inactives.",
@@ -2661,28 +2782,28 @@
    "side": "New Orleans Saints",
    "opponent": "Green Bay Packers",
    "side_is_home": true,
-   "line": 6.0,
-   "price": -106,
+   "line": 6.5,
+   "price": -110,
    "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695604P600_1",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695604P650_1",
    "fair_line": 5.5,
    "open_line": null,
-   "confidence": 50.9,
-   "ev_pct": -0.97,
+   "confidence": 52.6,
+   "ev_pct": 0.42,
    "units": 0.0,
-   "price_floor": null,
-   "floor_text": "Only at +6 -104 or better",
+   "price_floor": 6.5,
+   "floor_text": "Good to +6.5 at -110",
    "fair_source": "pinnacle",
    "market_home_margin": -5.4,
    "model_home_margin": -4.0,
    "model_weight": 0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle makes Saints +5.5; DraftKings has +6 (-106). Our NFL model makes Saints +4, 1.4 pts better than the market.",
+   "why": "Pinnacle makes Saints +5.5; DraftKings has +6.5 (-110). Our NFL model makes Saints +4, 1.4 pts better than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "1ccb61b811b7aae4270df22a67e6459f",
@@ -2703,28 +2824,28 @@
    "side_is_home": true,
    "line": 44.5,
    "price": -115,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306145&selectionId=7017916",
-   "fair_line": 46.0,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695604O4450_1",
+   "fair_line": 45.5,
    "open_line": null,
-   "confidence": 52.7,
-   "ev_pct": -1.48,
+   "confidence": 52.0,
+   "ev_pct": -2.78,
    "units": 0.0,
-   "price_floor": 44.5,
-   "floor_text": "Good to over 44.5 at -110",
+   "price_floor": null,
+   "floor_text": "Only at 44.5 -108 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": 45.9,
+   "market_home_margin": 45.7,
    "model_home_margin": 47.5,
    "model_weight": 0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle's fair total is 46; FanDuel has Over 44.5 (-115). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
+   "why": "Pinnacle's fair total is 45.5; DraftKings has Over 44.5 (-115). Our model projects 47.5 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "f8a92363386bd337975650879086cca6",
-   "pick_key": "f8a92363386bd337975650879086cca6|Los Angeles Chargers",
+   "pick_key": "f8a92363386bd337975650879086cca6|Tampa Bay Buccaneers",
    "market": "spread",
    "league": "nfl",
    "slot": "sun",
@@ -2735,31 +2856,31 @@
    "matchup": "Los Angeles Chargers @ Tampa Bay Buccaneers",
    "kickoff_utc": "2026-12-06T18:00:00Z",
    "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
-   "side": "Los Angeles Chargers",
-   "opponent": "Tampa Bay Buccaneers",
-   "side_is_home": false,
-   "line": 5.5,
-   "price": 100,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306163&selectionId=12481798",
-   "fair_line": 6.0,
+   "side": "Tampa Bay Buccaneers",
+   "opponent": "Los Angeles Chargers",
+   "side_is_home": true,
+   "line": -6.0,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695592N600_1",
+   "fair_line": -6.5,
    "open_line": null,
-   "confidence": 49.2,
-   "ev_pct": -1.53,
+   "confidence": 50.2,
+   "ev_pct": -3.92,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at +5.5 +103 or better",
+   "floor_text": "Only at -6 -101 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": 6.1,
+   "market_home_margin": 6.4,
    "model_home_margin": 7.2,
    "model_weight": 0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle makes Chargers +6; FanDuel has +5.5 (+100). Our NFL model makes Chargers +7, 1.1 pts worse than the market.",
+   "why": "Pinnacle makes Buccaneers -6.5; DraftKings has -6 (-110).",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "f8a92363386bd337975650879086cca6",
@@ -2792,11 +2913,11 @@
    "market_home_margin": 41.8,
    "model_home_margin": 41.3,
    "model_weight": -0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
    "why": "Pinnacle's fair total is 42; FanDuel has Over 41.5 (-110).",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "a5495c3360b3bb13da76ba23a675c9ef",
@@ -2815,13 +2936,13 @@
    "opponent": "New York Giants",
    "side_is_home": false,
    "line": -7.0,
-   "price": -115,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695540N700_3",
+   "price": -112,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306153&selectionId=43010249",
    "fair_line": -9.0,
    "open_line": null,
    "confidence": 53.0,
-   "ev_pct": -0.92,
+   "ev_pct": 0.25,
    "units": 0.0,
    "price_floor": -7.0,
    "floor_text": "Good to -7 at -110",
@@ -2829,17 +2950,17 @@
    "market_home_margin": -9.0,
    "model_home_margin": -7.6,
    "model_weight": 0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle makes 49ers -9; DraftKings has -7 (-115). Our NFL model makes 49ers -7.5, 1.4 pts worse than the market. SF is without Deebo Samuel Sr. (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
+   "why": "Pinnacle makes 49ers -9; FanDuel has -7 (-112). Our NFL model makes 49ers -7.5, 1.4 pts worse than the market. SF is without Deebo Samuel Sr. (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "a5495c3360b3bb13da76ba23a675c9ef",
-   "pick_key": "a5495c3360b3bb13da76ba23a675c9ef|Under",
+   "pick_key": "a5495c3360b3bb13da76ba23a675c9ef|Over",
    "market": "total",
    "league": "nfl",
    "slot": "sun",
@@ -2850,29 +2971,29 @@
    "matchup": "San Francisco 49ers @ New York Giants",
    "kickoff_utc": "2026-12-06T18:00:00Z",
    "kickoff_pt": "Sun Dec 6, 10:00 AM PST",
-   "side": "Under",
+   "side": "Over",
    "opponent": "",
-   "side_is_home": false,
+   "side_is_home": true,
    "line": 47.5,
-   "price": -110,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306155&selectionId=7017917",
+   "price": -107,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695540O4750_1",
    "fair_line": 48.0,
    "open_line": null,
-   "confidence": 50.4,
-   "ev_pct": -3.83,
+   "confidence": 49.8,
+   "ev_pct": -3.7,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at 47.5 -102 or better",
+   "floor_text": "Only at 47.5 +101 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": 48.1,
+   "market_home_margin": 48.2,
    "model_home_margin": 47.5,
    "model_weight": -0.0,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle's fair total is 48; FanDuel has Under 47.5 (-110).",
+   "why": "Pinnacle's fair total is 48; DraftKings has Over 47.5 (-107).",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "ae3429e95ee704c7fd001cade20072d0",
@@ -2892,13 +3013,13 @@
    "opponent": "Tennessee Titans",
    "side_is_home": false,
    "line": -3.5,
-   "price": -115,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306173&selectionId=42568622",
+   "price": -114,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695682N350_3",
    "fair_line": -4.0,
    "open_line": null,
    "confidence": 54.6,
-   "ev_pct": 2.02,
+   "ev_pct": 2.44,
    "units": 0.5,
    "price_floor": -4.0,
    "floor_text": "Good to -4 at -110",
@@ -2906,13 +3027,13 @@
    "market_home_margin": -3.9,
    "model_home_margin": -8.0,
    "model_weight": 0.256,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle makes Commanders -4; FanDuel has -3.5 (-115). Our NFL model makes Commanders -8, 4.1 pts better than the market. TEN is without Chimere Dike (WR, injured reserve); injuries are worth ~0.8 pts to them by our injury model.",
+   "why": "Pinnacle makes Commanders -4; DraftKings has -3.5 (-114). Our NFL model makes Commanders -8, 4.1 pts better than the market. TEN is without Chimere Dike (WR, injured reserve); injuries are worth ~0.8 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "Titans rule out three OL (T Moore, G Slater, G Zavala) plus WR Dike; Daniels full all week. Nashville storms and 20 mph wind hit totals more than sides.",
@@ -2942,24 +3063,24 @@
    "side_is_home": true,
    "line": 41.5,
    "price": -110,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695682O4150_1",
-   "fair_line": 40.5,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306175&selectionId=7017916",
+   "fair_line": 41.5,
    "open_line": null,
-   "confidence": 50.8,
-   "ev_pct": -3.04,
+   "confidence": 51.4,
+   "ev_pct": -1.8,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at 41.5 -103 or better",
+   "floor_text": "Only at 41.5 -106 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": 40.7,
+   "market_home_margin": 41.3,
    "model_home_margin": 44.8,
-   "model_weight": 0.257,
-   "hours_to_kick": 2.5,
+   "model_weight": 0.216,
+   "hours_to_kick": 1.5,
    "signals": [],
-   "why": "Pinnacle's fair total is 40.5; DraftKings has Over 41.5 (-110). Our model projects 44.8 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 41.5; FanDuel has Over 41.5 (-110). Our model projects 44.8 points from both offenses' efficiency and pace.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "f4897f48a5351881280f7598bd826408",
@@ -2990,16 +3111,16 @@
    "price_floor": null,
    "floor_text": "Only at +3.5 -108 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": -4.4,
+   "market_home_margin": -4.3,
    "model_home_margin": -0.4,
-   "model_weight": 0.248,
-   "hours_to_kick": 5.6,
+   "model_weight": 0.241,
+   "hours_to_kick": 4.6,
    "signals": [],
-   "why": "Pinnacle makes Cardinals +4.5; FanDuel has +3.5 (+100). Our NFL model makes Cardinals +0.5, 4.0 pts better than the market.",
+   "why": "Pinnacle makes Cardinals +4.5; FanDuel has +3.5 (+100). Our NFL model makes Cardinals +0.5, 3.9 pts better than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "Model already has Slovis (Beck out 3rd week) vs Milton; PHI without Goedert, Epps, CB Jones; D. Smith questionable. Line back to 3.5.",
@@ -3016,7 +3137,7 @@
    "market": "total",
    "league": "nfl",
    "slot": "sun",
-   "tier": "pass",
+   "tier": "play",
    "edges": [
     "ARI passing vs PHI pass D: -0.10 EPA/play vs average",
     "PHI passing vs ARI pass D: -0.07 EPA/play vs average"
@@ -3028,25 +3149,25 @@
    "opponent": "",
    "side_is_home": true,
    "line": 38.5,
-   "price": -105,
+   "price": 100,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306188&selectionId=7017916",
    "fair_line": 37.5,
    "open_line": null,
-   "confidence": 52.0,
-   "ev_pct": 1.54,
-   "units": 0.0,
+   "confidence": 51.7,
+   "ev_pct": 3.34,
+   "units": 1.0,
    "price_floor": null,
-   "floor_text": "Only at 38.5 -108 or better",
+   "floor_text": "Only at 38.5 -107 or better",
    "fair_source": "pinnacle",
-   "market_home_margin": 37.5,
+   "market_home_margin": 37.3,
    "model_home_margin": 40.7,
-   "model_weight": 0.191,
-   "hours_to_kick": 5.6,
+   "model_weight": 0.209,
+   "hours_to_kick": 4.6,
    "signals": [],
-   "why": "Pinnacle's fair total is 37.5; FanDuel has Over 38.5 (-105). Our model projects 40.7 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 37.5; FanDuel has Over 38.5 (+100). Our model projects 40.7 points from both offenses' efficiency and pace.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "9a55467e1cd6310ae2af20d8154612e1",
@@ -3066,27 +3187,27 @@
    "opponent": "Denver Broncos",
    "side_is_home": false,
    "line": 16.5,
-   "price": 100,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306196&selectionId=50201",
+   "price": 101,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695718P1650_3",
    "fair_line": 17.0,
    "open_line": null,
    "confidence": 52.7,
-   "ev_pct": 5.41,
+   "ev_pct": 5.91,
    "units": 1.5,
    "price_floor": 16.5,
    "floor_text": "Good to +16.5 at -110",
    "fair_source": "pinnacle",
-   "market_home_margin": 17.1,
+   "market_home_margin": 17.0,
    "model_home_margin": 12.6,
-   "model_weight": 0.277,
-   "hours_to_kick": 5.6,
+   "model_weight": 0.272,
+   "hours_to_kick": 4.6,
    "signals": [],
-   "why": "Pinnacle makes Dolphins +17; FanDuel has +16.5 (+100). Our NFL model makes Dolphins +12.5, 4.5 pts better than the market. MIA is without Austin Jackson (T, out); injuries are worth ~0.6 pts to them by our injury model.",
+   "why": "Pinnacle makes Dolphins +17; DraftKings has +16.5 (+101). Our NFL model makes Dolphins +12.5, 4.4 pts better than the market. MIA is without Austin Jackson (T, out); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "McCord start with Willis, Achane, Sieler out is known and in the 15.5-to-16.5 move; Broncos fully healthy; light wind, snow mostly pregame.",
@@ -3114,26 +3235,26 @@
    "side": "Over",
    "opponent": "",
    "side_is_home": true,
-   "line": 37.5,
-   "price": -102,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695718O3750_1",
-   "fair_line": 36.5,
+   "line": 36.5,
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306198&selectionId=7017916",
+   "fair_line": 36.0,
    "open_line": null,
-   "confidence": 52.1,
-   "ev_pct": 3.13,
+   "confidence": 54.6,
+   "ev_pct": 2.05,
    "units": 0.5,
-   "price_floor": null,
-   "floor_text": "Only at 37.5 -109 or better",
+   "price_floor": 37.0,
+   "floor_text": "Good to over 37 at -110",
    "fair_source": "pinnacle",
-   "market_home_margin": 36.4,
+   "market_home_margin": 36.0,
    "model_home_margin": 40.9,
-   "model_weight": 0.277,
-   "hours_to_kick": 5.6,
+   "model_weight": 0.295,
+   "hours_to_kick": 4.6,
    "signals": [],
-   "why": "Pinnacle's fair total is 36.5; DraftKings has Over 37.5 (-102). Our model projects 40.9 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 36; FanDuel has Over 36.5 (-115). Our model projects 40.9 points from both offenses' efficiency and pace.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "Denver snow mostly pregame, tapering by halftime; wind 3-8 mph; Pinnacle already at 35, so weather looks priced. McCord at QB already known.",
@@ -3177,13 +3298,13 @@
    "market_home_margin": -10.2,
    "model_home_margin": -3.9,
    "model_weight": 0.277,
-   "hours_to_kick": 5.9,
+   "hours_to_kick": 4.9,
    "signals": [],
    "why": "Pinnacle makes Patriots +10; DraftKings has +8.5 (-110). Our NFL model makes Patriots +4, 6.3 pts better than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00",
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00",
    "scout": {
     "verdict": "agree",
     "reason": "Maye (fibula) out since Nov 20, DeVito 2nd start, already in model and line; NE without Barmore, CB Davis; Foxborough clear, mild wind.",
@@ -3227,11 +3348,11 @@
    "market_home_margin": 45.4,
    "model_home_margin": 42.1,
    "model_weight": 0.197,
-   "hours_to_kick": 5.9,
+   "hours_to_kick": 4.9,
    "signals": [],
    "why": "Pinnacle's fair total is 45.5; DraftKings has Under 44.5 (-109). Our model projects 42.1 points from both offenses' efficiency and pace.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "c186c605febd6370b292469c9151cfb3",
@@ -3265,13 +3386,13 @@
    "market_home_margin": 7.1,
    "model_home_margin": 7.7,
    "model_weight": 0.0,
-   "hours_to_kick": 5.9,
+   "hours_to_kick": 4.9,
    "signals": [],
    "why": "Pinnacle makes Panthers +7; DraftKings has +7 (-108).",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "c186c605febd6370b292469c9151cfb3",
@@ -3305,11 +3426,11 @@
    "market_home_margin": 45.0,
    "model_home_margin": 44.7,
    "model_weight": -0.0,
-   "hours_to_kick": 5.9,
+   "hours_to_kick": 4.9,
    "signals": [],
    "why": "Pinnacle's fair total is 45; DraftKings has Under 44.5 (-106). Indoors, so no weather adjustment.",
    "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -3342,13 +3463,13 @@
    "market_home_margin": -0.4,
    "model_home_margin": -2.3,
    "model_weight": -0.0,
-   "hours_to_kick": 9.8,
+   "hours_to_kick": 8.8,
    "signals": [],
    "why": "Pinnacle makes Steelers +0.5; DraftKings has +2.5 (-111). Our NFL model makes Steelers +2.5, 1.9 pts worse than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "26bf8e165d2d273ed0772a355f07ab16",
@@ -3367,13 +3488,13 @@
    "opponent": "",
    "side_is_home": true,
    "line": 36.5,
-   "price": -109,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695495O3650_1",
+   "price": -105,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.628306228&selectionId=7017916",
    "fair_line": 35.0,
    "open_line": null,
    "confidence": 53.1,
-   "ev_pct": 1.9,
+   "ev_pct": 3.76,
    "units": 0.0,
    "price_floor": 36.5,
    "floor_text": "Good to over 36.5 at -110",
@@ -3381,14 +3502,14 @@
    "market_home_margin": 35.0,
    "model_home_margin": 43.6,
    "model_weight": 0.203,
-   "hours_to_kick": 9.8,
+   "hours_to_kick": 8.8,
    "signals": [],
-   "why": "Pinnacle's fair total is 35; DraftKings has Over 36.5 (-109). Our model projects 43.6 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 35; FanDuel has Over 36.5 (-105). Our model projects 43.6 points from both offenses' efficiency and pace.",
    "flags": [
     "model total is 8.6 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "0db4646c964ecdff19957373fe707546",
@@ -3421,13 +3542,13 @@
    "market_home_margin": 7.3,
    "model_home_margin": 5.0,
    "model_weight": 0.073,
-   "hours_to_kick": 33.7,
+   "hours_to_kick": 32.7,
    "signals": [],
    "why": "Pinnacle makes Cowboys +7.5; DraftKings has +7 (-112). Our NFL model makes Cowboys +5, 2.3 pts better than the market.",
    "flags": [],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "0db4646c964ecdff19957373fe707546",
@@ -3460,14 +3581,14 @@
    "market_home_margin": 52.3,
    "model_home_margin": 46.3,
    "model_weight": 0.291,
-   "hours_to_kick": 33.7,
+   "hours_to_kick": 32.7,
    "signals": [],
    "why": "Pinnacle's fair total is 52.5; DraftKings has Under 51.5 (-107). Our model projects 46.3 points from both offenses' efficiency and pace.",
    "flags": [
     "model total is 6.0 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
@@ -3475,7 +3596,7 @@
    "market": "spread",
    "league": "nfl",
    "slot": "thu",
-   "tier": "play",
+   "tier": "pass",
    "edges": [
     "NE passing vs MIN pass D: -0.18 EPA/play vs average",
     "NE QB faces pressure on ~19% of dropbacks"
@@ -3490,24 +3611,26 @@
    "price": -110,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243516&selectionId=50204",
-   "fair_line": 5.5,
+   "fair_line": 6.0,
    "open_line": null,
-   "confidence": 54.5,
-   "ev_pct": 3.98,
-   "units": 1.0,
-   "price_floor": 6.0,
-   "floor_text": "Good to +6 at -110",
-   "fair_source": "sharp",
-   "market_home_margin": -5.4,
+   "confidence": 53.2,
+   "ev_pct": 1.55,
+   "units": 0.0,
+   "price_floor": 6.5,
+   "floor_text": "Good to +6.5 at -110",
+   "fair_source": "consensus",
+   "market_home_margin": -5.8,
    "model_home_margin": -2.8,
-   "model_weight": 0.12,
-   "hours_to_kick": 105.7,
+   "model_weight": 0.17,
+   "hours_to_kick": 104.7,
    "signals": [],
-   "why": "BetOnline/LowVig makes Patriots +5.5; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 2.6 pts better than the market.",
-   "flags": [],
+   "why": "The market average makes Patriots +6; FanDuel has +6.5 (-110). Our NFL model makes Patriots +3, 3.0 pts better than the market.",
+   "flags": [
+    "no sharp book has this game, so the fair line is a market average"
+   ],
    "inj_check": null,
    "held": false,
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "01548e41e7ba5318bb25c9bc2a32f73d",
@@ -3532,20 +3655,22 @@
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695658U3850_3",
    "fair_line": 37.5,
    "open_line": null,
-   "confidence": 50.0,
-   "ev_pct": -0.99,
+   "confidence": 49.3,
+   "ev_pct": -2.3,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at 38.5 +100 or better",
-   "fair_source": "sharp",
-   "market_home_margin": 37.5,
+   "floor_text": "Only at 38.5 +103 or better",
+   "fair_source": "consensus",
+   "market_home_margin": 37.7,
    "model_home_margin": 38.8,
    "model_weight": 0.0,
-   "hours_to_kick": 105.7,
+   "hours_to_kick": 104.7,
    "signals": [],
-   "why": "BetOnline/LowVig's fair total is 37.5; DraftKings has Under 38.5 (-102). Our model projects 38.8 points from both offenses' efficiency and pace.",
-   "flags": [],
-   "odds_pulled_at": "2026-12-06T15:30:32.386853+00:00"
+   "why": "The market average's fair total is 37.5; DraftKings has Under 38.5 (-102). Our model projects 38.8 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ],
+   "odds_pulled_at": "2026-12-06T16:30:41.994969+00:00"
   },
   {
    "id": "ea19c798fc1f9c5f8c38a3a60be9448f",
@@ -3576,7 +3701,7 @@
    "market_home_margin": 0.0,
    "model_home_margin": 2.2,
    "model_weight": 0.064,
-   "hours_to_kick": 148.5,
+   "hours_to_kick": 147.5,
    "signals": [],
    "why": "BetOnline/LowVig makes Army PK; FanDuel has +1.5 (-120). Our in-season power ratings have Army 2.2 pts better than the market.",
    "flags": [
