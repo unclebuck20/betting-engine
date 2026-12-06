@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built_at": "2026-12-06T23:01:18.685662+00:00",
+  "built_at": "2026-12-06T23:30:39.945755+00:00",
   "nfl_history_games": 5618,
   "cfb_history_games": 3730,
-  "games": 27
+  "games": 42
  },
  "games": [
   {
@@ -12,28 +12,28 @@
    "matchup": "Houston Texans @ Pittsburgh Steelers",
    "kickoff_pt": "Sun Dec 6 5:20 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -0.2,
+   "fair_home_margin": 0.0,
    "best": [
     {
-     "book": "pinnacle",
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": 2.5,
+     "price": -110,
+     "ev": 0.0016
+    },
+    {
+     "book": "betrivers",
      "side": "home",
      "home_line": 2.5,
      "price": -112,
-     "ev": -0.0203
-    },
-    {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": 2.0,
-     "price": -103,
-     "ev": -0.0221
+     "ev": -0.0069
     },
     {
      "book": "lowvig",
      "side": "home",
      "home_line": 2.0,
      "price": -107,
-     "ev": -0.0241
+     "ev": -0.0097
     }
    ]
   },
@@ -60,11 +60,476 @@
      "ev": -0.0164
     },
     {
-     "book": "pinnacle",
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": -7.0,
+     "price": -110,
+     "ev": -0.0224
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "01548e41e7ba5318bb25c9bc2a32f73d",
+   "matchup": "Minnesota Vikings @ New England Patriots",
+   "kickoff_pt": "Thu Dec 10 5:15 PM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": -5.3,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 6.5,
+     "price": -113,
+     "ev": 0.0007
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": 6.5,
+     "price": -115,
+     "ev": -0.0075
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": 6.0,
+     "price": -110,
+     "ev": -0.0174
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "f7fba6b1804e02292ee0ce4738484258",
+   "matchup": "Atlanta Falcons @ Cleveland Browns",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": 5.2,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -110,
+     "ev": -0.0079
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -4.0,
+     "price": -105,
+     "ev": -0.0152
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -114,
+     "ev": -0.0245
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "bec99e2f2b4c80e345731d69ee38d831",
+   "matchup": "Tampa Bay Buccaneers @ Baltimore Ravens",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": 1.75,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -1.5,
+     "price": -109,
+     "ev": -0.0079
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -1.5,
+     "price": -110,
+     "ev": -0.0122
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -2.5,
+     "price": 100,
+     "ev": -0.022
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "dcc7b377d3b3ec990304612bbef47d3d",
+   "matchup": "New Orleans Saints @ Carolina Panthers",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 6.900000000000001,
+   "best": [
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -6.5,
+     "price": -104,
+     "ev": -0.03
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": -6.5,
+     "price": -110,
+     "ev": -0.0349
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -6.5,
+     "price": -112,
+     "ev": -0.0432
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "2c6added7199a59f1e9dae8492c29da4",
+   "matchup": "Chicago Bears @ Miami Dolphins",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": -16.666666666666668,
+   "best": [
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 14.5,
+     "price": -110,
+     "ev": 0.0346
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": 16.5,
+     "price": -110,
+     "ev": 0.0045
+    },
+    {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": 15.5,
+     "price": -110,
+     "ev": -0.0299
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+   "matchup": "Kansas City Chiefs @ Cincinnati Bengals",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 0.125,
+   "best": [
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": 1.5,
+     "price": -105,
+     "ev": -0.0285
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 1.5,
+     "price": -108,
+     "ev": -0.0324
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": 1.5,
+     "price": -110,
+     "ev": -0.0409
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "5185ace33aebc87d39074147940f2fa5",
+   "matchup": "Denver Broncos @ New York Jets",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": -4.3,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": 3.0,
+     "price": -118,
+     "ev": 0.0328
+    },
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 3.5,
+     "price": -105,
+     "ev": -0.0018
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": 3.5,
+     "price": 100,
+     "ev": -0.0226
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "a31f461ccd92e1072f23ccfae281ae9a",
+   "matchup": "Tennessee Titans @ Detroit Lions",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 9.825,
+   "best": [
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -10.0,
+     "price": -110,
+     "ev": -0.0213
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -9.5,
+     "price": -114,
+     "ev": -0.0322
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -9.5,
+     "price": -115,
+     "ev": -0.0362
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+   "matchup": "Houston Texans @ Washington Commanders",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": -3.8666666666666667,
+   "best": [
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 3.5,
+     "price": 100,
+     "ev": -0.0076
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 3.5,
+     "price": -108,
+     "ev": -0.0298
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": 3.5,
+     "price": -110,
+     "ev": -0.0382
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "45203f985f8d1567ad19b0617dd267f8",
+   "matchup": "Indianapolis Colts @ Philadelphia Eagles",
+   "kickoff_pt": "Sun Dec 13 10:00 AM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 5.433333333333334,
+   "best": [
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -5.5,
+     "price": -115,
+     "ev": -0.0148
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -4.0,
+     "price": -110,
+     "ev": -0.0169
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": -4.5,
+     "price": -105,
+     "ev": -0.0268
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "484c491dc1dee090d740ba077b7d9709",
+   "matchup": "Los Angeles Chargers @ Las Vegas Raiders",
+   "kickoff_pt": "Sun Dec 13 1:05 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 4.725,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -108,
+     "ev": -0.0265
+    },
+    {
+     "book": "espnbet",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -105,
+     "ev": -0.0345
+    },
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -110,
+     "ev": -0.035
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "6174916c7e2df8d1b80a88cfbd259d44",
+   "matchup": "Los Angeles Rams @ San Francisco 49ers",
+   "kickoff_pt": "Sun Dec 13 1:25 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 5.15,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -113,
+     "ev": -0.0204
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -115,
+     "ev": -0.0284
+    },
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -4.0,
+     "price": -105,
+     "ev": -0.031
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+   "matchup": "New York Giants @ Seattle Seahawks",
+   "kickoff_pt": "Sun Dec 13 1:25 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 7.675,
+   "best": [
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": -7.5,
+     "price": -116,
+     "ev": -0.019
+    },
+    {
+     "book": "betrivers",
      "side": "home",
      "home_line": -7.0,
-     "price": 100,
-     "ev": -0.021
+     "price": -108,
+     "ev": -0.0225
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -7.0,
+     "price": -110,
+     "ev": -0.0305
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "c4877c048defcb80e0ab37c0688f37f6",
+   "matchup": "Buffalo Bills @ Green Bay Packers",
+   "kickoff_pt": "Sun Dec 13 5:20 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": -1.7333333333333334,
+   "best": [
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 3.0,
+     "price": -120,
+     "ev": -0.0199
+    },
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 2.5,
+     "price": -110,
+     "ev": -0.0223
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": 2.5,
+     "price": -101,
+     "ev": -0.0291
+    }
+   ]
+  },
+  {
+   "league": "nfl",
+   "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+   "matchup": "Pittsburgh Steelers @ Jacksonville Jaguars",
+   "kickoff_pt": "Mon Dec 14 5:15 PM PST",
+   "fair_source": "consensus",
+   "fair_home_margin": 6.933333333333334,
+   "best": [
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -6.5,
+     "price": -104,
+     "ev": -0.03
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": -6.5,
+     "price": -110,
+     "ev": -0.0349
+    },
+    {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": -6.5,
+     "price": -106,
+     "ev": -0.039
     }
    ]
   },
