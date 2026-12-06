@@ -3,22 +3,22 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-06T20:30:37.713353+00:00",
-  "previous_pull": "2026-12-06T19:30:31.291371+00:00",
-  "matched_absences": 39
+  "injury_pull": "2026-12-06T22:00:41.289767+00:00",
+  "previous_pull": "2026-12-06T20:30:37.713353+00:00",
+  "matched_absences": 42
  },
  "teams": {
   "ATL": {
-   "adj_points": 4.5,
-   "qb_out": true,
+   "adj_points": 1.5,
+   "qb_out": false,
    "absences": [
     {
      "player": "Michael Penix Jr.",
      "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
-     "updated": "2026-12-06T18:56Z",
-     "note": "Penix (left shoulder) has been ruled out for the rest of Sunday's game versus the Lions, Tori McElhaney of the Falcons' official site reports."
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-06T21:39Z",
+     "note": "Falcons head coach Kevin Stefanski said that Penix will undergo an MRI on Monday after exiting Sunday's 20-12 loss to the Lions with a left shoulder injury, Mar"
     },
     {
      "player": "Jahan Dotson",
@@ -29,7 +29,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -3.0,
    "new_absences": []
   },
   "CHI": {
@@ -73,7 +73,7 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 4.0,
+   "adj_points": 4.06,
    "qb_out": true,
    "absences": [
     {
@@ -83,10 +83,27 @@
      "points": 4.0,
      "updated": "2026-12-06T15:21Z",
      "note": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repai"
+    },
+    {
+     "player": "Carson Schwesinger",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-06T21:55Z",
+     "note": "Schwesinger will undergo surgery to repair a fractured fibula and tibia that he sustained during the Browns' 27-10 win over the Bengals on Sunday."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Carson Schwesinger",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-06T21:55Z",
+     "note": "Schwesinger will undergo surgery to repair a fractured fibula and tibia that he sustained during the Browns' 27-10 win over the Bengals on Sunday."
+    }
+   ]
   },
   "DAL": {
    "adj_points": 0.3,
@@ -105,7 +122,7 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.87,
+   "adj_points": 0.94,
    "qb_out": false,
    "absences": [
     {
@@ -131,10 +148,27 @@
      "points": 0.12,
      "updated": "2026-12-06T19:03Z",
      "note": "Sewell (knee) has been ruled out for the rest of Sunday's game against the Falcons, Nolan Bianchi of The Detroit News reports."
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-06T21:17Z",
+     "note": "Gibbs (ankle) finished with 17 carries for 34 yards and a touchdown to go with five receptions for 91 yards on five targets in Sunday's 20-12 win over the Falco"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-06T21:17Z",
+     "note": "Gibbs (ankle) finished with 17 carries for 34 yards and a touchdown to go with five receptions for 91 yards on five targets in Sunday's 20-12 win over the Falco"
+    }
+   ]
   },
   "HOU": {
    "adj_points": 0.25,
@@ -189,17 +223,8 @@
      "note": "Van Lanen (knee) is questionable to return to Sunday's game against the Bears."
     }
    ],
-   "delta_since_last_pull": 0.09,
-   "new_absences": [
-    {
-     "player": "Cole Van Lanen",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-06T20:13Z",
-     "note": "Van Lanen (knee) is questionable to return to Sunday's game against the Bears."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "KC": {
    "adj_points": 0.35,
@@ -278,7 +303,7 @@
      "note": "The Dolphins placed Washington (knee) on injured reserve Tuesday."
     }
    ],
-   "delta_since_last_pull": -0.1,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NO": {
@@ -346,7 +371,7 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.6,
+   "adj_points": 0.66,
    "qb_out": false,
    "absences": [
     {
@@ -364,13 +389,30 @@
      "points": 0.3,
      "updated": "2026-12-06T19:36Z",
      "note": "inactive"
+    },
+    {
+     "player": "Jeremiah Trotter Jr.",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-06T21:52Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.12,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Jeremiah Trotter Jr.",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-06T21:52Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SF": {
-   "adj_points": 0.92,
+   "adj_points": 1.15,
    "qb_out": false,
    "absences": [
     {
@@ -392,13 +434,13 @@
     {
      "player": "Malik Mustapha",
      "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-06T18:29Z",
-     "note": "Mustapha (forearm) has been ruled out for the rest of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-06T21:36Z",
+     "note": "Head coach Kyle Shanahan said that Mustapha sustained a right forearm fracture during Sunday's 33-23 win over the Giants and will require surgery, Nick Wagoner "
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "SEA": {
@@ -466,16 +508,16 @@
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 4.5,
-   "qb_out": true,
+   "adj_points": 1.5,
+   "qb_out": false,
    "absences": [
     {
      "player": "Jayden Daniels",
      "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
-     "updated": "2026-12-06T19:38Z",
-     "note": "The Commanders downgraded Daniels (ankle) to out for the remainder of Sunday's game against the Titans, Ralph Vacchiano of FoxSports.com reports."
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-06T21:35Z",
+     "note": "Daniels (ankle) was limping while wearing a walking boot on his left foot after Sunday's 27-20 loss at Tennessee, Cameron Wolfe of NFL Network reports."
     },
     {
      "player": "Antonio Williams",
@@ -486,28 +528,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 3.0,
-   "new_absences": []
-  },
-  "NE": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.27,
-   "new_absences": []
-  },
-  "MIN": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.12,
-   "new_absences": []
-  },
-  "CAR": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.24,
+   "delta_since_last_pull": -3.0,
    "new_absences": []
   }
  }
