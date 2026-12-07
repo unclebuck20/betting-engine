@@ -3,25 +3,25 @@
   "season": 2026,
   "starters_identified": 585,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-07T15:00:38.442206+00:00",
-  "previous_pull": "2026-12-07T13:00:39.505218+00:00",
-  "matched_absences": 32
+  "injury_pull": "2026-12-07T18:30:33.373261+00:00",
+  "previous_pull": "2026-12-07T15:00:38.442206+00:00",
+  "matched_absences": 30
  },
  "teams": {
   "ATL": {
-   "adj_points": 1.0,
-   "qb_out": false,
+   "adj_points": 4.0,
+   "qb_out": true,
    "absences": [
     {
      "player": "Michael Penix Jr.",
      "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-06T16:42Z",
-     "note": "Penix (back) is active for Sunday's Week 13 matchup against the Lions, Marc Raimondi of ESPN.com reports."
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-07T17:50Z",
+     "note": "Falcons head coach Kevin Stefanski said that Penix (shoulder) will be ruled out for Sunday's game against the Browns but was unwilling to speculate if the quart"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 3.0,
    "new_absences": []
   },
   "BUF": {
@@ -50,7 +50,7 @@
      "status": "Questionable",
      "points": 1.0,
      "updated": "2026-12-06T22:34Z",
-     "note": "Williams said after Sunday's 27-9 win against the Jaguars that his injured right middle finger \"has not bothered me,\" but he'll continue to wear a splint or tap"
+     "note": "Williams said after Sunday's 27-9 win against the Jaguars that he's dealing with a mallet sprain of his right middle finger, but he noted that it hasn't been bo"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -65,8 +65,8 @@
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-12-05T20:57Z",
-     "note": "Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns."
+     "updated": "2026-12-07T16:12Z",
+     "note": "out"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -90,7 +90,7 @@
      "status": "Out",
      "points": 0.25,
      "updated": "2026-12-06T23:36Z",
-     "note": "Schwesinger (lower leg) sustained a spiral fracture of his right tibia and fibula during Sunday's 27-10 win over the Bengals."
+     "note": "Head coach Todd Monken announced after the Browns' 27-10 win over the Bengals that Schwesinger will undergo season-ending surgery later Sunday to repair a fract"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -121,8 +121,8 @@
      "pos": "DE",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-06T17:08Z",
-     "note": "Moore (ankle) is inactive for Sunday's game in Atlanta."
+     "updated": "2026-12-07T16:19Z",
+     "note": "out"
     },
     {
      "player": "Penei Sewell",
@@ -145,25 +145,17 @@
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-06T22:03Z",
-     "note": "Lions head coach Dan Campbell said that Gibbs (ankle) was cleared to return to Sunday's 20-12 win over the Falcons in the fourth quarter but didn't check back i"
+     "updated": "2026-12-07T18:04Z",
+     "note": "Tests have revealed that Gibbs suffered a low-ankle sprain during Sunday's 20-12 win over the Falcons, according to Adam Schefter of ESPN."
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.62,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Braden Smith",
-     "pos": "T",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-06T23:56Z",
-     "note": "inactive"
-    },
     {
      "player": "Aireontae Ersery",
      "pos": "T",
@@ -173,7 +165,7 @@
      "note": "Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.5,
    "new_absences": []
   },
   "JAX": {
@@ -209,15 +201,15 @@
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-04T00:20Z",
-     "note": "Ezeudu (foot) is officially listed as inactive for Thursday's game against the Rams."
+     "updated": "2026-12-07T16:26Z",
+     "note": "out"
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
-   "adj_points": 1.35,
+   "adj_points": 1.0,
    "qb_out": false,
    "absences": [
     {
@@ -227,17 +219,9 @@
      "points": 1.0,
      "updated": "2026-12-04T21:45Z",
      "note": "Stafford did not undergo any tests or evaluations on his right shoulder after Thursday's loss to the Chiefs, Sarah Barshop of ESPN.com reports."
-    },
-    {
-     "player": "Bill Murray",
-     "pos": "OL",
-     "status": "Injured Reserve",
-     "points": 0.35,
-     "updated": "2026-11-29T01:39Z",
-     "note": "The Rams placed Murray (Achilles) on injured reserve Saturday."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.35,
    "new_absences": []
   },
   "MIN": {
@@ -265,8 +249,8 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-12-06T16:41Z",
-     "note": "inactive"
+     "updated": "2026-12-07T16:41Z",
+     "note": "out"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -281,16 +265,16 @@
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-06T17:28Z",
-     "note": "Mauigoa (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+     "updated": "2026-12-07T16:43Z",
+     "note": "out"
     },
     {
      "player": "Abdul Carter",
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-12-06T17:10Z",
-     "note": "Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports."
+     "updated": "2026-12-07T16:43Z",
+     "note": "out"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -385,8 +369,8 @@
      "pos": "T",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-06T16:34Z",
-     "note": "inactive"
+     "updated": "2026-12-07T16:48Z",
+     "note": "out"
     },
     {
      "player": "Chimere Dike",
@@ -417,8 +401,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-06T16:36Z",
-     "note": "inactive"
+     "updated": "2026-12-07T16:49Z",
+     "note": "out"
     }
    ],
    "delta_since_last_pull": 0.0,
