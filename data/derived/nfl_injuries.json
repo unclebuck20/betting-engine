@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-07T01:30:35.730591+00:00",
-  "previous_pull": "2026-12-07T00:30:28.951810+00:00",
+  "injury_pull": "2026-12-07T05:00:42.415565+00:00",
+  "previous_pull": "2026-12-07T01:30:35.730591+00:00",
   "matched_absences": 46
  },
  "teams": {
@@ -177,7 +177,7 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.75,
+   "adj_points": 0.87,
    "qb_out": false,
    "absences": [
     {
@@ -195,10 +195,27 @@
      "points": 0.25,
      "updated": "2026-12-06T23:56Z",
      "note": "inactive"
+    },
+    {
+     "player": "Aireontae Ersery",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-07T03:55Z",
+     "note": "Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Aireontae Ersery",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-07T03:55Z",
+     "note": "Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports."
+    }
+   ]
   },
   "JAX": {
    "adj_points": 1.24,
@@ -297,7 +314,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 1.0,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
@@ -307,17 +324,9 @@
      "points": 0.5,
      "updated": "2026-12-06T19:51Z",
      "note": "inactive"
-    },
-    {
-     "player": "Malik Washington",
-     "pos": "WR",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-01T21:10Z",
-     "note": "The Dolphins placed Washington (knee) on injured reserve Tuesday."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.5,
    "new_absences": []
   },
   "MIN": {
@@ -538,7 +547,7 @@
      "status": "Questionable",
      "points": 1.0,
      "updated": "2026-12-06T21:57Z",
-     "note": "Daniels' (ankle) is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports."
+     "note": "Daniels' is set to undergo additional testing on his left ankle, Tashan Reed of The Washington Post reports."
     },
     {
      "player": "Antonio Williams",
