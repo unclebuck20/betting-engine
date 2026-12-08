@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-08T18:00:45.103473+00:00",
-  "previous_pull": "2026-12-08T14:30:35.323737+00:00",
-  "matched_absences": 37
+  "injury_pull": "2026-12-08T21:30:30.627929+00:00",
+  "previous_pull": "2026-12-08T18:00:45.103473+00:00",
+  "matched_absences": 38
  },
  "teams": {
   "ATL": {
@@ -87,10 +87,10 @@
     {
      "player": "Carson Schwesinger",
      "pos": "LB",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.25,
-     "updated": "2026-12-06T23:36Z",
-     "note": "Head coach Todd Monken announced after the Browns' 27-10 win over the Bengals that Schwesinger will undergo season-ending surgery later Sunday to repair a fract"
+     "updated": "2026-12-08T19:54Z",
+     "note": "The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -161,8 +161,8 @@
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-07T03:55Z",
-     "note": "Ersery (groin) has been ruled out for the remainder of Sunday night's contest against the Steelers, Aaron Wilson of KPRC 2 Houston reports."
+     "updated": "2026-12-08T19:54Z",
+     "note": "Ersery suffered a Grade 2 groin strain Sunday against the Steelers, Jeremy Fowler of ESPN.com reports Tuesday."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -225,9 +225,17 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.07,
+   "adj_points": 0.57,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Chris Johnson",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "points": 0.5,
+     "updated": "2026-12-08T20:55Z",
+     "note": "Johnson underwent an MRI Monday that confirmed he suffered a season-ending shoulder injury in Week 13 versus Denver, Barry Jackson of the Miami Herald reports."
+    },
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
@@ -237,8 +245,17 @@
      "note": "Head coach Jeff Hafley said Monday that Gordon is dealing with a sore left ankle and will be evaluated on a day-to-day basis in Week 14, Travis Wingfield of the"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Chris Johnson",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "points": 0.5,
+     "updated": "2026-12-08T20:55Z",
+     "note": "Johnson underwent an MRI Monday that confirmed he suffered a season-ending shoulder injury in Week 13 versus Denver, Barry Jackson of the Miami Herald reports."
+    }
+   ]
   },
   "MIN": {
    "adj_points": 0.44,
@@ -250,7 +267,7 @@
      "status": "Out",
      "points": 0.25,
      "updated": "2026-12-08T16:09Z",
-     "note": "Van Ginkel will undergo shoulder surgery next week and will miss the remainder of the season, Tom Pelissero of Netflix reports."
+     "note": "Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports."
     },
     {
      "player": "Christian Darrisaw",
@@ -269,7 +286,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
@@ -361,8 +378,8 @@
      "pos": "DE",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-01T00:14Z",
-     "note": "Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports."
+     "updated": "2026-12-08T19:12Z",
+     "note": "Jets head coach Aaron Glenn said that Bailey (knee) participated in practice Tuesday, Zack Rosenblatt of The Athletic reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -402,7 +419,7 @@
      "status": "Out",
      "points": 0.3,
      "updated": "2026-12-08T00:12Z",
-     "note": "Head coach Kyle Shanahan stated Mustapha (forearm) is expected to be sidelined for 4-to-6 weeks, David Lombardi of SFStandard.com reports."
+     "note": "San Francisco head coach Kyle Shanahan said Monday that Mustapha (forearm) is expected to be sidelined for 4-to-6 weeks, David Lombardi of SFStandard.com report"
     },
     {
      "player": "Dominick Puni",
