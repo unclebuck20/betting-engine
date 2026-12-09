@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-09T18:30:38.715992+00:00",
-  "previous_pull": "2026-12-09T15:00:43.184822+00:00",
-  "matched_absences": 39
+  "injury_pull": "2026-12-09T22:00:44.889042+00:00",
+  "previous_pull": "2026-12-09T18:30:38.715992+00:00",
+  "matched_absences": 54
  },
  "teams": {
   "ATL": {
-   "adj_points": 4.0,
+   "adj_points": 4.21,
    "qb_out": true,
    "absences": [
     {
@@ -19,10 +19,100 @@
      "points": 4.0,
      "updated": "2026-12-09T16:40Z",
      "note": "Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports."
+    },
+    {
+     "player": "DeMarcco Hellams",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:56Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Gervon Dexter Sr.",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:55Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:49Z",
+     "note": "Pitts (foot) was listed as a limited participant on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.21,
+   "new_absences": [
+    {
+     "player": "DeMarcco Hellams",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:56Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Gervon Dexter Sr.",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:55Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T20:49Z",
+     "note": "Pitts (foot) was listed as a limited participant on Wednesday's injury report, Tori McElhaney of the Falcons' official site reports."
+    }
+   ]
+  },
+  "BAL": {
+   "adj_points": 0.18,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Rashod Bateman",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T20:07Z",
+     "note": "Ravens head coach Jesse Minter said that Bateman didn't practice Wednesday due to an illness, Jonas Shaffer of TheBaltimoreBanner.com reports."
+    },
+    {
+     "player": "Trey Hendrickson",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-09T20:08Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.18,
+   "new_absences": [
+    {
+     "player": "Rashod Bateman",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T20:07Z",
+     "note": "Ravens head coach Jesse Minter said that Bateman didn't practice Wednesday due to an illness, Jonas Shaffer of TheBaltimoreBanner.com reports."
+    },
+    {
+     "player": "Trey Hendrickson",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-09T20:08Z",
+     "note": "questionable"
+    }
+   ]
   },
   "BUF": {
    "adj_points": 0.06,
@@ -39,6 +129,47 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "CAR": {
+   "adj_points": 0.14,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T19:52Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Robert Hunt",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T19:52Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.14,
+   "new_absences": [
+    {
+     "player": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T19:52Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Robert Hunt",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T19:52Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CHI": {
    "adj_points": 1.0,
@@ -57,32 +188,49 @@
    "new_absences": []
   },
   "CIN": {
-   "adj_points": 0.06,
+   "adj_points": 1.06,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-09T21:43Z",
+     "note": "questionable"
+    },
     {
      "player": "Demetrius Knight Jr.",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-08T12:17Z",
-     "note": "questionable"
+     "updated": "2026-12-09T19:54Z",
+     "note": "Knight (knee) did not participate in practice Wednesday, Jay Morrison of SI.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-09T21:43Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CLE": {
-   "adj_points": 4.32,
-   "qb_out": true,
+   "adj_points": 1.21,
+   "qb_out": false,
    "absences": [
     {
-     "player": "Deshaun Watson",
-     "pos": "QB",
-     "status": "Injured Reserve",
-     "points": 4.0,
-     "updated": "2026-12-06T15:21Z",
-     "note": "Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repai"
+     "player": "Tytus Howard",
+     "pos": "T",
+     "status": "Doubtful",
+     "points": 0.42,
+     "updated": "2026-12-09T21:45Z",
+     "note": "doubtful"
     },
     {
      "player": "Carson Schwesinger",
@@ -93,16 +241,37 @@
      "note": "The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday."
     },
     {
-     "player": "Harold Fannin Jr.",
-     "pos": "TE",
+     "player": "Jerry Jeudy",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:44Z",
+     "note": "questionable"
+    },
+    {
+     "player": "KC Concepcion",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:37Z",
+     "note": "Concepcion (hamstring) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports."
+    },
+    {
+     "player": "Elgton Jenkins",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-09T21:45Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mason Graham",
+     "pos": "DT",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-09T17:29Z",
-     "note": "Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports."
-    }
-   ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
+     "updated": "2026-12-09T21:46Z",
+     "note": "questionable"
+    },
     {
      "player": "Harold Fannin Jr.",
      "pos": "TE",
@@ -110,6 +279,65 @@
      "points": 0.07,
      "updated": "2026-12-09T17:29Z",
      "note": "Fannin (groin) isn't practicing Wednesday, Daniel Oyefusi of ESPN.com reports."
+    },
+    {
+     "player": "Quincy Williams",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-09T21:45Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": -3.11,
+   "new_absences": [
+    {
+     "player": "Tytus Howard",
+     "pos": "T",
+     "status": "Doubtful",
+     "points": 0.42,
+     "updated": "2026-12-09T21:45Z",
+     "note": "doubtful"
+    },
+    {
+     "player": "Jerry Jeudy",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:44Z",
+     "note": "questionable"
+    },
+    {
+     "player": "KC Concepcion",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:37Z",
+     "note": "Concepcion (hamstring) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports."
+    },
+    {
+     "player": "Elgton Jenkins",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-09T21:45Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mason Graham",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-09T21:46Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Quincy Williams",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-09T21:45Z",
+     "note": "questionable"
     }
    ]
   },
@@ -198,17 +426,8 @@
      "note": "Packers head coach Matt LaFleur said that Golden is \"doing fine\" after battling an ankle injury during Sunday's 33-20 win over the Saints, Rob Demovsky of ESPN."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Matthew Golden",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-09T17:52Z",
-     "note": "Packers head coach Matt LaFleur said that Golden is \"doing fine\" after battling an ankle injury during Sunday's 33-20 win over the Saints, Rob Demovsky of ESPN."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "HOU": {
    "adj_points": 0.42,
@@ -223,7 +442,7 @@
      "note": "doubtful"
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "JAX": {
@@ -257,6 +476,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "LAC": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Tre' Harris",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T20:48Z",
+     "note": "Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports."
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Tre' Harris",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T20:48Z",
+     "note": "Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports."
+    }
+   ]
   },
   "LA": {
    "adj_points": 1.0,
@@ -314,38 +558,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "NE": {
-   "adj_points": 0.3,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Charles Woods",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-07T23:44Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Morgan Moses",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-07T23:44Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Christian Elliss",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-08T02:00Z",
-     "note": "Elliss (foot) was a limited participant in Monday's walkthrough practice."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "NO": {
    "adj_points": 4.0,
    "qb_out": true,
@@ -363,9 +575,25 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.15,
+   "adj_points": 0.36,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Malik Nabers",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:19Z",
+     "note": "Nabers (heel) was listed as a limited participant on Wednesday's injury report."
+    },
+    {
+     "player": "Jermaine Eluemunor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-09T21:50Z",
+     "note": "questionable"
+    },
     {
      "player": "Francis Mauigoa",
      "pos": "OL",
@@ -383,8 +611,25 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.21,
+   "new_absences": [
+    {
+     "player": "Malik Nabers",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:19Z",
+     "note": "Nabers (heel) was listed as a limited participant on Wednesday's injury report."
+    },
+    {
+     "player": "Jermaine Eluemunor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-09T21:50Z",
+     "note": "questionable"
+    }
+   ]
   },
   "NYJ": {
    "adj_points": 0.12,
@@ -403,9 +648,17 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.18,
+   "adj_points": 0.3,
    "qb_out": false,
    "absences": [
+    {
+     "player": "DeVonta Smith",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:35Z",
+     "note": "Smith (glute/elbow) was listed as a limited participant on Wednesday's injury report."
+    },
     {
      "player": "Riq Woolen",
      "pos": "CB",
@@ -423,11 +676,20 @@
      "note": "Trotter (concussion) has been ruled out for the remainder of Sunday's game against the Cardinals."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "DeVonta Smith",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T21:35Z",
+     "note": "Smith (glute/elbow) was listed as a limited participant on Wednesday's injury report."
+    }
+   ]
   },
   "SF": {
-   "adj_points": 0.39,
+   "adj_points": 0.51,
    "qb_out": false,
    "absences": [
     {
@@ -439,6 +701,14 @@
      "note": "Mustapha (forearm) was placed on injured reserve Tuesday."
     },
     {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T19:41Z",
+     "note": "Head coach Kyle Shanahan said Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
+    },
+    {
      "player": "Dominick Puni",
      "pos": "OL",
      "status": "Questionable",
@@ -447,8 +717,17 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T19:41Z",
+     "note": "Head coach Kyle Shanahan said Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.3,
@@ -475,21 +754,12 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-09T17:35Z",
-     "note": "Godwin wasn't spotted on the field for the media-access portion of Wednesday's practice, according to PewterReport.com."
+     "updated": "2026-12-09T21:39Z",
+     "note": "Godwin (shoulder) was a non-participant at Wednesday's practice, Scott Smith of the Buccaneers' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Chris Godwin Jr.",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-09T17:35Z",
-     "note": "Godwin wasn't spotted on the field for the media-access portion of Wednesday's practice, according to PewterReport.com."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "TEN": {
    "adj_points": 0.62,
@@ -537,6 +807,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "NE": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.3,
    "new_absences": []
   }
  }
