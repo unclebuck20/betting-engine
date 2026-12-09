@@ -148,6 +148,8 @@ const isTot=p=>p.market==="total";
 const lineTxt=(p,x)=>isTot(p)?String(x):fmtLine(x);
 const ago=iso=>{const m=Math.max(0,Math.round((Date.now()-new Date(iso))/60000));return m<60?`${m} min ago`:m<1440?`${Math.round(m/60)} hr ago`:`${Math.round(m/1440)} d ago`};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Links come from scheduled web-scouting text: only http(s) is allowed, anything else becomes a dead link.
+const safeUrl=u=>/^https?:\/\//i.test(String(u??""))?String(u):"#";
 const started=p=>new Date(p.kickoff_utc).getTime()<=Date.now();
 const fmtTime=iso=>new Date(iso).toLocaleString("en-US",{weekday:"short",hour:"numeric",minute:"2-digit",timeZone:"America/Los_Angeles"});
 
@@ -206,13 +208,13 @@ function moves(p){
 function scoutLine(p){
   const s=p.scout; if(!s) return "";
   const lab={agree:"Agrees",caution:"Caution · half size",veto:"Veto · no bet"}[s.verdict]||s.verdict;
-  const src=(s.sources||[]).map((u,i)=>` <a href="${esc(u)}" target="_blank" rel="noopener">[${i+1}]</a>`).join("");
+  const src=(s.sources||[]).map((u,i)=>` <a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">[${i+1}]</a>`).join("");
   return `<p class="inj scout ${s.verdict}"><b>Scout: ${esc(lab)}.</b> ${esc(s.reason)}${src}</p>`;
 }
 
 function injLine(p){
   const c=p.inj_check; if(!c||p.league!=="cfb") return "";
-  const src=(c.sources||[]).map((u,i)=>` <a href="${esc(u)}" target="_blank" rel="noopener">[${i+1}]</a>`).join("");
+  const src=(c.sources||[]).map((u,i)=>` <a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">[${i+1}]</a>`).join("");
   return `<p class="inj ${c.hold?"hold":""}"><b>Injury check${c.at?" "+esc(fmtTime(c.at)):""}:</b> ${esc(c.text)}${src}</p>`;
 }
 
@@ -229,7 +231,7 @@ function card(p){
   else if(pend) action=`<button class="btn" disabled>Pending — submit on GitHub</button><button class="undo" data-undo="${esc(key(p))}">Undo</button>`;
   else if(p.status!=="live") action=`<button class="btn" disabled>${esc(STATUS[p.status]||"No longer a bet")}</button>`;
   else action=`<button class="btn" data-took="${esc(key(p))}">Took it</button>`;
-  const open=cur.link&&!isPass&&p.status==="live"?`<a class="btn ghost" href="${esc(cur.link)}" target="_blank" rel="noopener">Open ${esc(BOOK[cur.book]||cur.book)}</a>`:"";
+  const open=cur.link&&!isPass&&p.status==="live"?`<a class="btn ghost" href="${esc(safeUrl(cur.link))}" target="_blank" rel="noopener">Open ${esc(BOOK[cur.book]||cur.book)}</a>`:"";
   const changed=cur.line!==p.line||cur.price!==p.price;
   return `<article class="card ${dim?"dim":""}">
     <div class="top"><div class="matchup">${esc(p.matchup)}</div><div class="time">${esc(p.kickoff_pt)}</div></div>
