@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-08T21:30:30.627929+00:00",
-  "previous_pull": "2026-12-08T18:00:45.103473+00:00",
-  "matched_absences": 38
+  "injury_pull": "2026-12-09T01:00:47.270660+00:00",
+  "previous_pull": "2026-12-08T21:30:30.627929+00:00",
+  "matched_absences": 37
  },
  "teams": {
   "ATL": {
@@ -97,7 +97,7 @@
    "new_absences": []
   },
   "DAL": {
-   "adj_points": 0.3,
+   "adj_points": 0.49,
    "qb_out": false,
    "absences": [
     {
@@ -107,10 +107,43 @@
      "points": 0.3,
      "updated": "2026-12-08T01:09Z",
      "note": "The Cowboys placed Bass (knee) on injured reserve Monday."
+    },
+    {
+     "player": "CeeDee Lamb",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T00:43Z",
+     "note": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, "
+    },
+    {
+     "player": "Javonte Williams",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-08T04:57Z",
+     "note": "Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.19,
+   "new_absences": [
+    {
+     "player": "CeeDee Lamb",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-09T00:43Z",
+     "note": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, "
+    },
+    {
+     "player": "Javonte Williams",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-08T04:57Z",
+     "note": "Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night."
+    }
+   ]
   },
   "DET": {
    "adj_points": 0.94,
@@ -233,8 +266,8 @@
      "pos": "CB",
      "status": "Injured Reserve",
      "points": 0.5,
-     "updated": "2026-12-08T20:55Z",
-     "note": "Johnson underwent an MRI Monday that confirmed he suffered a season-ending shoulder injury in Week 13 versus Denver, Barry Jackson of the Miami Herald reports."
+     "updated": "2026-12-08T22:28Z",
+     "note": "The Dolphins placed Johnson (shoulder) on injured reserve Tuesday."
     },
     {
      "player": "Ollie Gordon II",
@@ -245,20 +278,11 @@
      "note": "Head coach Jeff Hafley said Monday that Gordon is dealing with a sore left ankle and will be evaluated on a day-to-day basis in Week 14, Travis Wingfield of the"
     }
    ],
-   "delta_since_last_pull": 0.5,
-   "new_absences": [
-    {
-     "player": "Chris Johnson",
-     "pos": "CB",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-08T20:55Z",
-     "note": "Johnson underwent an MRI Monday that confirmed he suffered a season-ending shoulder injury in Week 13 versus Denver, Barry Jackson of the Miami Herald reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "MIN": {
-   "adj_points": 0.44,
+   "adj_points": 0.25,
    "qb_out": false,
    "absences": [
     {
@@ -268,39 +292,15 @@
      "points": 0.25,
      "updated": "2026-12-08T16:09Z",
      "note": "Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports."
-    },
-    {
-     "player": "Christian Darrisaw",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-07T23:23Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Joe Huber",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-07T23:24Z",
-     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.19,
    "new_absences": []
   },
   "NE": {
-   "adj_points": 0.42,
+   "adj_points": 0.3,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Marcus Jones",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-08T02:06Z",
-     "note": "Jones (ankle) was a limited participant in Monday's walkthrough practice."
-    },
     {
      "player": "Charles Woods",
      "pos": "CB",
@@ -326,7 +326,7 @@
      "note": "Elliss (foot) was a limited participant in Monday's walkthrough practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   },
   "NO": {
@@ -416,10 +416,10 @@
     {
      "player": "Malik Mustapha",
      "pos": "S",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.3,
-     "updated": "2026-12-08T00:12Z",
-     "note": "San Francisco head coach Kyle Shanahan said Monday that Mustapha (forearm) is expected to be sidelined for 4-to-6 weeks, David Lombardi of SFStandard.com report"
+     "updated": "2026-12-08T23:22Z",
+     "note": "Mustapha (forearm) was placed on injured reserve Tuesday."
     },
     {
      "player": "Dominick Puni",
