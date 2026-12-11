@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-10T23:30:40.367249+00:00",
-  "previous_pull": "2026-12-10T22:00:34.743471+00:00",
-  "matched_absences": 66
+  "injury_pull": "2026-12-11T00:30:40.948942+00:00",
+  "previous_pull": "2026-12-10T23:30:40.367249+00:00",
+  "matched_absences": 67
  },
  "teams": {
   "ATL": {
@@ -141,6 +141,14 @@
      "note": "The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday."
     },
     {
+     "player": "KC Concepcion",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-10T23:26Z",
+     "note": "Concepcion (hamstring) remained limited at practice Thursday."
+    },
+    {
      "player": "Tytus Howard",
      "pos": "T",
      "status": "Questionable",
@@ -155,14 +163,6 @@
      "points": 0.12,
      "updated": "2026-12-09T21:56Z",
      "note": "Jeudy (hip) was limited at practice Wednesday, Mary Kay Cabot of The Cleveland Plain Dealer reports."
-    },
-    {
-     "player": "KC Concepcion",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-09T21:37Z",
-     "note": "Concepcion (hamstring) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports."
     },
     {
      "player": "Elgton Jenkins",
@@ -290,7 +290,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-10T22:02Z",
-     "note": "Golden (ankle) remained a limited participant on Thursday's injury report, Tom Silverstein of the Milwaukee Journal Sentinel reports."
+     "note": "Golden (ankle) remained listed as a limited participant on Thursday's injury report, Tom Silverstein of the Milwaukee Journal Sentinel reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -341,25 +341,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.19,
-   "new_absences": [
-    {
-     "player": "Jakobi Meyers",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-10T23:10Z",
-     "note": "Meyers (ankle) was a limited participant in Thursday's practice."
-    },
-    {
-     "player": "Antonio Johnson",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-10T22:35Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "LV": {
    "adj_points": 0.12,
@@ -382,24 +365,49 @@
    "qb_out": false,
    "absences": [
     {
+     "player": "Tre' Harris",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-11T00:13Z",
+     "note": "Harris (back) was a limited participant at practice Thursday."
+    },
+    {
      "player": "Travis Burke",
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-09T23:16Z",
      "note": "questionable"
-    },
-    {
-     "player": "Tre' Harris",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-09T20:48Z",
-     "note": "Coach Jim Harbaugh said that Harris (back) won't practice Wednesday, Eric Smith of the Chargers' official site reports."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "LA": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Emmanuel Forbes Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-10T23:31Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Emmanuel Forbes Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-10T23:31Z",
+     "note": "questionable"
+    }
+   ]
   },
   "MIA": {
    "adj_points": 0.64,
@@ -442,8 +450,8 @@
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-12-08T16:09Z",
-     "note": "Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports."
+     "updated": "2026-12-10T23:48Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -462,7 +470,7 @@
      "note": "out"
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYG": {
@@ -482,7 +490,7 @@
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-10T23:29Z",
+     "updated": "2026-12-11T00:00Z",
      "note": "questionable"
     },
     {
@@ -574,17 +582,8 @@
      "note": "Trotter (concussion) did not participate in Wednesday's estimated practice."
     }
    ],
-   "delta_since_last_pull": -0.11,
-   "new_absences": [
-    {
-     "player": "Landon Dickerson",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-10T22:20Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "PIT": {
    "adj_points": 0.07,
@@ -599,17 +598,8 @@
      "note": "Washington didn't participate in Thursday's practice due to a knee injury."
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Darnell Washington",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-10T23:15Z",
-     "note": "Washington didn't participate in Thursday's practice due to a knee injury."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SF": {
    "adj_points": 0.63,
@@ -629,7 +619,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-10T21:28Z",
-     "note": "Evans (Achilles) isn't practicing Thursday but was spotted working out off to the side, Nick Wagoner of ESPN.com reports."
+     "note": "Though Evans (Achilles) wasn't practicing Thursday, he was spotted working out off to the side, Nick Wagoner of ESPN.com reports."
     },
     {
      "player": "Upton Stout",
@@ -753,13 +743,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "CIN": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.06,
    "new_absences": []
   }
  }
