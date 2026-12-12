@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-12T19:00:42.464599+00:00",
-  "previous_pull": "2026-12-12T18:00:30.300364+00:00",
-  "matched_absences": 40
+  "injury_pull": "2026-12-12T22:30:45.175676+00:00",
+  "previous_pull": "2026-12-12T19:00:42.464599+00:00",
+  "matched_absences": 38
  },
  "teams": {
   "ATL": {
@@ -119,10 +119,10 @@
     {
      "player": "Penei Sewell",
      "pos": "T",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.5,
-     "updated": "2026-12-07T19:25Z",
-     "note": "Lions coach Dan Campbell said Monday there's a \"chance\" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detr"
+     "updated": "2026-12-12T21:44Z",
+     "note": "ir"
     },
     {
      "player": "Malcolm Rodriguez",
@@ -179,30 +179,6 @@
      "points": 0.5,
      "updated": "2026-12-12T01:55Z",
      "note": "Ersery (groin) has been ruled out ahead of Sunday's game against the Commanders."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "JAX": {
-   "adj_points": 0.19,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Jakobi Meyers",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-11T21:54Z",
-     "note": "Meyers (ankle) remained listed as limited at practice Friday."
-    },
-    {
-     "player": "Antonio Johnson",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-11T01:21Z",
-     "note": "Johnson (shoulder) was limited in Thursday's practice."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -373,20 +349,20 @@
      "note": "Mustapha (forearm) was placed on injured reserve Tuesday."
     },
     {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-12T21:29Z",
+     "note": "Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports."
+    },
+    {
      "player": "Upton Stout",
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-12T00:44Z",
      "note": "Stout (shoulder) is listed as questionable for Sunday's game against the Rams, Matt Barrows of The Athletic reports."
-    },
-    {
-     "player": "Mike Evans",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-11T21:06Z",
-     "note": "Evans (Achilles) is back at practice Friday, Matt Maiocco of NBC Sports Bay Area reports."
     },
     {
      "player": "Dominick Puni",
@@ -486,6 +462,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "JAX": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.19,
    "new_absences": []
   }
  }
