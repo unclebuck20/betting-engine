@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-13T16:00:36.875276+00:00",
-  "previous_pull": "2026-12-13T15:01:56.694541+00:00",
-  "matched_absences": 37
+  "injury_pull": "2026-12-13T17:00:38.963070+00:00",
+  "previous_pull": "2026-12-13T16:00:36.875276+00:00",
+  "matched_absences": 32
  },
  "teams": {
   "ATL": {
-   "adj_points": 4.14,
+   "adj_points": 4.0,
    "qb_out": true,
    "absences": [
     {
@@ -19,49 +19,33 @@
      "points": 4.0,
      "updated": "2026-12-10T20:49Z",
      "note": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports."
-    },
-    {
-     "player": "Kyle Pitts Sr.",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T12:17Z",
-     "note": "Pitts (foot) is expected to play Sunday against the Browns, Ian Rapoport of NFL Network reports."
-    },
-    {
-     "player": "Gervon Dexter Sr.",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-11T20:24Z",
-     "note": "The Falcons list Dexter (knee) as questionable for Sunday's matchup versus the Browns, Will McFadden of the Falcons' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.14,
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.67,
+   "adj_points": 0.75,
    "qb_out": false,
    "absences": [
     {
      "player": "Rashod Bateman",
      "pos": "WR",
-     "status": "Doubtful",
-     "points": 0.42,
-     "updated": "2026-12-11T21:04Z",
-     "note": "Bateman (illness) is listed as doubtful for Sunday's game against the Buccaneers."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-13T16:41Z",
+     "note": "inactive"
     },
     {
      "player": "Trey Hendrickson",
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-12-11T19:47Z",
-     "note": "Ravens head coach Jesse Minter said Friday that Hendrickson (elbow) is out for Sunday's matchup against Tampa Bay."
+     "updated": "2026-12-13T16:41Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.08,
    "new_absences": []
   },
   "CLE": {
@@ -113,7 +97,7 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.69,
+   "adj_points": 0.8,
    "qb_out": false,
    "absences": [
     {
@@ -125,23 +109,15 @@
      "note": "The Lions placed Sewell (knee) on injured reserve Saturday."
     },
     {
-     "player": "Derrick Moore",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-11T23:24Z",
-     "note": "Moore (ankle) is listed as questionable for Sunday's game against the Titans."
-    },
-    {
      "player": "Jahmyr Gibbs",
      "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T15:08Z",
-     "note": "The Lions plan to make Gibbs (ankle) inactive for Sunday's game against the Titans, Tom Pelissero of Netflix reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-13T16:33Z",
+     "note": "Gibbs (ankle) is listed as inactive Sunday against the Titans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.11,
    "new_absences": []
   },
   "GB": {
@@ -169,12 +145,37 @@
      "pos": "T",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-12T01:55Z",
-     "note": "Ersery (groin) has been ruled out ahead of Sunday's game against the Commanders."
+     "updated": "2026-12-13T16:33Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "KC": {
+   "adj_points": 0.5,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Kahlil Benson",
+     "pos": "T",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-13T16:46Z",
+     "note": "inactive"
+    }
+   ],
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Kahlil Benson",
+     "pos": "T",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-13T16:46Z",
+     "note": "inactive"
+    }
+   ]
   },
   "LAC": {
    "adj_points": 0.24,
@@ -217,7 +218,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.83,
+   "adj_points": 0.87,
    "qb_out": false,
    "absences": [
     {
@@ -231,27 +232,35 @@
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-11T20:35Z",
-     "note": "Gordon (ankle) is listed as doubtful for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-13T16:39Z",
+     "note": "Gordon (ankle) is inactive for Sunday's game against the Bears."
     },
     {
      "player": "Dante Trader Jr.",
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-11T22:40Z",
-     "note": "Trader (groin/quadriceps) is listed as questionable for Sunday's game against Chicago, David Furones of the South Florida Sun Sentinel reports."
+     "updated": "2026-12-13T16:51Z",
+     "note": "Trader (groin) is inactive for Sunday's game against the Bears."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.04,
    "new_absences": []
   },
   "NE": {
-   "adj_points": 0.12,
+   "adj_points": 1.12,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Tommy DeVito",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-13T16:25Z",
+     "note": "DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Chiefs in doubt, Ian R"
+    },
     {
      "player": "Marcus Jones",
      "pos": "CB",
@@ -261,11 +270,20 @@
      "note": "Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Bo"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Tommy DeVito",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-13T16:25Z",
+     "note": "DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Chiefs in doubt, Ian R"
+    }
+   ]
   },
   "NO": {
-   "adj_points": 4.12,
+   "adj_points": 4.0,
    "qb_out": true,
    "absences": [
     {
@@ -273,35 +291,11 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-12-07T16:41Z",
-     "note": "out"
-    },
-    {
-     "player": "Carl Granderson",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-11T22:11Z",
-     "note": "Granderson (hip) is listed as questionable for Sunday's game against Carolina."
+     "updated": "2026-12-13T16:38Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "NYJ": {
-   "adj_points": 0.06,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Jamien Sherwood",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-11T23:27Z",
-     "note": "Sherwood (toe) is listed as questionable for Sunday's game against the Broncos."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   },
   "PHI": {
@@ -313,16 +307,16 @@
      "pos": "CB",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-11T23:57Z",
-     "note": "Woolen (quadriceps) has been ruled out for Sunday's game against the Colts."
+     "updated": "2026-12-13T16:32Z",
+     "note": "inactive"
     },
     {
      "player": "Jeremiah Trotter Jr.",
      "pos": "LB",
      "status": "Out",
      "points": 0.25,
-     "updated": "2026-12-12T00:05Z",
-     "note": "Trotter (concussion) has been ruled out for Sunday's game against the Colts."
+     "updated": "2026-12-13T16:32Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -385,31 +379,23 @@
    "new_absences": []
   },
   "TB": {
-   "adj_points": 0.19,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
      "player": "Chris Godwin Jr.",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-13T15:15Z",
-     "note": "Godwin has experienced some soreness in his shoulder, and the Buccaneers may include the wide receiver among their Week 14 inactives Sunday at Baltimore, Jeremy"
-    },
-    {
-     "player": "Cody Mauch",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T15:37Z",
-     "note": "Mauch (knee/hamstring) is expected to suit up for Sunday's game against the Ravens, PewterReport.com states."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-13T16:36Z",
+     "note": "Godwin (shoulder) is listed as inactive Sunday at Baltimore, Scott Smith of the Buccaneers' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.31,
    "new_absences": []
   },
   "TEN": {
-   "adj_points": 1.0,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
@@ -417,19 +403,11 @@
      "pos": "T",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-12T00:51Z",
-     "note": "Moore (biceps) has been ruled out for Sunday's game against the Lions, Jim Wyatt of the Titans' official site reports."
-    },
-    {
-     "player": "Chimere Dike",
-     "pos": "WR",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-05T21:15Z",
-     "note": "The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports."
+     "updated": "2026-12-13T16:46Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.5,
    "new_absences": []
   },
   "WAS": {
@@ -437,23 +415,30 @@
    "qb_out": false,
    "absences": [
     {
-     "player": "Charles Omenihu",
-     "pos": "DE",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-12T00:35Z",
-     "note": "Omenihu (calf) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports."
-    },
-    {
      "player": "Antonio Williams",
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-09T18:08Z",
-     "note": "Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tas"
+     "updated": "2026-12-13T16:35Z",
+     "note": "inactive"
+    },
+    {
+     "player": "Charles Omenihu",
+     "pos": "DE",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-13T16:35Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "NYJ": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.06,
    "new_absences": []
   }
  }
