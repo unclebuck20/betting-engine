@@ -39067,7 +39067,7 @@
   "open_line": null,
   "confidence": 56.0,
   "ev_pct": 5.12,
-  "units": 1.0,
+  "units": 0.5,
   "price_floor": -10.0,
   "floor_text": "Good to -10 at -110",
   "fair_source": "consensus",
@@ -39084,7 +39084,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-06T23:30:33.442698+00:00",
   "published_at": "2026-12-06T23:30:42.578037+00:00",
-  "status": "faded",
+  "status": "live",
   "history": [
    [
     "2026-12-06T23:30:42.578037+00:00",
@@ -39146,8 +39146,8 @@
    "price": -112,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243567&selectionId=50193",
-   "ev_pct": 1.44,
-   "confidence": 53.6
+   "ev_pct": 2.99,
+   "confidence": 54.4
   },
   "scout": {
    "verdict": "agree",
@@ -39159,13 +39159,13 @@
    ]
   },
   "latest": {
-   "tier": "pass",
-   "ev_pct": 1.44,
-   "confidence": 53.6,
+   "tier": "lean",
+   "ev_pct": 2.99,
+   "confidence": 54.4,
    "line": -9.5,
    "price": -112,
    "book": "fanduel",
-   "why": "Pinnacle makes Lions -9; FanDuel has -9.5 (-112). Our NFL model makes Lions -16.5, 7.3 pts better than the market. DET is without Penei Sewell (T, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
+   "why": "Pinnacle makes Lions -9.5; FanDuel has -9.5 (-112). Our NFL model makes Lions -16.5, 7.0 pts better than the market. DET is without Penei Sewell (T, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -39259,7 +39259,7 @@
    "line": 16.5,
    "price": -101,
    "book": "draftkings",
-   "why": "Pinnacle makes Dolphins +18; DraftKings has +16.5 (-101). Our NFL model makes Dolphins +14.5, 3.5 pts better than the market. MIA is without Chris Johnson (CB, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
+   "why": "Pinnacle makes Dolphins +18; DraftKings has +16.5 (-101). Our NFL model makes Dolphins +14.5, 3.4 pts better than the market. MIA is without Chris Johnson (CB, injured reserve); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -39327,13 +39327,19 @@
     43.5,
     -115,
     "fanduel"
+   ],
+   [
+    "2026-12-13T16:01:55.503269+00:00",
+    43.5,
+    -110,
+    "draftkings"
    ]
   ],
   "current": {
    "line": 43.5,
-   "price": -115,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243627&selectionId=7017917",
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695679U4350_3",
    "ev_pct": null,
    "confidence": null
   },
@@ -39565,18 +39571,18 @@
    "price": -105,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243625&selectionId=12481798",
-   "ev_pct": -1.64,
-   "confidence": 50.3
+   "ev_pct": -0.36,
+   "confidence": 51.0
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -1.64,
-   "confidence": 50.3,
+   "ev_pct": -0.36,
+   "confidence": 51.0,
    "line": 3.0,
    "price": -105,
    "book": "fanduel",
-   "why": "Pinnacle makes Chargers +3.5; FanDuel has +3 (-105). Our NFL model makes Chargers +1.5, 2.1 pts better than the market.",
+   "why": "Pinnacle makes Chargers +3.5; FanDuel has +3 (-105). Our NFL model makes Chargers +1.5, 1.8 pts better than the market.",
    "flags": []
   }
  },
@@ -39656,26 +39662,32 @@
     43.5,
     -104,
     "draftkings"
+   ],
+   [
+    "2026-12-13T16:01:55.503269+00:00",
+    43.5,
+    -105,
+    "fanduel"
    ]
   ],
   "current": {
    "line": 43.5,
-   "price": -104,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695679O4350_1",
-   "ev_pct": -1.14,
-   "confidence": 50.4
+   "price": -105,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243627&selectionId=7017916",
+   "ev_pct": -2.06,
+   "confidence": 50.2
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -1.14,
-   "confidence": 50.4,
+   "ev_pct": -2.06,
+   "confidence": 50.2,
    "line": 43.5,
-   "price": -104,
-   "book": "draftkings",
-   "why": "Pinnacle's fair total is 44; DraftKings has Over 43.5 (-104). Indoors, so no weather adjustment.",
+   "price": -105,
+   "book": "fanduel",
+   "why": "Pinnacle's fair total is 44; FanDuel has Over 43.5 (-105). Indoors, so no weather adjustment.",
    "flags": []
   }
  },
@@ -39718,7 +39730,7 @@
   "flags": [],
   "odds_pulled_at": "2026-12-07T00:30:28.951810+00:00",
   "published_at": "2026-12-07T00:30:35.087419+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-07T00:30:35.087419+00:00",
@@ -39761,14 +39773,20 @@
     36.5,
     -110,
     "fanduel"
+   ],
+   [
+    "2026-12-13T16:01:55.503269+00:00",
+    36.5,
+    -116,
+    "fanduel"
    ]
   ],
   "current": {
    "line": 36.5,
-   "price": -110,
+   "price": -116,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630243559&selectionId=7017916",
-   "ev_pct": 2.81,
+   "ev_pct": 0.28,
    "confidence": 53.9
   },
   "inj_check": null,
@@ -39783,13 +39801,13 @@
    ]
   },
   "latest": {
-   "tier": "lean",
-   "ev_pct": 2.81,
+   "tier": "pass",
+   "ev_pct": 0.28,
    "confidence": 53.9,
    "line": 36.5,
-   "price": -110,
+   "price": -116,
    "book": "fanduel",
-   "why": "Pinnacle's fair total is 36.5; FanDuel has Over 36.5 (-110). Our model projects 39.6 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 36.5; FanDuel has Over 36.5 (-116). Our model projects 39.6 points from both offenses' efficiency and pace.",
    "flags": []
   }
  },
@@ -39964,25 +39982,31 @@
     3.0,
     -107,
     "draftkings"
+   ],
+   [
+    "2026-12-13T16:01:55.503269+00:00",
+    3.0,
+    -106,
+    "draftkings"
    ]
   ],
   "current": {
    "line": 3.0,
-   "price": -107,
+   "price": -106,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695626P300_1",
-   "ev_pct": -2.48,
+   "ev_pct": -2.07,
    "confidence": 50.3
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -2.48,
+   "ev_pct": -2.07,
    "confidence": 50.3,
    "line": 3.0,
-   "price": -107,
+   "price": -106,
    "book": "draftkings",
-   "why": "Pinnacle makes Jets +2.5; DraftKings has +3 (-107).",
+   "why": "Pinnacle makes Jets +2.5; DraftKings has +3 (-106).",
    "flags": []
   }
  },
