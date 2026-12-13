@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-13T17:00:38.963070+00:00",
-  "previous_pull": "2026-12-13T16:00:36.875276+00:00",
-  "matched_absences": 32
+  "injury_pull": "2026-12-13T19:30:30.609453+00:00",
+  "previous_pull": "2026-12-13T17:00:38.963070+00:00",
+  "matched_absences": 35
  },
  "teams": {
   "ATL": {
@@ -21,7 +21,7 @@
      "note": "Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": -0.14,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BAL": {
@@ -33,8 +33,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-13T16:41Z",
-     "note": "inactive"
+     "updated": "2026-12-13T16:49Z",
+     "note": "Bateman (illness) is inactive for Sunday's game against the Buccaneers."
     },
     {
      "player": "Trey Hendrickson",
@@ -45,8 +45,33 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.08,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "CAR": {
+   "adj_points": 0.06,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Devin Lloyd",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T19:18Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Devin Lloyd",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T19:18Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CLE": {
    "adj_points": 0.25,
@@ -96,8 +121,33 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "DEN": {
+   "adj_points": 0.06,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Justin Strnad",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T19:19Z",
+     "note": "Strnad (shoulder) is questionable to return to Sunday's game against the Jets, Zac Stevens of TheDNVR.com reports."
+    }
+   ],
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Justin Strnad",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T19:19Z",
+     "note": "Strnad (shoulder) is questionable to return to Sunday's game against the Jets, Zac Stevens of TheDNVR.com reports."
+    }
+   ]
+  },
   "DET": {
-   "adj_points": 0.8,
+   "adj_points": 0.92,
    "qb_out": false,
    "absences": [
     {
@@ -115,10 +165,27 @@
      "points": 0.3,
      "updated": "2026-12-13T16:33Z",
      "note": "Gibbs (ankle) is listed as inactive Sunday against the Titans."
+    },
+    {
+     "player": "Blake Miller",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T18:23Z",
+     "note": "Miller (knee) is questionable to return to Sunday's game against the Titans."
     }
    ],
-   "delta_since_last_pull": 0.11,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Blake Miller",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T18:23Z",
+     "note": "Miller (knee) is questionable to return to Sunday's game against the Titans."
+    }
+   ]
   },
   "GB": {
    "adj_points": 0.1,
@@ -161,21 +228,12 @@
      "pos": "T",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-13T16:46Z",
-     "note": "inactive"
+     "updated": "2026-12-13T17:52Z",
+     "note": "Benson (coach's decision) is inactive for Sunday's game against the Bengals."
     }
    ],
-   "delta_since_last_pull": 0.5,
-   "new_absences": [
-    {
-     "player": "Kahlil Benson",
-     "pos": "T",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-13T16:46Z",
-     "note": "inactive"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "LAC": {
    "adj_points": 0.24,
@@ -218,17 +276,9 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.87,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Chris Johnson",
-     "pos": "CB",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-08T22:28Z",
-     "note": "The Dolphins placed Johnson (shoulder) on injured reserve Tuesday."
-    },
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
@@ -238,16 +288,25 @@
      "note": "Gordon (ankle) is inactive for Sunday's game against the Bears."
     },
     {
-     "player": "Dante Trader Jr.",
-     "pos": "S",
+     "player": "Chukwuebuka Godrick",
+     "pos": "T",
      "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T16:51Z",
-     "note": "Trader (groin) is inactive for Sunday's game against the Bears."
+     "points": 0.12,
+     "updated": "2026-12-13T18:35Z",
+     "note": "Godrick is questionable to return to Sunday's game against the Bears due to an elbow injury."
     }
    ],
-   "delta_since_last_pull": 0.04,
-   "new_absences": []
+   "delta_since_last_pull": -0.45,
+   "new_absences": [
+    {
+     "player": "Chukwuebuka Godrick",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T18:35Z",
+     "note": "Godrick is questionable to return to Sunday's game against the Bears due to an elbow injury."
+    }
+   ]
   },
   "NE": {
    "adj_points": 1.12,
@@ -270,17 +329,8 @@
      "note": "Jones (chest) said after Thursday's loss to Minnesota that he feels he could have returned to the contest if there had been more time, Andrew Callahan of the Bo"
     }
    ],
-   "delta_since_last_pull": 1.0,
-   "new_absences": [
-    {
-     "player": "Tommy DeVito",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-13T16:25Z",
-     "note": "DeVito sustained a painful rib injury in Thursday's 10-9 loss to the Vikings that has put his availability for a Week 15 matchup with the Chiefs in doubt, Ian R"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NO": {
    "adj_points": 4.0,
@@ -295,11 +345,11 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.75,
+   "adj_points": 0.81,
    "qb_out": false,
    "absences": [
     {
@@ -317,10 +367,27 @@
      "points": 0.25,
      "updated": "2026-12-13T16:32Z",
      "note": "inactive"
+    },
+    {
+     "player": "Jalyx Hunt",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T18:32Z",
+     "note": "Hunt (hand) is questionable to return to Sunday's game against the Colts."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Jalyx Hunt",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T18:32Z",
+     "note": "Hunt (hand) is questionable to return to Sunday's game against the Colts."
+    }
+   ]
   },
   "SF": {
    "adj_points": 0.63,
@@ -387,11 +454,11 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-13T16:36Z",
-     "note": "Godwin (shoulder) is listed as inactive Sunday at Baltimore, Scott Smith of the Buccaneers' official site reports."
+     "updated": "2026-12-13T15:15Z",
+     "note": "Godwin, who is listed as questionable for Sunday's game against the Ravens, is dealing with renewed soreness in his shoulder and may be inactive as a result, Je"
     }
    ],
-   "delta_since_last_pull": 0.31,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
@@ -407,7 +474,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.5,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "WAS": {
@@ -432,13 +499,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "NYJ": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.06,
    "new_absences": []
   }
  }
