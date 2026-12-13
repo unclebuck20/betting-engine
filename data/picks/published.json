@@ -39955,7 +39955,7 @@
    "line": 51.5,
    "price": -111,
    "book": "draftkings",
-   "why": "Pinnacle's fair total is 51.5; DraftKings has Under 51.5 (-111). Our model projects 47.3 points from both offenses' efficiency and pace.",
+   "why": "Pinnacle's fair total is 52; DraftKings has Under 51.5 (-111). Our model projects 47.3 points from both offenses' efficiency and pace.",
    "flags": []
   }
  },
@@ -40423,7 +40423,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-11T00:30:40.948942+00:00",
   "published_at": "2026-12-11T04:01:18.971238+00:00",
-  "status": "off_board",
+  "status": "faded",
   "history": [
    [
     "2026-12-11T04:01:18.971238+00:00",
@@ -40442,25 +40442,31 @@
     13.5,
     -110,
     "draftkings"
+   ],
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    12.5,
+    -104,
+    "fanduel"
    ]
   ],
   "current": {
-   "line": 13.5,
-   "price": -110,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695677P1350_1",
-   "ev_pct": -1.01,
-   "confidence": 51.9
+   "line": 12.5,
+   "price": -104,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208359&selectionId=12481798",
+   "ev_pct": -2.86,
+   "confidence": 49.5
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -1.01,
-   "confidence": 51.9,
-   "line": 13.5,
-   "price": -110,
-   "book": "draftkings",
-   "why": "The market average makes Chargers +15; DraftKings has +13.5 (-110). Our NFL model makes Chargers +12.5, 2.4 pts better than the market.",
+   "ev_pct": -2.86,
+   "confidence": 49.5,
+   "line": 12.5,
+   "price": -104,
+   "book": "fanduel",
+   "why": "The market average makes Chargers +15; FanDuel has +12.5 (-104). Our NFL model makes Chargers +12.5, 2.2 pts better than the market. LAC is without Tre' Harris (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ]
@@ -40607,6 +40613,432 @@
    "book": "fanduel",
    "why": "Pinnacle's fair total is 38.5; FanDuel has Over 39.5 (-105). Our model projects 41.9 points from both offenses' efficiency and pace.",
    "flags": []
+  }
+ },
+ "1cb23c83ae4af84cffcdae6b31d06e83|Over": {
+  "id": "1cb23c83ae4af84cffcdae6b31d06e83",
+  "pick_key": "1cb23c83ae4af84cffcdae6b31d06e83|Over",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "CLE passing vs NYG pass D: -0.08 EPA/play vs average",
+   "NYG QB faces pressure on ~18% of dropbacks"
+  ],
+  "matchup": "Cleveland Browns @ New York Giants",
+  "kickoff_utc": "2026-12-20T18:00:00Z",
+  "kickoff_pt": "Sun Dec 20, 10:00 AM PST",
+  "side": "Over",
+  "opponent": "",
+  "side_is_home": true,
+  "line": 37.5,
+  "price": -110,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695546O3750_1",
+  "fair_line": 37.0,
+  "open_line": null,
+  "confidence": 55.4,
+  "ev_pct": 5.85,
+  "units": 0.5,
+  "price_floor": 39.0,
+  "floor_text": "Good to over 39 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 37.0,
+  "model_home_margin": 42.1,
+  "model_weight": 0.304,
+  "hours_to_kick": 162.5,
+  "signals": [],
+  "why": "The market average's fair total is 37; DraftKings has Over 37.5 (-110). Our model projects 42.1 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    37.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 37.5,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695546O3750_1",
+   "ev_pct": 5.85,
+   "confidence": 55.4
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 5.85,
+   "confidence": 55.4,
+   "line": 37.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "The market average's fair total is 37; DraftKings has Over 37.5 (-110). Our model projects 42.1 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "2f4b1899c1c278947920e0254b682d90|Over": {
+  "id": "2f4b1899c1c278947920e0254b682d90",
+  "pick_key": "2f4b1899c1c278947920e0254b682d90|Over",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "Baltimore Ravens @ Pittsburgh Steelers",
+  "kickoff_utc": "2026-12-20T18:00:00Z",
+  "kickoff_pt": "Sun Dec 20, 10:00 AM PST",
+  "side": "Over",
+  "opponent": "",
+  "side_is_home": true,
+  "line": 37.5,
+  "price": -115,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208433&selectionId=7017916",
+  "fair_line": 39.0,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 4.7,
+  "units": 0.5,
+  "price_floor": 40.0,
+  "floor_text": "Good to over 40 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 38.8,
+  "model_home_margin": 43.4,
+  "model_weight": 0.286,
+  "hours_to_kick": 162.5,
+  "signals": [],
+  "why": "The market average's fair total is 39; FanDuel has Over 37.5 (-115). Our model projects 43.4 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    37.5,
+    -115,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 37.5,
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208433&selectionId=7017916",
+   "ev_pct": 4.7,
+   "confidence": 56.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 4.7,
+   "confidence": 56.0,
+   "line": 37.5,
+   "price": -115,
+   "book": "fanduel",
+   "why": "The market average's fair total is 39; FanDuel has Over 37.5 (-115). Our model projects 43.4 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "99719df35bc2efdcc72096f865ed8841|Under": {
+  "id": "99719df35bc2efdcc72096f865ed8841",
+  "pick_key": "99719df35bc2efdcc72096f865ed8841|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "MIA passing vs GB pass D: -0.17 EPA/play vs average",
+   "GB passing vs MIA pass D: +0.11 EPA/play vs average"
+  ],
+  "matchup": "Miami Dolphins @ Green Bay Packers",
+  "kickoff_utc": "2026-12-20T18:00:00Z",
+  "kickoff_pt": "Sun Dec 20, 10:00 AM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 43.5,
+  "price": -109,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695623U4350_3",
+  "fair_line": 42.0,
+  "open_line": null,
+  "confidence": 54.4,
+  "ev_pct": 4.25,
+  "units": 0.5,
+  "price_floor": 43.0,
+  "floor_text": "Good to under 43 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 42.1,
+  "model_home_margin": 43.8,
+  "model_weight": 0.0,
+  "hours_to_kick": 162.5,
+  "signals": [],
+  "why": "The market average's fair total is 42; DraftKings has Under 43.5 (-109). Our model projects 43.8 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    43.5,
+    -109,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 43.5,
+   "price": -109,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695623U4350_3",
+   "ev_pct": 4.25,
+   "confidence": 54.4
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 4.25,
+   "confidence": 54.4,
+   "line": 43.5,
+   "price": -109,
+   "book": "draftkings",
+   "why": "The market average's fair total is 42; DraftKings has Under 43.5 (-109). Our model projects 43.8 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "d8cd12e7684fa2aa39f5b188ef6e62e0|Under": {
+  "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+  "pick_key": "d8cd12e7684fa2aa39f5b188ef6e62e0|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "ARI QB faces pressure on ~17% of dropbacks"
+  ],
+  "matchup": "New York Jets @ Arizona Cardinals",
+  "kickoff_utc": "2026-12-20T21:05:00Z",
+  "kickoff_pt": "Sun Dec 20, 1:05 PM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 45.5,
+  "price": -105,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208475&selectionId=7017917",
+  "fair_line": 46.0,
+  "open_line": null,
+  "confidence": 53.2,
+  "ev_pct": 3.9,
+  "units": 0.5,
+  "price_floor": 45.5,
+  "floor_text": "Good to under 45.5 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 45.9,
+  "model_home_margin": 42.0,
+  "model_weight": 0.248,
+  "hours_to_kick": 165.6,
+  "signals": [],
+  "why": "The market average's fair total is 46; FanDuel has Under 45.5 (-105). Our model projects 42.0 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    45.5,
+    -105,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 45.5,
+   "price": -105,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208475&selectionId=7017917",
+   "ev_pct": 3.9,
+   "confidence": 53.2
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 3.9,
+   "confidence": 53.2,
+   "line": 45.5,
+   "price": -105,
+   "book": "fanduel",
+   "why": "The market average's fair total is 46; FanDuel has Under 45.5 (-105). Our model projects 42.0 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "000fc688beb4fc004ecdad115d9adb1c|Under": {
+  "id": "000fc688beb4fc004ecdad115d9adb1c",
+  "pick_key": "000fc688beb4fc004ecdad115d9adb1c|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "CIN passing vs CAR pass D: +0.10 EPA/play vs average"
+  ],
+  "matchup": "Cincinnati Bengals @ Carolina Panthers",
+  "kickoff_utc": "2026-12-20T18:00:00Z",
+  "kickoff_pt": "Sun Dec 20, 10:00 AM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 52.5,
+  "price": -115,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208391&selectionId=7017917",
+  "fair_line": 52.0,
+  "open_line": null,
+  "confidence": 55.4,
+  "ev_pct": 3.51,
+  "units": 0.5,
+  "price_floor": 51.5,
+  "floor_text": "Good to under 51.5 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 52.1,
+  "model_home_margin": 48.5,
+  "model_weight": 0.225,
+  "hours_to_kick": 162.5,
+  "signals": [],
+  "why": "The market average's fair total is 52; FanDuel has Under 52.5 (-115). Our model projects 48.5 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    52.5,
+    -115,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 52.5,
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208391&selectionId=7017917",
+   "ev_pct": 3.51,
+   "confidence": 55.4
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 3.51,
+   "confidence": 55.4,
+   "line": 52.5,
+   "price": -115,
+   "book": "fanduel",
+   "why": "The market average's fair total is 52; FanDuel has Under 52.5 (-115). Our model projects 48.5 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "3b696c07ff6a1ef461d023a73db17584|Under": {
+  "id": "3b696c07ff6a1ef461d023a73db17584",
+  "pick_key": "3b696c07ff6a1ef461d023a73db17584|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "TEN passing vs IND pass D: -0.07 EPA/play vs average"
+  ],
+  "matchup": "Indianapolis Colts @ Tennessee Titans",
+  "kickoff_utc": "2026-12-20T18:00:00Z",
+  "kickoff_pt": "Sun Dec 20, 10:00 AM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 46.5,
+  "price": -110,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695673U4650_3",
+  "fair_line": 46.5,
+  "open_line": null,
+  "confidence": 54.0,
+  "ev_pct": 3.02,
+  "units": 0.5,
+  "price_floor": 46.0,
+  "floor_text": "Good to under 46 at -110",
+  "fair_source": "consensus",
+  "market_home_margin": 46.5,
+  "model_home_margin": 42.4,
+  "model_weight": 0.26,
+  "hours_to_kick": 162.5,
+  "signals": [],
+  "why": "The market average's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.4 points from both offenses' efficiency and pace.",
+  "flags": [
+   "no sharp book has this total, so the fair number is a market average"
+  ],
+  "odds_pulled_at": "2026-12-13T23:30:35.399796+00:00",
+  "published_at": "2026-12-13T23:30:39.348953+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-13T23:30:39.348953+00:00",
+    46.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 46.5,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695673U4650_3",
+   "ev_pct": 3.02,
+   "confidence": 54.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 3.02,
+   "confidence": 54.0,
+   "line": 46.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "The market average's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.4 points from both offenses' efficiency and pace.",
+   "flags": [
+    "no sharp book has this total, so the fair number is a market average"
+   ]
   }
  }
 }
