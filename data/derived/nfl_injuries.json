@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-13T20:30:34.846928+00:00",
-  "previous_pull": "2026-12-13T19:30:30.609453+00:00",
-  "matched_absences": 34
+  "injury_pull": "2026-12-13T22:00:41.616682+00:00",
+  "previous_pull": "2026-12-13T20:30:34.846928+00:00",
+  "matched_absences": 38
  },
  "teams": {
   "ATL": {
@@ -25,7 +25,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.75,
+   "adj_points": 0.87,
    "qb_out": false,
    "absences": [
     {
@@ -43,10 +43,27 @@
      "points": 0.25,
      "updated": "2026-12-13T16:41Z",
      "note": "inactive"
+    },
+    {
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T20:56Z",
+     "note": "Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T20:56Z",
+     "note": "Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers."
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.06,
@@ -65,9 +82,17 @@
    "new_absences": []
   },
   "CHI": {
-   "adj_points": 0.06,
+   "adj_points": 0.15,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Austin Booker",
+     "pos": "DL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-13T20:58Z",
+     "note": "Booker (oblique) is questionable to return to Sunday's game against the Dolphins."
+    },
     {
      "player": "Devin Bush",
      "pos": "LB",
@@ -77,15 +102,15 @@
      "note": "Bush (knee) has been ruled out for the remainder of Sunday's game against the Dolphins."
     }
    ],
-   "delta_since_last_pull": 0.06,
+   "delta_since_last_pull": 0.09,
    "new_absences": [
     {
-     "player": "Devin Bush",
-     "pos": "LB",
+     "player": "Austin Booker",
+     "pos": "DL",
      "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-13T20:00Z",
-     "note": "Bush (knee) has been ruled out for the remainder of Sunday's game against the Dolphins."
+     "points": 0.09,
+     "updated": "2026-12-13T20:58Z",
+     "note": "Booker (oblique) is questionable to return to Sunday's game against the Dolphins."
     }
    ]
   },
@@ -137,6 +162,31 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "DEN": {
+   "adj_points": 0.06,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Jonathon Cooper",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T20:35Z",
+     "note": "Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports."
+    }
+   ],
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Jonathon Cooper",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-13T20:35Z",
+     "note": "Cooper (ankle) is questionable to return to Sunday's game against the Jets, Sam Jane of The Denver Post reports."
+    }
+   ]
+  },
   "DET": {
    "adj_points": 0.92,
    "qb_out": false,
@@ -154,8 +204,8 @@
      "pos": "RB",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-13T16:33Z",
-     "note": "Gibbs (ankle) is listed as inactive Sunday against the Titans."
+     "updated": "2026-12-13T21:41Z",
+     "note": "Nolan Bianchi of the Detroit News notes that Gibbs (ankle) didn't play Sunday against the Titans because his ankle \"did not feel as good\" after he practiced on "
     },
     {
      "player": "Blake Miller",
@@ -186,7 +236,7 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.5,
+   "adj_points": 0.57,
    "qb_out": false,
    "absences": [
     {
@@ -196,10 +246,27 @@
      "points": 0.5,
      "updated": "2026-12-13T16:33Z",
      "note": "inactive"
+    },
+    {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-13T20:45Z",
+     "note": "Ingram suffered an ankle injury during Sunday's game at Washington."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-13T20:45Z",
+     "note": "Ingram suffered an ankle injury during Sunday's game at Washington."
+    }
+   ]
   },
   "KC": {
    "adj_points": 0.5,
@@ -230,7 +297,7 @@
      "note": "Harris (back) is inactive for Sunday's game against the Raiders."
     }
    ],
-   "delta_since_last_pull": 0.26,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
@@ -242,15 +309,15 @@
      "pos": "CB",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-13T20:01Z",
-     "note": "inactive"
+     "updated": "2026-12-13T20:28Z",
+     "note": "Wallace (hamstring) is inactive for Sunday's game against the 49ers, Nate Atkins of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.08,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.42,
+   "adj_points": 0.54,
    "qb_out": false,
    "absences": [
     {
@@ -262,6 +329,14 @@
      "note": "Gordon (ankle) is inactive for Sunday's game against the Bears."
     },
     {
+     "player": "Caleb Douglas",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T20:26Z",
+     "note": "Douglas (quad) is questionable to return to Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
+    },
+    {
      "player": "Chukwuebuka Godrick",
      "pos": "T",
      "status": "Questionable",
@@ -270,8 +345,17 @@
      "note": "Godrick (elbow) has been ruled out for the remainder of Sunday's game against the Bears."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Caleb Douglas",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-13T20:26Z",
+     "note": "Douglas (quad) is questionable to return to Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports."
+    }
+   ]
   },
   "NE": {
    "adj_points": 1.12,
@@ -314,7 +398,7 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.88,
+   "adj_points": 0.81,
    "qb_out": false,
    "absences": [
     {
@@ -334,14 +418,6 @@
      "note": "inactive"
     },
     {
-     "player": "Jalen Carter",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T19:54Z",
-     "note": "Carter (neck) is questionable to return to Sunday's game against the Colts, Brooks Kubena of The Athletic reports."
-    },
-    {
      "player": "Jalyx Hunt",
      "pos": "LB",
      "status": "Questionable",
@@ -350,17 +426,8 @@
      "note": "Hunt (hand) has been ruled out for the remainder of Sunday's game against the Colts."
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Jalen Carter",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T19:54Z",
-     "note": "Carter (neck) is questionable to return to Sunday's game against the Colts, Brooks Kubena of The Athletic reports."
-    }
-   ]
+   "delta_since_last_pull": -0.07,
+   "new_absences": []
   },
   "SF": {
    "adj_points": 0.3,
@@ -375,7 +442,7 @@
      "note": "Mustapha (forearm) was placed on injured reserve Tuesday."
     }
    ],
-   "delta_since_last_pull": -0.33,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SEA": {
@@ -427,8 +494,8 @@
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-13T20:19Z",
-     "note": "questionable"
+     "updated": "2026-12-13T21:30Z",
+     "note": "Latham (shoulder) sustained an AC Joint sprain in Sunday's 31-24 loss to the Lions, Turron Davenport of ESPN.com reports."
     },
     {
      "player": "Tony Adams",
@@ -439,25 +506,8 @@
      "note": "Adams (hand) is questionable to return to Sunday's game against the Lions."
     }
    ],
-   "delta_since_last_pull": 0.19,
-   "new_absences": [
-    {
-     "player": "JC Latham",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-13T20:19Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Tony Adams",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-13T19:37Z",
-     "note": "Adams (hand) is questionable to return to Sunday's game against the Lions."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "WAS": {
    "adj_points": 1.0,
@@ -481,13 +531,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "DEN": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.06,
    "new_absences": []
   }
  }
