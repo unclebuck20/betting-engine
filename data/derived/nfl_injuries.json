@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 591,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-14T22:00:36.377596+00:00",
-  "previous_pull": "2026-12-14T18:30:32.988908+00:00",
-  "matched_absences": 31
+  "injury_pull": "2026-12-14T23:30:38.495064+00:00",
+  "previous_pull": "2026-12-14T22:00:36.377596+00:00",
+  "matched_absences": 36
  },
  "teams": {
   "BAL": {
@@ -17,8 +17,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-13T16:49Z",
-     "note": "Bateman (illness) is inactive for Sunday's game against the Buccaneers."
+     "updated": "2026-12-14T22:02Z",
+     "note": "Head coach Jesse Minter said that Bateman (illness) returned to the Ravens' facility Monday and is expected to play Week 15 versus the Steelers, Jamison Hensley"
     },
     {
      "player": "Trey Hendrickson",
@@ -58,10 +58,10 @@
      "status": "Out",
      "points": 0.25,
      "updated": "2026-12-14T20:46Z",
-     "note": "Panthers head coach Dave Canales said Monday that Lloyd (groin) is week to week and won't play in Week 15, Joe Person of The Athletic reports."
+     "note": "Panthers head coach Dave Canales said Monday that Lloyd (groin) is week-to-week and won't play in Week 15, Joe Person of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CHI": {
@@ -125,7 +125,7 @@
      "note": "Miller is dealing with knee pain from an injury he suffered in Sunday's 31-24 win over the Titans, Colton Pouncy of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.38,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "GB": {
@@ -149,7 +149,7 @@
      "note": "Packers head coach Matt LaFleur said Monday that he expects Kraft to require season-ending surgery to address the MCL tear he sustained in Sunday's 40-37 loss t"
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "HOU": {
@@ -209,7 +209,7 @@
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.5,
+   "adj_points": 0.85,
    "qb_out": false,
    "absences": [
     {
@@ -219,10 +219,27 @@
      "points": 0.5,
      "updated": "2026-12-13T20:28Z",
      "note": "Wallace (hamstring) is inactive for Sunday's game against the 49ers, Nate Atkins of The Athletic reports."
+    },
+    {
+     "player": "Warren McClendon Jr.",
+     "pos": "OL",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-14T22:04Z",
+     "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.35,
+   "new_absences": [
+    {
+     "player": "Warren McClendon Jr.",
+     "pos": "OL",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-14T22:04Z",
+     "note": "out"
+    }
+   ]
   },
   "MIA": {
    "adj_points": 1.12,
@@ -253,17 +270,8 @@
      "note": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Su"
     }
    ],
-   "delta_since_last_pull": 0.5,
-   "new_absences": [
-    {
-     "player": "Chris Johnson",
-     "pos": "CB",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-14T20:19Z",
-     "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NE": {
    "adj_points": 1.12,
@@ -330,20 +338,85 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.09,
+   "adj_points": 0.48,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Upton Stout",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-14T23:05Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-14T22:48Z",
+     "note": "Evans (Achilles) was deemed a non-participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports."
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-14T23:05Z",
+     "note": "questionable"
+    },
     {
      "player": "Deommodore Lenoir",
      "pos": "DB",
      "status": "Questionable",
      "points": 0.09,
      "updated": "2026-12-14T19:51Z",
-     "note": "Kyle Shanahan said that the 49ers are concerned Lenoir sustained an MCL sprain to his right knee in Sunday's win, Eric Branch and Harrison Rich of the San Franc"
+     "note": "Kyle Shanahan said that the 49ers are concerned Lenoir sustained an MCL sprain to his right knee in Sunday's win over the Rams, Eric Branch and Harrison Rich of"
+    },
+    {
+     "player": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-14T23:04Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.39,
+   "new_absences": [
+    {
+     "player": "Upton Stout",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-14T23:05Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-14T22:48Z",
+     "note": "Evans (Achilles) was deemed a non-participant on Monday's practice estimate, Matt Maiocco of NBC Sports Bay Area reports."
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-14T23:05Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-14T23:04Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.26,
@@ -358,7 +431,7 @@
      "note": "Seahawks head coach Mike Macdonald said Monday that there is a chance Okada (knee) can return this season, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
     }
    ],
-   "delta_since_last_pull": 0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TB": {
