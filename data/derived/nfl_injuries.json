@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 586,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-13T23:30:35.399796+00:00",
-  "previous_pull": "2026-12-13T22:00:41.616682+00:00",
+  "injury_pull": "2026-12-14T00:30:27.271761+00:00",
+  "previous_pull": "2026-12-13T23:30:35.399796+00:00",
   "matched_absences": 39
  },
  "teams": {
@@ -96,22 +96,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "CLE": {
-   "adj_points": 0.25,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Carson Schwesinger",
-     "pos": "LB",
-     "status": "Injured Reserve",
-     "points": 0.25,
-     "updated": "2026-12-08T19:54Z",
-     "note": "The Browns placed Schwesinger (fibula/tibia) on injured reserve Tuesday."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "DAL": {
    "adj_points": 0.49,
    "qb_out": false,
@@ -192,22 +176,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "GB": {
-   "adj_points": 0.1,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Sean Rhyan",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-12T01:46Z",
-     "note": "Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "HOU": {
    "adj_points": 0.57,
    "qb_out": false,
@@ -253,15 +221,31 @@
      "note": "Benson (coach's decision) is inactive for Sunday's game against the Bengals."
     }
    ],
-   "delta_since_last_pull": 1.0,
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "LV": {
+   "adj_points": 0.07,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Spencer Burford",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-13T23:49Z",
+     "note": "Burford (head) is questionable to return to Sunday's game against the Chargers."
+    }
+   ],
+   "delta_since_last_pull": 0.07,
    "new_absences": [
     {
-     "player": "Patrick Mahomes",
-     "pos": "QB",
+     "player": "Spencer Burford",
+     "pos": "G",
      "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-13T22:49Z",
-     "note": "Mahomes doesn't expect the hamstring injury that flared up in the fourth quarter of Sunday's 30-20 loss at Cincinnati to be a problem moving forward, Matt Derri"
+     "points": 0.07,
+     "updated": "2026-12-13T23:49Z",
+     "note": "Burford (head) is questionable to return to Sunday's game against the Chargers."
     }
    ]
   },
@@ -418,7 +402,7 @@
    "new_absences": []
   },
   "SEA": {
-   "adj_points": 0.3,
+   "adj_points": 0.37,
    "qb_out": false,
    "absences": [
     {
@@ -428,10 +412,27 @@
      "points": 0.3,
      "updated": "2026-12-10T01:48Z",
      "note": "The Seahawks placed Bradford (knee) on injured reserve Wednesday, John Boyle of the team's official site reports."
+    },
+    {
+     "player": "Ty Okada",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-14T00:17Z",
+     "note": "Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Ty Okada",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-14T00:17Z",
+     "note": "Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants."
+    }
+   ]
   },
   "TB": {
    "adj_points": 0.5,
@@ -503,6 +504,20 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "CLE": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.25,
+   "new_absences": []
+  },
+  "GB": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.1,
    "new_absences": []
   }
  }
