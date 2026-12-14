@@ -39891,7 +39891,7 @@
   "flags": [],
   "odds_pulled_at": "2026-12-07T23:30:26.524293+00:00",
   "published_at": "2026-12-07T23:30:31.413658+00:00",
-  "status": "live",
+  "status": "started",
   "history": [
    [
     "2026-12-07T23:30:31.413658+00:00",
@@ -40466,7 +40466,7 @@
    "line": 12.5,
    "price": -104,
    "book": "fanduel",
-   "why": "BetOnline/LowVig makes Chargers +14.5; FanDuel has +12.5 (-104). Our NFL model makes Chargers +13, 1.7 pts better than the market. LAC is without Tre' Harris (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
+   "why": "BetOnline/LowVig makes Chargers +14.5; FanDuel has +12.5 (-104). Our NFL model makes Chargers +12.5, 1.8 pts better than the market. LAC is without Tre' Harris (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -40638,7 +40638,7 @@
   "open_line": null,
   "confidence": 55.4,
   "ev_pct": 5.85,
-  "units": 2.0,
+  "units": 1.5,
   "price_floor": 39.0,
   "floor_text": "Good to over 39 at -110",
   "fair_source": "consensus",
@@ -40673,19 +40673,19 @@
    "price": -109,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695546O3750_1",
-   "ev_pct": 7.04,
-   "confidence": 55.8
+   "ev_pct": 6.41,
+   "confidence": 55.5
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "play",
-   "ev_pct": 7.04,
-   "confidence": 55.8,
+   "ev_pct": 6.41,
+   "confidence": 55.5,
    "line": 37.5,
    "price": -109,
    "book": "draftkings",
-   "why": "BetOnline/LowVig's fair total is 37; DraftKings has Over 37.5 (-109). Our model projects 42.1 points from both offenses' efficiency and pace.",
+   "why": "BetOnline/LowVig's fair total is 37; DraftKings has Over 37.5 (-109). Our model projects 42.2 points from both offenses' efficiency and pace.",
    "flags": []
   }
  },
@@ -40758,7 +40758,7 @@
    "line": 38.5,
    "price": -115,
    "book": "fanduel",
-   "why": "BetOnline/LowVig's fair total is 38; FanDuel has Over 38.5 (-115). Our model projects 43.4 points from both offenses' efficiency and pace.",
+   "why": "BetOnline/LowVig's fair total is 38; FanDuel has Over 38.5 (-115). Our model projects 43.5 points from both offenses' efficiency and pace.",
    "flags": []
   }
  },
@@ -41093,7 +41093,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-14T00:30:27.271761+00:00",
   "published_at": "2026-12-14T00:30:31.848544+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-14T00:30:31.848544+00:00",
@@ -41107,18 +41107,87 @@
    "price": -115,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208483&selectionId=10782388",
-   "ev_pct": 2.46,
-   "confidence": 54.8
+   "ev_pct": -1.87,
+   "confidence": 52.5
+  },
+  "scout": null,
+  "latest": {
+   "tier": "pass",
+   "ev_pct": -1.87,
+   "confidence": 52.5,
+   "line": -5.5,
+   "price": -115,
+   "book": "fanduel",
+   "why": "BetOnline/LowVig makes Rams -6.5; FanDuel has -5.5 (-115). Our NFL model makes Rams -8.5, 1.9 pts better than the market. LA is without Josh Wallace (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
+   "flags": []
+  }
+ },
+ "9f507007b9c0a7082c1471a5fa841336|Denver Broncos": {
+  "id": "9f507007b9c0a7082c1471a5fa841336",
+  "pick_key": "9f507007b9c0a7082c1471a5fa841336|Denver Broncos",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "LV passing vs DEN pass D: -0.10 EPA/play vs average",
+   "LV QB faces pressure on ~19% of dropbacks"
+  ],
+  "matchup": "Denver Broncos @ Las Vegas Raiders",
+  "kickoff_utc": "2026-12-20T21:25:00Z",
+  "kickoff_pt": "Sun Dec 20, 1:25 PM PST",
+  "side": "Denver Broncos",
+  "opponent": "Las Vegas Raiders",
+  "side_is_home": false,
+  "line": -4.5,
+  "price": -110,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695683N450_3",
+  "fair_line": -5.5,
+  "open_line": null,
+  "confidence": 53.7,
+  "ev_pct": 2.56,
+  "units": 0.5,
+  "price_floor": -5.0,
+  "floor_text": "Good to -5 at -110",
+  "fair_source": "sharp",
+  "market_home_margin": -5.3,
+  "model_home_margin": -7.9,
+  "model_weight": 0.119,
+  "hours_to_kick": 163.9,
+  "signals": [],
+  "why": "BetOnline/LowVig makes Broncos -5.5; DraftKings has -4.5 (-110). Our NFL model makes Broncos -8, 2.6 pts better than the market.",
+  "flags": [],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-14T00:30:27.271761+00:00",
+  "published_at": "2026-12-14T01:30:46.619157+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-14T01:30:46.619157+00:00",
+    -4.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": -4.5,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695683N450_3",
+   "ev_pct": 2.56,
+   "confidence": 53.7
   },
   "scout": null,
   "latest": {
    "tier": "lean",
-   "ev_pct": 2.46,
-   "confidence": 54.8,
-   "line": -5.5,
-   "price": -115,
-   "book": "fanduel",
-   "why": "BetOnline/LowVig makes Rams -6.5; FanDuel has -5.5 (-115). Our NFL model makes Rams -9.5, 3.0 pts better than the market. LA is without Josh Wallace (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
+   "ev_pct": 2.56,
+   "confidence": 53.7,
+   "line": -4.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "BetOnline/LowVig makes Broncos -5.5; DraftKings has -4.5 (-110). Our NFL model makes Broncos -8, 2.6 pts better than the market.",
    "flags": []
   }
  }
