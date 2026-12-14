@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 591,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-14T18:30:32.988908+00:00",
-  "previous_pull": "2026-12-14T15:00:56.082530+00:00",
-  "matched_absences": 30
+  "injury_pull": "2026-12-14T22:00:36.377596+00:00",
+  "previous_pull": "2026-12-14T18:30:32.988908+00:00",
+  "matched_absences": 31
  },
  "teams": {
   "BAL": {
@@ -49,19 +49,19 @@
    "new_absences": []
   },
   "CAR": {
-   "adj_points": 0.06,
+   "adj_points": 0.25,
    "qb_out": false,
    "absences": [
     {
      "player": "Devin Lloyd",
      "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-13T20:11Z",
-     "note": "Lloyd (groin) has been ruled out for the remainder of Sunday's game against the Saints, Joe Person of The Athletic reports."
+     "status": "Out",
+     "points": 0.25,
+     "updated": "2026-12-14T20:46Z",
+     "note": "Panthers head coach Dave Canales said Monday that Lloyd (groin) is week to week and won't play in Week 15, Joe Person of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.19,
    "new_absences": []
   },
   "CHI": {
@@ -77,7 +77,7 @@
      "note": "Bush was diagnosed Monday with a torn ACL and torn lateral meniscus in his right knee following an MRI, according to NFL reporter Jordan Schultz."
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DAL": {
@@ -113,23 +113,23 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.12,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
      "player": "Blake Miller",
      "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
+     "status": "Out",
+     "points": 0.5,
      "updated": "2026-12-13T22:16Z",
      "note": "Miller is dealing with knee pain from an injury he suffered in Sunday's 31-24 win over the Titans, Colton Pouncy of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.38,
    "new_absences": []
   },
   "GB": {
-   "adj_points": 0.68,
+   "adj_points": 0.72,
    "qb_out": false,
    "absences": [
     {
@@ -137,19 +137,19 @@
      "pos": "CB",
      "status": "Doubtful",
      "points": 0.42,
-     "updated": "2026-12-14T03:30Z",
-     "note": "Cisse (ankle) has been ruled out for the rest of Sunday's contest against the Bills."
+     "updated": "2026-12-14T19:51Z",
+     "note": "Cisse suffered a high-ankle sprain in Sunday night's loss to the Bills, Jeremy Fowler of ESPN.com reports."
     },
     {
      "player": "Tucker Kraft",
      "pos": "TE",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-14T18:12Z",
-     "note": "Kraft suffered a significant MCL tear during Sunday's 40-37 loss to the Bills that will likely require surgery, according to Ian Rapoport of NFL Network."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-14T21:25Z",
+     "note": "Packers head coach Matt LaFleur said Monday that he expects Kraft to require season-ending surgery to address the MCL tear he sustained in Sunday's 40-37 loss t"
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.04,
    "new_absences": []
   },
   "HOU": {
@@ -189,7 +189,7 @@
      "note": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Pa"
     }
    ],
-   "delta_since_last_pull": -0.5,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LV": {
@@ -225,16 +225,24 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.62,
+   "adj_points": 1.12,
    "qb_out": false,
    "absences": [
     {
      "player": "Chukwuebuka Godrick",
      "pos": "T",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.5,
-     "updated": "2026-12-14T17:30Z",
-     "note": "Dolphins head coach Jeff Hafley said Monday that Godrick will require surgery on his left elbow and is headed for injured reserve, David Furones of the South Fl"
+     "updated": "2026-12-14T21:03Z",
+     "note": "ir"
+    },
+    {
+     "player": "Chris Johnson",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "points": 0.5,
+     "updated": "2026-12-14T20:19Z",
+     "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
     },
     {
      "player": "Caleb Douglas",
@@ -245,8 +253,17 @@
      "note": "Head coach Jeff Hafley said Monday that Douglas (quadriceps) is day-to-day after exiting Sunday's 29-23 loss to the Bears, David Furones of the South Florida Su"
     }
    ],
-   "delta_since_last_pull": 0.38,
-   "new_absences": []
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Chris Johnson",
+     "pos": "CB",
+     "status": "Injured Reserve",
+     "points": 0.5,
+     "updated": "2026-12-14T20:19Z",
+     "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
+    }
+   ]
   },
   "NE": {
    "adj_points": 1.12,
@@ -289,29 +306,12 @@
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-14T14:58Z",
-     "note": "questionable"
+     "updated": "2026-12-14T19:36Z",
+     "note": "Holland said Sunday that he's working through an AC joint injury but expects to play through it, Dan Duggan of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.17,
-   "new_absences": [
-    {
-     "player": "Bryan Hudson",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-14T17:51Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Jevon Holland",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-14T14:58Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "PHI": {
    "adj_points": 0.5,
@@ -338,36 +338,27 @@
      "pos": "DB",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-14T15:52Z",
-     "note": "questionable"
+     "updated": "2026-12-14T19:51Z",
+     "note": "Kyle Shanahan said that the 49ers are concerned Lenoir sustained an MCL sprain to his right knee in Sunday's win, Eric Branch and Harrison Rich of the San Franc"
     }
    ],
-   "delta_since_last_pull": 0.09,
-   "new_absences": [
-    {
-     "player": "Deommodore Lenoir",
-     "pos": "DB",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-14T15:52Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SEA": {
-   "adj_points": 0.07,
+   "adj_points": 0.26,
    "qb_out": false,
    "absences": [
     {
      "player": "Ty Okada",
      "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-14T00:17Z",
-     "note": "Okada (knee) has been ruled out for the remainder of Sunday's contest against the Giants."
+     "status": "Doubtful",
+     "points": 0.26,
+     "updated": "2026-12-14T21:03Z",
+     "note": "Seahawks head coach Mike Macdonald said Monday that there is a chance Okada (knee) can return this season, Gregg Bell of Sports Radio 93.3 KJR Seattle reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.19,
    "new_absences": []
   },
   "TB": {
@@ -379,21 +370,12 @@
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-14T16:21Z",
-     "note": "questionable"
+     "updated": "2026-12-14T20:04Z",
+     "note": "Todd Bowles said Monday that Anzalone (undisclosed) is sore, but the team will know more about his injury as the week progresses, Brianna Dix of the Buccaneers'"
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": [
-    {
-     "player": "Alex Anzalone",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-14T16:21Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "TEN": {
    "adj_points": 0.19,
@@ -412,8 +394,8 @@
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-13T19:37Z",
-     "note": "Adams (hand) is questionable to return to Sunday's game against the Lions."
+     "updated": "2026-12-14T19:16Z",
+     "note": "Adams sustained a broken hand in Sunday's loss to the Lions, Terry McCormick of TitanInsider.com reports."
     }
    ],
    "delta_since_last_pull": 0.0,
