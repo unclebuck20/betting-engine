@@ -1,32 +1,24 @@
 {
  "meta": {
   "season": 2026,
-  "starters_identified": 591,
+  "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-15T11:30:32.032470+00:00",
-  "previous_pull": "2026-12-15T08:00:40.841417+00:00",
+  "injury_pull": "2026-12-15T15:00:49.099723+00:00",
+  "previous_pull": "2026-12-15T11:30:32.032470+00:00",
   "matched_absences": 37
  },
  "teams": {
   "BAL": {
-   "adj_points": 0.99,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
     {
      "player": "Rashod Bateman",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-14T22:02Z",
-     "note": "Head coach Jesse Minter said that Bateman (illness) returned to the Ravens' facility Monday and is expected to play in Week 15 versus the Steelers, Jamison Hens"
-    },
-    {
-     "player": "Trey Hendrickson",
-     "pos": "LB",
-     "status": "Out",
-     "points": 0.25,
-     "updated": "2026-12-15T00:23Z",
-     "note": "Hendrickson (elbow) is uncertain to practice Wednesday, Jamison Hensley of ESPN.com reports."
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     },
     {
      "player": "Nate Wiggins",
@@ -43,9 +35,17 @@
      "points": 0.12,
      "updated": "2026-12-13T20:43Z",
      "note": "Edoga sustained a knee injury during Sunday's game against the Buccaneers."
+    },
+    {
+     "player": "Trey Hendrickson",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.57,
    "new_absences": []
   },
   "CAR": {
@@ -153,16 +153,16 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.57,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
     {
      "player": "Aireontae Ersery",
      "pos": "T",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-14T16:34Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     },
     {
      "player": "Ed Ingram",
@@ -173,7 +173,7 @@
      "note": "Ingram suffered an ankle injury during Sunday's game at Washington."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "JAX": {
@@ -225,17 +225,9 @@
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.85,
+   "adj_points": 0.47,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Josh Wallace",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-13T20:28Z",
-     "note": "Wallace (hamstring) is inactive for Sunday's game against the 49ers, Nate Atkins of The Athletic reports."
-    },
     {
      "player": "Warren McClendon Jr.",
      "pos": "OL",
@@ -243,9 +235,17 @@
      "points": 0.35,
      "updated": "2026-12-15T02:02Z",
      "note": "McClendon ruptured his triceps in Sunday's loss to the 49ers and will miss the rest of the 2026 season, Stu Jackson of the Rams' official site reports."
+    },
+    {
+     "player": "Josh Wallace",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "MIA": {
@@ -329,19 +329,19 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.5,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
      "player": "Riq Woolen",
      "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-14T16:46Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "SF": {
@@ -449,19 +449,19 @@
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.5,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
      "player": "Charles Omenihu",
      "pos": "DE",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-14T16:50Z",
-     "note": "out"
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   }
  }
