@@ -121,7 +121,7 @@ def validate(now):
             for a in g.get("absences", []):
                 if a.get("team") not in teams:
                     errs.append(f"injury {gid}: absence team '{a.get('team')}' not in matchup")
-                if not str(a.get("source", "")).startswith("http"):
+                if not str(a.get("source", "")).startswith(("http://", "https://")):
                     errs.append(f"injury {gid}: absence {a.get('player')} needs a source URL")
         CHECK.write_text(json.dumps(d, indent=1))
     if SCOUT.exists():
@@ -132,7 +132,7 @@ def validate(now):
             if not v.get("reason") or len(v["reason"]) > 160:
                 errs.append(f"scout {k}: reason missing or over 160 characters")
             if v.get("verdict") in ("caution", "veto") and not any(
-                    str(u).startswith("http") for u in v.get("sources", [])):
+                    str(u).startswith(("http://", "https://")) for u in v.get("sources", [])):
                 errs.append(f"scout {k}: a {v.get('verdict')} needs at least one source URL")
             for f in ("scouted_at", "kickoff_utc", "league", "side"):
                 if not v.get(f):

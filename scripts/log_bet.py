@@ -2,6 +2,7 @@
 import csv
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -12,6 +13,18 @@ PAGE = ROOT / "docs" / "data" / "bets.json"
 FIELDS = ["logged_at", "issue", "pick_key", "market", "pick", "matchup", "kickoff_utc", "league", "book", "line", "price",
           "units", "model_tier", "model_ev_pct", "close_fair_line", "close_line", "clv_pts", "clv_ev_pct",
           "home_score", "away_score", "result", "units_won"]  # keep in sync with grade.BET_FIELDS
+
+
+_NUMBER = re.compile(r"^[-+]?\d+(\.\d+)?$")
+
+
+def csv_safe(v):
+    """Stop spreadsheet formula injection: a text cell that starts with = + - @ (or tab/CR) gets a leading quote.
+    Plain numbers like -110 or +3.5 are left alone."""
+    v = "" if v is None else str(v)
+    if v and v[0] in "=+-@\t\r" and not _NUMBER.match(v):
+        return "'" + v
+    return v
 
 
 def parse(body):
@@ -40,7 +53,7 @@ def main():
     with open(CSV, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
         w.writeheader()
-        w.writerows(rows)
+        w.writerows([{k: csv_safe(v) for k, v in r.items()} for r in rows])
     PAGE.parent.mkdir(parents=True, exist_ok=True)
     PAGE.write_text(json.dumps([{k: r.get(k, "") for k in FIELDS} for r in rows]))
     print(f"::notice::logged {row.get('pick', row['pick_key'])} ({row.get('units')}u at {row.get('book')})")

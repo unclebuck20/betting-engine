@@ -5,13 +5,16 @@ on:
     types: [opened]
 
 permissions:
-  contents: write
-  issues: write
+  contents: read
 
 jobs:
   log:
     if: startsWith(github.event.issue.title, 'BET:') && github.event.issue.user.login == github.repository_owner
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write   # commits the logged bet
+      issues: write     # closes the issue
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -8,6 +8,7 @@ import csv
 import io
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -203,6 +204,16 @@ def fetch_cfbd():
 
 
 # ---------------------------------------------------------------- main
+def scrub(msg):
+    """Remove API keys from error text. requests puts the full URL (with ?apiKey=...) in its messages."""
+    msg = re.sub(r"(?i)(api[_-]?key|token)=[^&\s'\")]+", r"\1=***", str(msg))
+    for var in ("ODDS_API_KEY", "CFBD_API_KEY"):
+        val = os.environ.get(var)
+        if val:
+            msg = msg.replace(val, "***")
+    return msg
+
+
 def main():
     """Each source succeeds or fails on its own: one outage must never discard another source's data
     (especially odds, which cost credits and can't be re-pulled after kickoff)."""
@@ -212,7 +223,7 @@ def main():
         try:
             fn()
         except Exception as e:  # noqa: BLE001
-            errors.append(f"{fn.__name__}: {type(e).__name__}: {str(e)[:200]}")
+            errors.append(f"{fn.__name__}: {type(e).__name__}: {scrub(e)[:200]}")
         if len(errors) > before_e:                 # this source failed its guard or crashed
             for k in set(writes) - before_w:
                 writes.pop(k)
