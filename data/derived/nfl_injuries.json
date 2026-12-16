@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-16T22:30:28.997272+00:00",
-  "previous_pull": "2026-12-16T22:00:34.469451+00:00",
-  "matched_absences": 60
+  "injury_pull": "2026-12-16T23:30:33.009004+00:00",
+  "previous_pull": "2026-12-16T22:30:28.997272+00:00",
+  "matched_absences": 66
  },
  "teams": {
   "ATL": {
@@ -41,8 +41,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-16T22:12Z",
-     "note": "questionable"
+     "updated": "2026-12-16T22:22Z",
+     "note": "Flowers (foot) was a limited participant in Wednesday's practice."
     },
     {
      "player": "Nate Wiggins",
@@ -70,16 +70,7 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": [
-    {
-     "player": "Zay Flowers",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-16T22:12Z",
-     "note": "questionable"
-    }
-   ]
+   "new_absences": []
   },
   "CAR": {
    "adj_points": 0.39,
@@ -178,7 +169,7 @@
    "new_absences": []
   },
   "DAL": {
-   "adj_points": 0.42,
+   "adj_points": 0.3,
    "qb_out": false,
    "absences": [
     {
@@ -188,17 +179,9 @@
      "points": 0.3,
      "updated": "2026-12-08T01:09Z",
      "note": "The Cowboys placed Bass (knee) on injured reserve Monday."
-    },
-    {
-     "player": "CeeDee Lamb",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-09T00:43Z",
-     "note": "Head coach Brian Schottenheimer told reporters Tuesday that Lamb is working through an ankle injury but should be available following the Cowboys' Week 14 bye, "
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   },
   "DET": {
@@ -242,15 +225,31 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.19,
+   "adj_points": 0.38,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Xavier Hutchinson",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:11Z",
+     "note": "questionable"
+    },
     {
      "player": "Aireontae Ersery",
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-15T12:03Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Reed Blankenship",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-16T23:11Z",
      "note": "questionable"
     },
     {
@@ -262,11 +261,28 @@
      "note": "Ingram suffered an ankle injury during Sunday's game at Washington."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.19,
+   "new_absences": [
+    {
+     "player": "Xavier Hutchinson",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:11Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Reed Blankenship",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-16T23:11Z",
+     "note": "questionable"
+    }
+   ]
   },
   "JAX": {
-   "adj_points": 1.0,
+   "adj_points": 1.07,
    "qb_out": false,
    "absences": [
     {
@@ -274,12 +290,29 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-16T20:48Z",
-     "note": "Lawrence (concussion) wasn't seen during the media-access portion of Wednesday's practice, Demetrius Harvey of The Florida Times-Union reports."
+     "updated": "2026-12-16T23:17Z",
+     "note": "Lawrence (concussion) was listed as a non-participant in practice Wednesday."
+    },
+    {
+     "player": "Antonio Johnson",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-16T23:21Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Antonio Johnson",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-16T23:21Z",
+     "note": "questionable"
+    }
+   ]
   },
   "KC": {
    "adj_points": 1.0,
@@ -298,9 +331,17 @@
    "new_absences": []
   },
   "LV": {
-   "adj_points": 0.07,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Jalen Nailor",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:09Z",
+     "note": "Nailor (knee) was a limited practice participant Wednesday, Paul Gutierrez of the Raiders' official site reports."
+    },
     {
      "player": "Spencer Burford",
      "pos": "G",
@@ -310,20 +351,37 @@
      "note": "Burford has entered the NFL's concussion protocol following Sunday's loss to the Chargers, Ryan McFadden of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Jalen Nailor",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:09Z",
+     "note": "Nailor (knee) was a limited practice participant Wednesday, Paul Gutierrez of the Raiders' official site reports."
+    }
+   ]
   },
   "LA": {
-   "adj_points": 0.65,
+   "adj_points": 0.77,
    "qb_out": false,
    "absences": [
     {
      "player": "Warren McClendon Jr.",
      "pos": "OL",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.35,
-     "updated": "2026-12-15T02:02Z",
-     "note": "McClendon ruptured his triceps in Sunday's loss to the 49ers and will miss the rest of the 2026 season, Stu Jackson of the Rams' official site reports."
+     "updated": "2026-12-16T22:54Z",
+     "note": "ir"
+    },
+    {
+     "player": "Trent McDuffie",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T22:55Z",
+     "note": "questionable"
     },
     {
      "player": "Konata Mumpfield",
@@ -353,12 +411,12 @@
    "delta_since_last_pull": 0.12,
    "new_absences": [
     {
-     "player": "Konata Mumpfield",
-     "pos": "WR",
+     "player": "Trent McDuffie",
+     "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-16T22:21Z",
-     "note": "Mumpfield was limited at Wednesday's walkthrough due to a chest injury, Sarah Barshop of ESPN.com reports."
+     "updated": "2026-12-16T22:55Z",
+     "note": "questionable"
     }
    ]
   },
@@ -399,49 +457,24 @@
      "note": "Douglas (quadriceps) was listed as  a limited participant in Wednesday's practice, Rob Demovsky of ESPN.comreports."
     },
     {
+     "player": "Greg Dulcich",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-16T22:12Z",
+     "note": "Dulcich (ankle) was a limited practice participant Wednesday, Rob Demovsky of ESPN.com reports."
+    },
+    {
      "player": "Dante Trader Jr.",
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
      "updated": "2026-12-16T22:07Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Greg Dulcich",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-16T22:05Z",
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.26,
-   "new_absences": [
-    {
-     "player": "Chop Robinson",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-16T22:07Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Dante Trader Jr.",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-16T22:07Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Greg Dulcich",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-16T22:05Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "MIN": {
    "adj_points": 0.07,
@@ -475,8 +508,49 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "NO": {
+   "adj_points": 0.18,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Kelvin Banks Jr.",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:09Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-16T23:09Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.18,
+   "new_absences": [
+    {
+     "player": "Kelvin Banks Jr.",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-16T23:09Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-16T23:09Z",
+     "note": "questionable"
+    }
+   ]
+  },
   "NYG": {
-   "adj_points": 0.41,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
@@ -488,6 +562,14 @@
      "note": "Hudson (ankle) is dealing with a high ankle sprain that will make it difficult for him to play Sunday against the Browns, Art Stapleton of The Bergen Record rep"
     },
     {
+     "player": "Francis Mauigoa",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-16T22:41Z",
+     "note": "questionable"
+    },
+    {
      "player": "Jevon Holland",
      "pos": "S",
      "status": "Questionable",
@@ -496,8 +578,17 @@
      "note": "Holland said Sunday that he's working through an AC joint injury but expects to play through it, Dan Duggan of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.09,
+   "new_absences": [
+    {
+     "player": "Francis Mauigoa",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-16T22:41Z",
+     "note": "questionable"
+    }
+   ]
   },
   "PHI": {
    "adj_points": 0.47,
@@ -564,9 +655,17 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.48,
+   "adj_points": 0.62,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Deommodore Lenoir",
+     "pos": "DB",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-16T23:05Z",
+     "note": "out"
+    },
     {
      "player": "Mike Evans",
      "pos": "WR",
@@ -574,22 +673,6 @@
      "points": 0.12,
      "updated": "2026-12-16T21:37Z",
      "note": "Evans (Achilles) is listed as questionable for Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports."
-    },
-    {
-     "player": "Upton Stout",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-14T23:05Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Deommodore Lenoir",
-     "pos": "DB",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-15T22:42Z",
-     "note": "Head coach Kyle Shanahan confirmed Tuesday that Lenoir sustained an MCL sprain in Sunday's win over the Rams and has yet to rule him out for Week 15, Nick Wagon"
     },
     {
      "player": "Dominick Puni",
@@ -608,7 +691,7 @@
      "note": "Greenlaw (neck) was listed as a limited participant on Monday's estimated practice report, Cam Inman of The San Jose Mercury News reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.14,
    "new_absences": []
   },
   "SEA": {
@@ -720,17 +803,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Lucas Patrick",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-16T22:24Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   }
  }
 }
