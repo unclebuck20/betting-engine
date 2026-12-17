@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T22:01:20.367389+00:00",
+ "built_at": "2026-12-17T23:30:39.337935+00:00",
  "mine": {
   "all": {
    "n": 12,
@@ -124,13 +124,6 @@
  "learned": [
   {
    "date": "2026-10-24",
-   "param": "lean_ev",
-   "from": 0.015,
-   "to": 0.0175,
-   "evidence": "small edges (between the lean and play thresholds): avg closing-line value -1.29% over 60 picks"
-  },
-  {
-   "date": "2026-10-24",
    "param": "play_ev",
    "from": 0.03,
    "to": 0.0325,
@@ -205,6 +198,13 @@
    "from": 0.0325,
    "to": 0.03,
    "evidence": "edges at or above the play threshold: avg closing-line value +1.61% over 122 picks"
+  },
+  {
+   "date": "2026-12-17",
+   "param": "nfl_injury_scale",
+   "from": 0.522,
+   "to": 0.5,
+   "evidence": "NFL picks driven by injury news: avg closing-line value -1.18% over 17 picks"
   }
  ],
  "scout": {
@@ -249,5 +249,5 @@
   }
  },
  "calibration_note": "1 change(s)",
- "calibrated_at": "2026-12-11T21:30:41.985494+00:00"
+ "calibrated_at": "2026-12-17T22:01:20.712819+00:00"
 }
