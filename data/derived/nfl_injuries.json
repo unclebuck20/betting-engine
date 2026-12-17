@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-17T18:30:38.740625+00:00",
-  "previous_pull": "2026-12-17T15:00:37.540748+00:00",
-  "matched_absences": 68
+  "injury_pull": "2026-12-17T22:00:31.878075+00:00",
+  "previous_pull": "2026-12-17T18:30:38.740625+00:00",
+  "matched_absences": 71
  },
  "teams": {
   "ATL": {
-   "adj_points": 0.19,
+   "adj_points": 0.44,
    "qb_out": false,
    "absences": [
     {
@@ -17,7 +17,23 @@
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-16T21:01Z",
+     "updated": "2026-12-17T20:39Z",
+     "note": "Henderson (knee) was limited in practice Thrusday."
+    },
+    {
+     "player": "Cameron Thomas",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T20:18Z",
+     "note": "questionable"
+    },
+    {
+     "player": "DeMarcco Hellams",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T20:18Z",
      "note": "questionable"
     },
     {
@@ -25,15 +41,48 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-16T20:56Z",
-     "note": "Pitts (foot) was limited at Wednesday's practice, Will McFadden of the Falcons' official site reports."
+     "updated": "2026-12-17T20:08Z",
+     "note": "Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports."
+    },
+    {
+     "player": "Kendal Daniels",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-17T20:34Z",
+     "note": "Daniels (Achilles) was a limited participant in Thursday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.25,
+   "new_absences": [
+    {
+     "player": "Cameron Thomas",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T20:18Z",
+     "note": "questionable"
+    },
+    {
+     "player": "DeMarcco Hellams",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T20:18Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kendal Daniels",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-17T20:34Z",
+     "note": "Daniels (Achilles) was a limited participant in Thursday's practice."
+    }
+   ]
   },
   "BAL": {
-   "adj_points": 0.42,
+   "adj_points": 0.48,
    "qb_out": false,
    "absences": [
     {
@@ -41,8 +90,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-17T18:16Z",
-     "note": "Flowers (foot) is practicing Thursday after he was limited in Wednesday's practice, Jamison Hensley of ESPN.com reports."
+     "updated": "2026-12-17T21:22Z",
+     "note": "The Ravens listed Flowers (foot) as a limited participant in Thursday's practice."
     },
     {
      "player": "Nate Wiggins",
@@ -61,6 +110,14 @@
      "note": "Edoga sustained a knee injury during Sunday's game against the Buccaneers."
     },
     {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-17T21:24Z",
+     "note": "questionable"
+    },
+    {
      "player": "Trey Hendrickson",
      "pos": "LB",
      "status": "Questionable",
@@ -69,8 +126,17 @@
      "note": "Hendrickson (elbow) did not participate in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-17T21:24Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.39,
@@ -89,16 +155,16 @@
      "pos": "G",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-16T20:01Z",
-     "note": "questionable"
+     "updated": "2026-12-17T20:25Z",
+     "note": "Lewis (ankle) remained a non-participant at Thursday's practice after sitting out Wednesday's practice, Mike Kaye of ESPN.com reports."
     },
     {
      "player": "Derrick Brown",
      "pos": "DT",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-16T20:01Z",
-     "note": "questionable"
+     "updated": "2026-12-17T20:14Z",
+     "note": "Brown (calf) remained limited in Thursday's practice, Mike Kaye of ESPN.com reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -119,6 +185,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "CIN": {
+   "adj_points": 1.0,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-17T21:13Z",
+     "note": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+    }
+   ],
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-17T21:13Z",
+     "note": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+    }
+   ]
   },
   "CLE": {
    "adj_points": 0.48,
@@ -153,8 +244,8 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-16T21:23Z",
-     "note": "Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journal reports."
+     "updated": "2026-12-17T21:16Z",
+     "note": "Fannin (groin) was a limited participant in Thursday's practice, Scott Petrak of the Elyria Chronicle-Telegram reports."
     },
     {
      "player": "Maliek Collins",
@@ -201,7 +292,7 @@
    "new_absences": []
   },
   "GB": {
-   "adj_points": 1.04,
+   "adj_points": 0.92,
    "qb_out": false,
    "absences": [
     {
@@ -221,14 +312,6 @@
      "note": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be ful"
     },
     {
-     "player": "Christian Watson",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T18:06Z",
-     "note": "questionable"
-    },
-    {
      "player": "Lukas Van Ness",
      "pos": "DE",
      "status": "Questionable",
@@ -237,17 +320,8 @@
      "note": "Van Ness (biceps/toe) was a listed as a non-participant at the Packers' walkthrough practice Wednesday."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Christian Watson",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T18:06Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": -0.12,
+   "new_absences": []
   },
   "HOU": {
    "adj_points": 0.38,
@@ -308,22 +382,6 @@
      "points": 0.07,
      "updated": "2026-12-16T23:21Z",
      "note": "questionable"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "KC": {
-   "adj_points": 1.0,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Patrick Mahomes",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-17T18:04Z",
-     "note": "When discussing the status of Mahomes (hamstring) for Monday night's game against the Patriots, Chiefs coach Andy Reid said Thursday of the QB, \"he's doing fine"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -402,7 +460,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 1.38,
+   "adj_points": 1.14,
    "qb_out": false,
    "absences": [
     {
@@ -422,22 +480,6 @@
      "note": "Johnson underwent shoulder surgery Monday, Barry Jackson of the Miami Herald reports."
     },
     {
-     "player": "Chop Robinson",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-16T22:07Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Caleb Douglas",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-16T22:03Z",
-     "note": "Douglas (quadriceps) was listed as  a limited participant in Wednesday's practice, Rob Demovsky of ESPN.com reports."
-    },
-    {
      "player": "Dante Trader Jr.",
      "pos": "S",
      "status": "Questionable",
@@ -454,7 +496,7 @@
      "note": "Dulcich (ankle) was a limited practice participant Wednesday, Rob Demovsky of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.24,
    "new_absences": []
   },
   "MIN": {
@@ -466,15 +508,15 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-16T19:08Z",
-     "note": "Head coach Kevin O'Connell said Hockenson (illness/chest) won't practice Wednesday, but he's hopeful the tight end will return to drills Thursday, Ben Goessling"
+     "updated": "2026-12-17T20:11Z",
+     "note": "Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
-   "adj_points": 1.0,
+   "adj_points": 1.4,
    "qb_out": false,
    "absences": [
     {
@@ -482,12 +524,77 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-16T21:39Z",
-     "note": "DeVito (ribs) said Wednesday that he is ready to play Monday against the Chiefs, Doug Kyed of the Boston Herald reports. \"I'd go out there with one leg if I had"
+     "updated": "2026-12-17T21:34Z",
+     "note": "The Patriots listed DeVito as a limited participant in Thursday's practice due to a chest injury."
+    },
+    {
+     "player": "Morgan Moses",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T21:39Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Will Campbell",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T21:38Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Matt Pryor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-17T21:40Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T21:40Z",
+     "note": "The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.4,
+   "new_absences": [
+    {
+     "player": "Morgan Moses",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T21:39Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Will Campbell",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-17T21:38Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Matt Pryor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-17T21:40Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Rhamondre Stevenson",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T21:40Z",
+     "note": "The Patriots listed Stevenson as a limited participant in Thursday's practice due to a knee injury."
+    }
+   ]
   },
   "NO": {
    "adj_points": 0.18,
@@ -514,7 +621,7 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.56,
+   "adj_points": 0.65,
    "qb_out": false,
    "absences": [
     {
@@ -522,8 +629,16 @@
      "pos": "C",
      "status": "Out",
      "points": 0.4,
-     "updated": "2026-12-16T20:37Z",
-     "note": "Giants head coach John Harbaugh said Wednesday that Hudson is nursing a high-ankle sprain and is unlikely to play Sunday against the Browns, Jordan Raanan of ES"
+     "updated": "2026-12-17T18:32Z",
+     "note": "Hudson (ankle) will undergo season-ending surgery in the coming days, Tom Pelissero of Netflix reports."
+    },
+    {
+     "player": "Jermaine Eluemunor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-17T21:58Z",
+     "note": "questionable"
     },
     {
      "player": "Francis Mauigoa",
@@ -538,12 +653,21 @@
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-14T19:36Z",
-     "note": "Holland said Sunday that he's working through an AC joint injury but expects to play through it, Dan Duggan of The Athletic reports."
+     "updated": "2026-12-17T21:38Z",
+     "note": "Holland (shoulder) remained limited in practice Thursday, Dan Salomone of the Giants' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": []
+   "delta_since_last_pull": 0.09,
+   "new_absences": [
+    {
+     "player": "Jermaine Eluemunor",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-17T21:58Z",
+     "note": "questionable"
+    }
+   ]
   },
   "NYJ": {
    "adj_points": 0.12,
@@ -562,24 +686,24 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 0.47,
+   "adj_points": 1.1,
    "qb_out": false,
    "absences": [
     {
      "player": "Riq Woolen",
      "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T01:24Z",
-     "note": "Woolen (quadriceps) did not practice Wednesday."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-17T21:34Z",
+     "note": "Woolen (quadriceps) has been ruled out for Saturday's game against the Seahawks."
     },
     {
      "player": "Darius Cooper",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T00:09Z",
-     "note": "Cooper (knee) did not participate at the Eagles' practice Wednesday."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-17T21:12Z",
+     "note": "Cooper (knee) has been ruled out for Saturday's game against the Seahawks."
     },
     {
      "player": "Drew Kendall",
@@ -588,25 +712,9 @@
      "points": 0.1,
      "updated": "2026-12-16T00:24Z",
      "note": "questionable"
-    },
-    {
-     "player": "Jalen Carter",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-17T01:22Z",
-     "note": "Carter (neck) was a limited participant in Wednesday's practice."
-    },
-    {
-     "player": "Jihaad Campbell",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-17T01:17Z",
-     "note": "Campbell (knee) was a limited participant in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.63,
    "new_absences": []
   },
   "PIT": {
@@ -622,7 +730,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.24,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SF": {
@@ -666,7 +774,7 @@
    "new_absences": []
   },
   "SEA": {
-   "adj_points": 0.37,
+   "adj_points": 0.44,
    "qb_out": false,
    "absences": [
     {
@@ -678,6 +786,14 @@
      "note": "Head coach Mike Macdonald said Tuesday that Okada (knee) is out for Saturday's game versus the Eagles, but the Seahawks don't plan to place him on injured reser"
     },
     {
+     "player": "Zach Charbonnet",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T21:42Z",
+     "note": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out"
+    },
+    {
      "player": "Quenton Nelson",
      "pos": "G",
      "status": "Questionable",
@@ -686,8 +802,17 @@
      "note": "Nelson (knee) did not participate in Wednesday's practice, John Boyle of the Seahawks' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Zach Charbonnet",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-17T21:42Z",
+     "note": "Head coach Mike Macdonald said Thursday that Charbonnet officially is listed as questionable for Saturday's game at Philadelphia after the running back came out"
+    }
+   ]
   },
   "TB": {
    "adj_points": 0.13,
@@ -698,8 +823,8 @@
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-17T16:53Z",
-     "note": "Irving (ankle) wasn't spotted during the portion of Thursday's practice open to the media, Greg Auman of Fox Sports reports."
+     "updated": "2026-12-17T21:22Z",
+     "note": "Irving (ankle/personal) officially didn't practice Thursday, Scott Smith of the Buccaneers' official site reports."
     },
     {
      "player": "Alex Anzalone",
@@ -714,7 +839,7 @@
    "new_absences": []
   },
   "TEN": {
-   "adj_points": 0.26,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
@@ -724,25 +849,9 @@
      "points": 0.12,
      "updated": "2026-12-13T20:46Z",
      "note": "Latham (shoulder) has been ruled out for the remainder of Sunday's game against the Lions."
-    },
-    {
-     "player": "Tony Adams",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-17T00:29Z",
-     "note": "Adams (hand) was a full participant at practice Wednesday, Jim Wyatt of the Titans' official site reports."
-    },
-    {
-     "player": "Tony Pollard",
-     "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-16T21:17Z",
-     "note": "Pollard (ankle) didn't practice Wednesday."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.14,
    "new_absences": []
   },
   "WAS": {
@@ -767,6 +876,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "KC": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -1.0,
    "new_absences": []
   }
  }
