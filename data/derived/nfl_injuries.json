@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 593,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-18T00:30:27.268367+00:00",
-  "previous_pull": "2026-12-17T23:30:30.748383+00:00",
-  "matched_absences": 67
+  "injury_pull": "2026-12-18T04:00:37.158625+00:00",
+  "previous_pull": "2026-12-18T00:30:27.268367+00:00",
+  "matched_absences": 69
  },
  "teams": {
   "ARI": {
@@ -17,8 +17,8 @@
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-17T23:00Z",
-     "note": "questionable"
+     "updated": "2026-12-18T00:52Z",
+     "note": "Williams (knee) was a limited participant at practice Thursday, Darren Urban of the Cardinals' official site reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -384,6 +384,31 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "LAC": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Donte Jackson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-18T02:19Z",
+     "note": "Jackson (hamstring) is questionable to return to Thursday's game versus the 49ers, Noah Furtado of The Athletic reports."
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Donte Jackson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-18T02:19Z",
+     "note": "Jackson (hamstring) is questionable to return to Thursday's game versus the 49ers, Noah Furtado of The Athletic reports."
+    }
+   ]
+  },
   "LA": {
    "adj_points": 0.65,
    "qb_out": false,
@@ -397,20 +422,20 @@
      "note": "The Rams placed McClendon (triceps) on injured reserve Wednesday."
     },
     {
+     "player": "Trent McDuffie",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-18T01:23Z",
+     "note": "McDuffie (ankle) was a limited participant at practice Thursday, Adam Grosbard of The Orange County Register reports."
+    },
+    {
      "player": "Josh Wallace",
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-17T01:07Z",
      "note": "Wallace (hamstring) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports."
-    },
-    {
-     "player": "Trent McDuffie",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T00:59Z",
-     "note": "McDuffie (ankle) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports."
     },
     {
      "player": "Myles Garrett",
@@ -421,7 +446,7 @@
      "note": "Garrett (knee) will be listed as a non-participant on Wednesday's injury report Taylor Bisciotti of NFL Network reports."
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIA": {
@@ -537,16 +562,16 @@
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-16T23:09Z",
-     "note": "questionable"
+     "updated": "2026-12-18T01:56Z",
+     "note": "Banks (toe) was a limited participant at practice Thursday."
     },
     {
      "player": "Kaden Elliss",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-17T01:04Z",
-     "note": "Elliss (hamstring) was a limited participant at the Saints' practice Wednesday."
+     "updated": "2026-12-18T00:42Z",
+     "note": "Elliss (hamstring) did not participate at practice Thursday."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -561,15 +586,15 @@
      "pos": "C",
      "status": "Injured Reserve",
      "points": 0.4,
-     "updated": "2026-12-17T18:32Z",
-     "note": "Hudson (ankle) will undergo season-ending surgery in the coming days, Tom Pelissero of Netflix reports."
+     "updated": "2026-12-18T01:45Z",
+     "note": "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports."
     },
     {
      "player": "Jermaine Eluemunor",
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-18T00:01Z",
+     "updated": "2026-12-18T03:46Z",
      "note": "questionable"
     },
     {
@@ -641,7 +666,7 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.35,
+   "adj_points": 0.47,
    "qb_out": false,
    "absences": [
     {
@@ -651,10 +676,27 @@
      "points": 0.35,
      "updated": "2026-12-17T01:05Z",
      "note": "Lenoir (knee) has been ruled out ahead of Thursday night's game against the Chargers, Matt Barrows of The Athletic reports."
+    },
+    {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-18T03:43Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.27,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Mike Evans",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-18T03:43Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.37,
@@ -665,8 +707,8 @@
      "pos": "S",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-15T19:44Z",
-     "note": "Head coach Mike Macdonald said Tuesday that Okada (knee) is out for Saturday's game versus the Eagles, but the Seahawks don't plan to place him on injured reser"
+     "updated": "2026-12-18T01:04Z",
+     "note": "Okada (knee) is officially listed as out for Saturday's game at Philadelphia, John Boyle of the Seahawks' official site reports."
     },
     {
      "player": "Zach Charbonnet",
