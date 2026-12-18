@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-18T18:30:39.500307+00:00",
-  "previous_pull": "2026-12-18T17:30:27.097819+00:00",
-  "matched_absences": 66
+  "injury_pull": "2026-12-18T20:30:31.823125+00:00",
+  "previous_pull": "2026-12-18T18:30:39.500307+00:00",
+  "matched_absences": 59
  },
  "teams": {
   "ARI": {
@@ -25,25 +25,9 @@
    "new_absences": []
   },
   "ATL": {
-   "adj_points": 0.37,
+   "adj_points": 0.07,
    "qb_out": false,
    "absences": [
-    {
-     "player": "C.J. Henderson",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T20:39Z",
-     "note": "Henderson (knee) was limited in practice Thrusday."
-    },
-    {
-     "player": "Cameron Thomas",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T20:18Z",
-     "note": "questionable"
-    },
     {
      "player": "DeMarcco Hellams",
      "pos": "S",
@@ -51,23 +35,31 @@
      "points": 0.07,
      "updated": "2026-12-17T20:18Z",
      "note": "questionable"
-    },
-    {
-     "player": "Kendal Daniels",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-17T20:34Z",
-     "note": "Daniels (Achilles) was a limited participant in Thursday's practice."
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": -0.3,
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.48,
+   "adj_points": 1.05,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-18T18:38Z",
+     "note": "out"
+    },
+    {
+     "player": "Trey Hendrickson",
+     "pos": "LB",
+     "status": "Injured Reserve",
+     "points": 0.25,
+     "updated": "2026-12-18T19:10Z",
+     "note": "The Ravens placed Hendrickson (elbow) on injured reserve Friday."
+    },
     {
      "player": "Zay Flowers",
      "pos": "WR",
@@ -75,14 +67,6 @@
      "points": 0.12,
      "updated": "2026-12-18T16:57Z",
      "note": "Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports."
-    },
-    {
-     "player": "Nate Wiggins",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T00:44Z",
-     "note": "Wiggins (concussion) did not participate in Wednesday's practice."
     },
     {
      "player": "Chuma Edoga",
@@ -99,17 +83,9 @@
      "points": 0.06,
      "updated": "2026-12-17T21:51Z",
      "note": "Green (foot) did not practice Thursday, Jonas Shaffer of TheBaltimoreBanner.com reports."
-    },
-    {
-     "player": "Trey Hendrickson",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-17T00:37Z",
-     "note": "Hendrickson (elbow) did not participate in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.57,
    "new_absences": []
   },
   "CAR": {
@@ -133,7 +109,7 @@
      "note": "Lewis (ankle) remained a non-participant at Thursday's practice after sitting out Wednesday's practice, Mike Kaye of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CHI": {
@@ -369,9 +345,17 @@
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.65,
+   "adj_points": 0.91,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Josh Wallace",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-18T19:37Z",
+     "note": "out"
+    },
     {
      "player": "Warren McClendon Jr.",
      "pos": "OL",
@@ -381,31 +365,15 @@
      "note": "The Rams placed McClendon (triceps) on injured reserve Wednesday."
     },
     {
-     "player": "Trent McDuffie",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-18T01:23Z",
-     "note": "McDuffie (ankle) was a limited participant at practice Thursday, Adam Grosbard of The Orange County Register reports."
-    },
-    {
-     "player": "Josh Wallace",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-17T01:07Z",
-     "note": "Wallace (hamstring) was estimated as a nonparticipant on the Rams' official injury report Wednesday, Sarah Barshop of ESPN.com reports."
-    },
-    {
      "player": "Myles Garrett",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-16T21:19Z",
-     "note": "Garrett (knee) will be listed as a non-participant on Wednesday's injury report Taylor Bisciotti of NFL Network reports."
+     "updated": "2026-12-18T19:33Z",
+     "note": "Head coach Sean McVay said Friday that Garrett (knee) is expected to play Sunday against the Cowboys, Greg Beacham of the Associated Press reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.26,
    "new_absences": []
   },
   "MIA": {
@@ -457,8 +425,8 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-17T21:52Z",
-     "note": "Hockenson (chest/illness) practiced on a limited basis Thursday."
+     "updated": "2026-12-18T19:16Z",
+     "note": "Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -513,17 +481,9 @@
    "new_absences": []
   },
   "NO": {
-   "adj_points": 0.18,
+   "adj_points": 0.06,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Kelvin Banks Jr.",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-18T01:56Z",
-     "note": "Banks (toe) was a limited participant at practice Thursday."
-    },
     {
      "player": "Kaden Elliss",
      "pos": "LB",
@@ -533,7 +493,7 @@
      "note": "Elliss (hamstring) did not participate at practice Thursday."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   },
   "NYG": {
@@ -553,7 +513,7 @@
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-18T18:15Z",
+     "updated": "2026-12-18T20:14Z",
      "note": "questionable"
     },
     {
@@ -608,22 +568,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "PIT": {
-   "adj_points": 0.1,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Zach Frazier",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-17T16:24Z",
-     "note": "questionable"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "SF": {
    "adj_points": 0.47,
    "qb_out": false,
@@ -641,8 +585,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-18T04:01Z",
-     "note": "Evans (Achilles) has been ruled out for the remainder of Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports."
+     "updated": "2026-12-18T20:21Z",
+     "note": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -673,7 +617,7 @@
    "new_absences": []
   },
   "TB": {
-   "adj_points": 0.43,
+   "adj_points": 0.36,
    "qb_out": false,
    "absences": [
     {
@@ -685,14 +629,6 @@
      "note": "Irving (ankle/personal) has been ruled out for Sunday's game against the Saints."
     },
     {
-     "player": "Tykee Smith",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-17T22:58Z",
-     "note": "Smith (ankle) logged limited participation in practice Thursday."
-    },
-    {
      "player": "Alex Anzalone",
      "pos": "LB",
      "status": "Questionable",
@@ -701,7 +637,7 @@
      "note": "Anzalone (ankle) did not participate in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.07,
    "new_absences": []
   },
   "TEN": {
@@ -742,6 +678,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "PIT": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.1,
    "new_absences": []
   }
  }
