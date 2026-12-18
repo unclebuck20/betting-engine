@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-18T15:00:37.382828+00:00",
-  "previous_pull": "2026-12-18T14:00:42.734346+00:00",
-  "matched_absences": 69
+  "injury_pull": "2026-12-18T17:30:27.097819+00:00",
+  "previous_pull": "2026-12-18T15:00:37.382828+00:00",
+  "matched_absences": 68
  },
  "teams": {
   "ARI": {
@@ -81,8 +81,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-17T21:22Z",
-     "note": "The Ravens listed Flowers (foot) as a limited participant in Thursday's practice."
+     "updated": "2026-12-18T16:57Z",
+     "note": "Flowers (foot) is participating in practice Friday, Jamison Hensley of ESPN.com reports."
     },
     {
      "player": "Nate Wiggins",
@@ -163,22 +163,6 @@
      "points": 0.25,
      "updated": "2026-12-15T22:18Z",
      "note": "The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "CIN": {
-   "adj_points": 1.0,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Joe Burrow",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-17T21:13Z",
-     "note": "Burrow was listed as a limited participant on Thursday's injury report with a ribs injury, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -329,16 +313,16 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 1.07,
-   "qb_out": false,
+   "adj_points": 4.07,
+   "qb_out": true,
    "absences": [
     {
      "player": "Trevor Lawrence",
      "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-16T23:17Z",
-     "note": "Lawrence (concussion) was listed as a non-participant in practice Wednesday."
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-18T15:42Z",
+     "note": "According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union repo"
     },
     {
      "player": "Antonio Johnson",
@@ -349,7 +333,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 3.0,
    "new_absences": []
   },
   "LV": {
@@ -585,7 +569,7 @@
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-18T14:01Z",
+     "updated": "2026-12-18T17:01Z",
      "note": "questionable"
     },
     {
@@ -705,9 +689,17 @@
    "new_absences": []
   },
   "TB": {
-   "adj_points": 0.2,
+   "adj_points": 0.43,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-18T16:36Z",
+     "note": "Irving (ankle/personal) has been ruled out for Sunday's game against the Saints."
+    },
     {
      "player": "Tykee Smith",
      "pos": "S",
@@ -715,14 +707,6 @@
      "points": 0.07,
      "updated": "2026-12-17T22:58Z",
      "note": "Smith (ankle) logged limited participation in practice Thursday."
-    },
-    {
-     "player": "Bucky Irving",
-     "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-17T21:22Z",
-     "note": "Irving (ankle/personal) officially didn't practice Thursday, Scott Smith of the Buccaneers' official site reports."
     },
     {
      "player": "Alex Anzalone",
@@ -733,7 +717,7 @@
      "note": "Anzalone (ankle) did not participate in Wednesday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "TEN": {
@@ -774,6 +758,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "CIN": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -1.0,
    "new_absences": []
   }
  }
