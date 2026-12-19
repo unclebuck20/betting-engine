@@ -1,42 +1,11 @@
 {
  "meta": {
-  "built_at": "2026-12-19T21:01:47.641431+00:00",
+  "built_at": "2026-12-19T22:30:46.727583+00:00",
   "nfl_history_games": 5640,
   "cfb_history_games": 3730,
-  "games": 68
+  "games": 67
  },
  "games": [
-  {
-   "league": "nfl",
-   "id": "171aba127aaad3dcbe32a02fc194eb32",
-   "matchup": "Seattle Seahawks @ Philadelphia Eagles",
-   "kickoff_pt": "Sat Dec 19 2:00 PM PST",
-   "fair_source": "pinnacle",
-   "fair_home_margin": -12.9,
-   "best": [
-    {
-     "book": "betmgm",
-     "side": "home",
-     "home_line": 11.5,
-     "price": -105,
-     "ev": 0.0014
-    },
-    {
-     "book": "pinnacle",
-     "side": "home",
-     "home_line": 11.5,
-     "price": -107,
-     "ev": -0.0077
-    },
-    {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": 10.5,
-     "price": -115,
-     "ev": -0.0203
-    }
-   ]
-  },
   {
    "league": "nfl",
    "id": "784568b1df055bf7eb8780c110d5e910",
@@ -976,25 +945,25 @@
    "fair_home_margin": 8.0,
    "best": [
     {
-     "book": "espnbet",
+     "book": "hardrockbet",
      "side": "home",
      "home_line": -7.5,
-     "price": -107,
-     "ev": -0.0091
+     "price": -105,
+     "ev": 0.0
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -7.5,
+     "price": -109,
+     "ev": -0.0179
     },
     {
      "book": "draftkings",
-     "side": "home",
-     "home_line": -7.5,
+     "side": "away",
+     "home_line": -8.5,
      "price": -110,
-     "ev": -0.0221
-    },
-    {
-     "book": "betmgm",
-     "side": "home",
-     "home_line": -7.5,
-     "price": -110,
-     "ev": -0.0221
+     "ev": -0.0198
     }
    ]
   },
@@ -1221,28 +1190,28 @@
    "matchup": "Stanford Cardinal @ Oregon State Beavers",
    "kickoff_pt": "Wed Dec 23 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -0.1,
+   "fair_home_margin": 1.5,
    "best": [
     {
-     "book": "lowvig",
-     "side": "away",
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -2.5,
+     "price": 100,
+     "ev": 0.0029
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
      "home_line": -1.5,
      "price": -106,
-     "ev": 0.0114
+     "ev": -0.0018
     },
     {
-     "book": "espnbet",
-     "side": "away",
+     "book": "lowvig",
+     "side": "home",
      "home_line": -1.5,
-     "price": -110,
-     "ev": -0.0064
-    },
-    {
-     "book": "betonlineag",
-     "side": "away",
-     "home_line": -1.5,
-     "price": -110,
-     "ev": -0.0064
+     "price": -106,
+     "ev": -0.0018
     }
    ]
   },
@@ -1283,28 +1252,28 @@
    "matchup": "Wyoming Cowboys @ Tulane Green Wave",
    "kickoff_pt": "Thu Dec 24 11:30 AM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -3.0,
+   "fair_home_margin": -2.7,
    "best": [
     {
      "book": "espnbet",
      "side": "away",
      "home_line": 1.5,
      "price": -110,
-     "ev": 0.0255
+     "ev": 0.0133
     },
     {
      "book": "lowvig",
      "side": "away",
      "home_line": 2.5,
      "price": -101,
-     "ev": 0.0067
+     "ev": -0.0059
     },
     {
      "book": "draftkings",
      "side": "away",
      "home_line": 2.5,
      "price": -102,
-     "ev": 0.0018
+     "ev": -0.0107
     }
    ]
   },
@@ -1517,11 +1486,11 @@
      "ev": 0.0
     },
     {
-     "book": "espnbet",
+     "book": "fanduel",
      "side": "away",
      "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0176
+     "price": -108,
+     "ev": -0.0089
     }
    ]
   },
@@ -1716,16 +1685,9 @@
    "id": "3a6f1aa778073678bf480e7ea6a4f2a5",
    "matchup": "Miami Hurricanes @ Utah Utes",
    "kickoff_pt": "Wed Dec 30 4:30 PM PST",
-   "fair_source": "sharp",
-   "fair_home_margin": -3.7,
+   "fair_source": "consensus",
+   "fair_home_margin": -3.7250000000000005,
    "best": [
-    {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": 2.5,
-     "price": 116,
-     "ev": 0.0287
-    },
     {
      "book": "draftkings",
      "side": "away",
@@ -1739,6 +1701,13 @@
      "home_line": 3.0,
      "price": -105,
      "ev": -0.0396
+    },
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": 2.5,
+     "price": -120,
+     "ev": -0.0398
     }
    ]
   },
@@ -1892,19 +1861,43 @@
   },
   {
    "league": "cfb",
+   "id": "366e07cb355b054b5747aa173e789f93",
+   "matchup": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
+   "kickoff_pt": "Fri Jan 1 9:00 AM PST",
+   "fair_source": "sharp",
+   "fair_home_margin": 11.850000000000001,
+   "best": [
+    {
+     "book": "betmgm",
+     "side": "away",
+     "home_line": -10.5,
+     "price": -108,
+     "ev": -0.0151
+    },
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": -10.5,
+     "price": -110,
+     "ev": -0.0237
+    },
+    {
+     "book": "bovada",
+     "side": "away",
+     "home_line": -10.5,
+     "price": -110,
+     "ev": -0.0237
+    }
+   ]
+  },
+  {
+   "league": "cfb",
    "id": "876cebe00ff18f156e21963b04d2db57",
    "matchup": "BYU Cougars @ Georgia Bulldogs",
    "kickoff_pt": "Fri Jan 1 1:00 PM PST",
    "fair_source": "pinnacle",
    "fair_home_margin": 18.6,
    "best": [
-    {
-     "book": "espnbet",
-     "side": "home",
-     "home_line": -17.5,
-     "price": 100,
-     "ev": -0.0001
-    },
     {
      "book": "lowvig",
      "side": "home",
@@ -1918,37 +1911,13 @@
      "home_line": -17.0,
      "price": -115,
      "ev": -0.0205
-    }
-   ]
-  },
-  {
-   "league": "cfb",
-   "id": "d5cae4cd064ed28305646a7d10837992",
-   "matchup": "Boise State Broncos @ Wake Forest Demon Deacons",
-   "kickoff_pt": "Fri Jan 1 5:00 PM PST",
-   "fair_source": "sharp",
-   "fair_home_margin": 13.4,
-   "best": [
-    {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": -13.0,
-     "price": -106,
-     "ev": -0.027
     },
     {
-     "book": "lowvig",
+     "book": "hardrockbet",
      "side": "away",
-     "home_line": -13.0,
-     "price": -106,
-     "ev": -0.0288
-    },
-    {
-     "book": "betrivers",
-     "side": "away",
-     "home_line": -13.5,
-     "price": -109,
-     "ev": -0.0293
+     "home_line": -17.5,
+     "price": -105,
+     "ev": -0.0237
     }
    ]
   },
@@ -1957,29 +1926,29 @@
    "id": "5baeead62b33b3045724e68cfa228992",
    "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
    "kickoff_pt": "Fri Jan 1 5:00 PM PST",
-   "fair_source": "sharp",
-   "fair_home_margin": -4.4,
+   "fair_source": "consensus",
+   "fair_home_margin": -4.733333333333333,
    "best": [
     {
      "book": "bovada",
      "side": "home",
      "home_line": 3.5,
      "price": -105,
-     "ev": 0.0079
-    },
-    {
-     "book": "draftkings",
-     "side": "home",
-     "home_line": 3.5,
-     "price": -108,
-     "ev": -0.0057
+     "ev": -0.015
     },
     {
      "book": "fanduel",
      "side": "away",
      "home_line": 3.5,
-     "price": 102,
-     "ev": -0.0228
+     "price": -104,
+     "ev": -0.028
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 3.5,
+     "price": -113,
+     "ev": -0.0491
     }
    ]
   },
@@ -2085,25 +2054,25 @@
    "fair_home_margin": 6.4,
    "best": [
     {
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": -7.5,
+     "price": -110,
+     "ev": 0.0237
+    },
+    {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": -7.5,
+     "price": -114,
+     "ev": 0.0066
+    },
+    {
      "book": "espnbet",
      "side": "away",
      "home_line": -7.5,
      "price": -115,
      "ev": 0.0025
-    },
-    {
-     "book": "hardrockbet",
-     "side": "away",
-     "home_line": -7.5,
-     "price": -120,
-     "ev": -0.017
-    },
-    {
-     "book": "betmgm",
-     "side": "away",
-     "home_line": -7.0,
-     "price": -105,
-     "ev": -0.0196
     }
    ]
   }

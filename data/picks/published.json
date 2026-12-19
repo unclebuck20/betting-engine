@@ -42005,7 +42005,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-14T23:30:38.495064+00:00",
   "published_at": "2026-12-14T23:30:43.614507+00:00",
-  "status": "live",
+  "status": "started",
   "history": [
    [
     "2026-12-14T23:30:43.614507+00:00",
@@ -42276,7 +42276,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-15T21:30:34.987262+00:00",
   "published_at": "2026-12-15T21:30:47.633371+00:00",
-  "status": "moved",
+  "status": "faded",
   "history": [
    [
     "2026-12-15T21:30:47.633371+00:00",
@@ -42325,25 +42325,31 @@
     7.5,
     -108,
     "fanduel"
+   ],
+   [
+    "2026-12-19T22:30:49.982285+00:00",
+    8.5,
+    -110,
+    "draftkings"
    ]
   ],
   "current": {
-   "line": 7.5,
-   "price": -108,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631779172&selectionId=662040",
-   "ev_pct": -3.36,
-   "confidence": 50.2
+   "line": 8.5,
+   "price": -110,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87583156P850_3",
+   "ev_pct": 0.86,
+   "confidence": 52.8
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -3.36,
-   "confidence": 50.2,
-   "line": 7.5,
-   "price": -108,
-   "book": "fanduel",
-   "why": "Pinnacle makes Texas Tech +8; FanDuel has +7.5 (-108). Our in-season power ratings have Texas Tech 4.9 pts better than the market. The line opened +6.5 and has moved toward Miami.",
+   "ev_pct": 0.86,
+   "confidence": 52.8,
+   "line": 8.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "Pinnacle makes Texas Tech +8; DraftKings has +8.5 (-110). Our in-season power ratings have Texas Tech 4.9 pts better than the market. The line opened +6.5 and has moved toward Miami.",
    "flags": [
     "college injuries not checked yet"
    ]
@@ -42656,6 +42662,74 @@
    "price": -120,
    "book": "fanduel",
    "why": "Pinnacle makes Bears +4.5; FanDuel has +3.5 (-120). Our NFL model makes Bears PK, 4.7 pts better than the market.",
+   "flags": []
+  }
+ },
+ "ca8982dccb6c3ae01525800317287f02|Indianapolis Colts": {
+  "id": "ca8982dccb6c3ae01525800317287f02",
+  "pick_key": "ca8982dccb6c3ae01525800317287f02|Indianapolis Colts",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "sat",
+  "tier": "play",
+  "edges": [
+   "CIN passing vs IND pass D: +0.07 EPA/play vs average"
+  ],
+  "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+  "kickoff_utc": "2026-12-26T21:30:00Z",
+  "kickoff_pt": "Sat Dec 26, 1:30 PM PST",
+  "side": "Indianapolis Colts",
+  "opponent": "Cincinnati Bengals",
+  "side_is_home": true,
+  "line": 7.5,
+  "price": -105,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695711P750_1",
+  "fair_line": 9.0,
+  "open_line": null,
+  "confidence": 54.0,
+  "ev_pct": 5.4,
+  "units": 1.5,
+  "price_floor": 7.5,
+  "floor_text": "Good to +7.5 at -110",
+  "fair_source": "sharp",
+  "market_home_margin": -9.1,
+  "model_home_margin": -5.0,
+  "model_weight": 0.257,
+  "hours_to_kick": 167.0,
+  "signals": [],
+  "why": "BetOnline/LowVig makes Colts +9; DraftKings has +7.5 (-105). Our NFL model makes Colts +5, 4.1 pts better than the market.",
+  "flags": [],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-19T21:00:31.494353+00:00",
+  "published_at": "2026-12-19T22:30:49.982285+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-19T22:30:49.982285+00:00",
+    7.5,
+    -105,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 7.5,
+   "price": -105,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695711P750_1",
+   "ev_pct": 5.4,
+   "confidence": 54.0
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 5.4,
+   "confidence": 54.0,
+   "line": 7.5,
+   "price": -105,
+   "book": "draftkings",
+   "why": "BetOnline/LowVig makes Colts +9; DraftKings has +7.5 (-105). Our NFL model makes Colts +5, 4.1 pts better than the market.",
    "flags": []
   }
  }
