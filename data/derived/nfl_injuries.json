@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-19T23:30:27.067928+00:00",
-  "previous_pull": "2026-12-19T22:30:28.774479+00:00",
-  "matched_absences": 39
+  "injury_pull": "2026-12-20T00:30:36.116627+00:00",
+  "previous_pull": "2026-12-19T23:30:27.067928+00:00",
+  "matched_absences": 40
  },
  "teams": {
   "ARI": {
@@ -193,8 +193,8 @@
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-19T00:56Z",
-     "note": "To'oTo'o (hand) is listed as questionable for Sunday's game against the Jaguars."
+     "updated": "2026-12-20T00:15Z",
+     "note": "To'oTo'o (hand) is listed as questionable but expected to play against the Jaguars on Sunday, Aaron Wilson of KPRC 2 Houston reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -413,17 +413,8 @@
      "note": "Smith (elbow) is questionable to return to Saturday's matchup against Seattle."
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": [
-    {
-     "player": "Nolan Smith Jr.",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-19T22:47Z",
-     "note": "Smith (elbow) is questionable to return to Saturday's matchup against Seattle."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SF": {
    "adj_points": 0.47,
@@ -450,7 +441,7 @@
    "new_absences": []
   },
   "SEA": {
-   "adj_points": 0.3,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
     {
@@ -460,10 +451,27 @@
      "points": 0.3,
      "updated": "2026-12-19T20:38Z",
      "note": "inactive"
+    },
+    {
+     "player": "Josh Jobe",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-19T23:38Z",
+     "note": "Jobe (knee) has been ruled out for Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Josh Jobe",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-19T23:38Z",
+     "note": "Jobe (knee) has been ruled out for Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports."
+    }
+   ]
   },
   "TB": {
    "adj_points": 0.36,

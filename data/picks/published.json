@@ -40885,26 +40885,32 @@
     40.5,
     -103,
     "draftkings"
+   ],
+   [
+    "2026-12-20T00:30:50.488910+00:00",
+    40.5,
+    -105,
+    "fanduel"
    ]
   ],
   "current": {
    "line": 40.5,
-   "price": -103,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695482O4050_1",
-   "ev_pct": 1.59,
+   "price": -105,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208433&selectionId=7017916",
+   "ev_pct": 0.63,
    "confidence": 51.5
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 1.59,
+   "ev_pct": 0.63,
    "confidence": 51.5,
    "line": 40.5,
-   "price": -103,
-   "book": "draftkings",
-   "why": "Pinnacle's fair total is 39; DraftKings has Over 40.5 (-103). Our model projects 42.6 points from both offenses' efficiency and pace.",
+   "price": -105,
+   "book": "fanduel",
+   "why": "Pinnacle's fair total is 39; FanDuel has Over 40.5 (-105). Our model projects 42.6 points from both offenses' efficiency and pace.",
    "flags": []
   }
  },
@@ -41010,8 +41016,8 @@
    "price": -118,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695623U4350_3",
-   "ev_pct": null,
-   "confidence": null
+   "ev_pct": -0.87,
+   "confidence": 49.6
   },
   "inj_check": null,
   "scout": null,
@@ -41560,9 +41566,7 @@
    "price": 101,
    "book": "draftkings",
    "why": "Pinnacle makes Broncos -7; DraftKings has -7 (+101).",
-   "flags": [
-    "sharp line moved 1.0 pts against this side recently"
-   ]
+   "flags": []
   }
  },
  "784568b1df055bf7eb8780c110d5e910|Under": {
@@ -42132,21 +42136,21 @@
    "price": -105,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208515&selectionId=7017916",
-   "ev_pct": 9.33,
-   "confidence": 56.0
+   "ev_pct": 8.22,
+   "confidence": 55.4
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 9.33,
-   "confidence": 56.0,
+   "ev_pct": 8.22,
+   "confidence": 55.4,
    "line": 37.5,
    "price": -105,
    "book": "draftkings",
    "why": "Pinnacle's fair total is 37; DraftKings has Over 37.5 (-105). Our model projects 43.4 points from both offenses' efficiency and pace.",
    "flags": [
-    "model total is 6.4 pts off the market; usually missing weather or injury news",
+    "model total is 6.6 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ]
   }
@@ -42290,7 +42294,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-15T21:30:34.987262+00:00",
   "published_at": "2026-12-15T21:30:47.633371+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-12-15T21:30:47.633371+00:00",
@@ -42675,7 +42679,7 @@
    "line": 3.5,
    "price": -120,
    "book": "fanduel",
-   "why": "Pinnacle makes Bears +4.5; FanDuel has +3.5 (-120). Our NFL model makes Bears PK, 4.3 pts better than the market.",
+   "why": "Pinnacle makes Bears +4.5; FanDuel has +3.5 (-120). Our NFL model makes Bears PK, 4.4 pts better than the market.",
    "flags": []
   }
  },
@@ -42745,6 +42749,76 @@
    "book": "draftkings",
    "why": "BetOnline/LowVig makes Colts +9; DraftKings has +7.5 (-105). Our NFL model makes Colts +5, 4.1 pts better than the market.",
    "flags": []
+  }
+ },
+ "91cd365f6b05c2b79cfade8a41549b89|UCF Knights": {
+  "id": "91cd365f6b05c2b79cfade8a41549b89",
+  "pick_key": "91cd365f6b05c2b79cfade8a41549b89|UCF Knights",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "sat",
+  "tier": "play",
+  "edges": [],
+  "matchup": "Minnesota Golden Gophers @ UCF Knights",
+  "kickoff_utc": "2026-12-27T00:30:00Z",
+  "kickoff_pt": "Sat Dec 26, 4:30 PM PST",
+  "side": "UCF Knights",
+  "opponent": "Minnesota Golden Gophers",
+  "side_is_home": true,
+  "line": -2.5,
+  "price": -120,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817093&selectionId=1339617",
+  "fair_line": -4.0,
+  "open_line": -3.5,
+  "confidence": 56.9,
+  "ev_pct": 4.35,
+  "units": 1.5,
+  "price_floor": -3.0,
+  "floor_text": "Good to -3 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": 4.2,
+  "model_home_margin": 5.4,
+  "model_weight": 0.028,
+  "hours_to_kick": 168.0,
+  "signals": [],
+  "why": "Pinnacle makes UCF -4; FanDuel has -2.5 (-120). The line opened -3.5 and has moved toward Minnesota.",
+  "flags": [
+   "college injuries not checked yet"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-19T23:30:27.067928+00:00",
+  "published_at": "2026-12-20T00:30:50.488910+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-20T00:30:50.488910+00:00",
+    -2.5,
+    -120,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": -2.5,
+   "price": -120,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631817093&selectionId=1339617",
+   "ev_pct": 4.35,
+   "confidence": 56.9
+  },
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 4.35,
+   "confidence": 56.9,
+   "line": -2.5,
+   "price": -120,
+   "book": "fanduel",
+   "why": "Pinnacle makes UCF -4; FanDuel has -2.5 (-120). The line opened -3.5 and has moved toward Minnesota.",
+   "flags": [
+    "college injuries not checked yet"
+   ]
   }
  }
 }

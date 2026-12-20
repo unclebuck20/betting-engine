@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built_at": "2026-12-19T23:30:42.561065+00:00",
+  "built_at": "2026-12-20T00:30:47.504289+00:00",
   "nfl_history_games": 5640,
   "cfb_history_games": 3730,
-  "games": 65
+  "games": 64
  },
  "games": [
   {
@@ -12,28 +12,28 @@
    "matchup": "Chicago Bears @ Buffalo Bills",
    "kickoff_pt": "Sat Dec 19 5:20 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 4.3,
+   "fair_home_margin": 4.4,
    "best": [
     {
      "book": "lowvig",
      "side": "away",
      "home_line": -3.5,
      "price": -109,
-     "ev": 0.0021
+     "ev": -0.0066
     },
     {
      "book": "pinnacle",
      "side": "away",
      "home_line": -3.5,
-     "price": -113,
-     "ev": -0.0149
+     "price": -111,
+     "ev": -0.0151
     },
     {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -115,
-     "ev": -0.0229
+     "book": "betmgm",
+     "side": "home",
+     "home_line": -3.0,
+     "price": -118,
+     "ev": -0.0172
     }
    ]
   },
@@ -84,18 +84,18 @@
      "ev": -0.0007
     },
     {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -2.0,
+     "price": -114,
+     "ev": -0.0107
+    },
+    {
      "book": "lowvig",
      "side": "home",
      "home_line": -2.5,
      "price": -109,
      "ev": -0.0186
-    },
-    {
-     "book": "betrivers",
-     "side": "away",
-     "home_line": -3.0,
-     "price": -122,
-     "ev": -0.0209
     }
    ]
   },
@@ -107,6 +107,13 @@
    "fair_source": "pinnacle",
    "fair_home_margin": -3.8,
    "best": [
+    {
+     "book": "draftkings",
+     "side": "away",
+     "home_line": 3.5,
+     "price": 102,
+     "ev": -0.0102
+    },
     {
      "book": "fanduel",
      "side": "away",
@@ -120,13 +127,6 @@
      "home_line": 3.5,
      "price": 100,
      "ev": -0.02
-    },
-    {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": 3.5,
-     "price": -110,
-     "ev": -0.0264
     }
    ]
   },
@@ -167,28 +167,28 @@
    "matchup": "Miami Dolphins @ Green Bay Packers",
    "kickoff_pt": "Sun Dec 20 10:00 AM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 14.5,
+   "fair_home_margin": 13.4,
    "best": [
     {
      "book": "lowvig",
-     "side": "home",
+     "side": "away",
      "home_line": -13.5,
-     "price": -106,
-     "ev": -0.0055
+     "price": -104,
+     "ev": -0.0095
     },
     {
      "book": "pinnacle",
-     "side": "home",
+     "side": "away",
      "home_line": -13.5,
-     "price": -109,
-     "ev": -0.0188
+     "price": -104,
+     "ev": -0.0095
     },
     {
-     "book": "fanduel",
-     "side": "home",
+     "book": "draftkings",
+     "side": "away",
      "home_line": -13.5,
-     "price": -110,
-     "ev": -0.0231
+     "price": -105,
+     "ev": -0.0141
     }
    ]
   },
@@ -325,18 +325,18 @@
    "fair_home_margin": 4.8,
    "best": [
     {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -3.5,
+     "price": 100,
+     "ev": -0.0026
+    },
+    {
      "book": "espnbet",
      "side": "away",
      "home_line": -4.0,
      "price": -110,
      "ev": -0.0181
-    },
-    {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": -3.5,
-     "price": -105,
-     "ev": -0.0213
     },
     {
      "book": "pinnacle",
@@ -477,14 +477,14 @@
    "matchup": "Buffalo Bills @ Denver Broncos",
    "kickoff_pt": "Fri Dec 25 1:30 PM PST",
    "fair_source": "consensus",
-   "fair_home_margin": -2.1799999999999997,
+   "fair_home_margin": -2.16,
    "best": [
     {
      "book": "betmgm",
      "side": "home",
      "home_line": 3.0,
-     "price": -110,
-     "ev": -0.0043
+     "price": -115,
+     "ev": -0.0232
     },
     {
      "book": "espnbet",
@@ -871,37 +871,6 @@
      "home_line": -6.5,
      "price": -110,
      "ev": -0.0403
-    }
-   ]
-  },
-  {
-   "league": "cfb",
-   "id": "caa5491e80a29e45e2c769070ec1c5eb",
-   "matchup": "Texas Tech Red Raiders @ Miami Hurricanes",
-   "kickoff_pt": "Sat Dec 19 4:30 PM PST",
-   "fair_source": "pinnacle",
-   "fair_home_margin": 8.2,
-   "best": [
-    {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": -7.5,
-     "price": -112,
-     "ev": -0.0202
-    },
-    {
-     "book": "pinnacle",
-     "side": "away",
-     "home_line": -8.5,
-     "price": -109,
-     "ev": -0.0267
-    },
-    {
-     "book": "pinnacle",
-     "side": "home",
-     "home_line": -8.5,
-     "price": -103,
-     "ev": -0.0296
     }
    ]
   },
