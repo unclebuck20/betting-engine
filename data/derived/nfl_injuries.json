@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 590,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-20T20:30:30.487711+00:00",
-  "previous_pull": "2026-12-20T19:30:38.800893+00:00",
-  "matched_absences": 40
+  "injury_pull": "2026-12-20T22:00:26.777817+00:00",
+  "previous_pull": "2026-12-20T20:30:30.487711+00:00",
+  "matched_absences": 47
  },
  "teams": {
   "ARI": {
-   "adj_points": 4.3,
+   "adj_points": 4.39,
    "qb_out": true,
    "absences": [
     {
@@ -27,35 +27,60 @@
      "points": 0.3,
      "updated": "2026-12-20T20:04Z",
      "note": "Williams (knee) is inactive for Sunday's matchup versus the Jets, Darren Urban of the Cardinals' official site reports."
+    },
+    {
+     "player": "Hjalte Froholdt",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-20T21:29Z",
+     "note": "Froholdt (knee) is questionable to return to Sunday's matchup against the Jets, Darren Urban of the Cardinals' official site reports."
     }
    ],
-   "delta_since_last_pull": 4.23,
+   "delta_since_last_pull": 0.09,
    "new_absences": [
     {
-     "player": "Josh Johnson",
-     "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
-     "updated": "2026-12-20T19:54Z",
-     "note": "Johnson (coach's decision) is inactive and serving as Arizona's emergency third quarterback Sunday versus the Jets, Darren Urban of the Cardinals' official site"
+     "player": "Hjalte Froholdt",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-20T21:29Z",
+     "note": "Froholdt (knee) is questionable to return to Sunday's matchup against the Jets, Darren Urban of the Cardinals' official site reports."
     }
    ]
   },
   "ATL": {
-   "adj_points": 0.5,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
     {
      "player": "Drake London",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
+     "status": "Questionable",
+     "points": 0.12,
      "updated": "2026-12-20T19:03Z",
      "note": "London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
+    },
+    {
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T20:57Z",
+     "note": "Robinson (knee) is questionable to return to Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": -0.31,
+   "new_absences": [
+    {
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T20:57Z",
+     "note": "Robinson (knee) is questionable to return to Sunday's game against the Commanders, Tori McElhaney of the Falcons' official site reports."
+    }
+   ]
   },
   "BAL": {
    "adj_points": 0.75,
@@ -113,38 +138,70 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "CLE": {
-   "adj_points": 0.24,
+  "CIN": {
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
-     "player": "Tyson Campbell",
-     "pos": "CB",
+     "player": "Jordan Battle",
+     "pos": "S",
      "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-20T20:09Z",
-     "note": "questionable"
+     "points": 0.07,
+     "updated": "2026-12-20T21:03Z",
+     "note": "Battle (neck) is questionable to return to Sunday's game against the Panthers."
     },
     {
-     "player": "Tytus Howard",
-     "pos": "T",
+     "player": "Chase Brown",
+     "pos": "HB",
      "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-20T19:25Z",
-     "note": "Howard (knee) is questionable to return to Sunday's Week 15 contest against the Giants."
+     "points": 0.05,
+     "updated": "2026-12-20T21:05Z",
+     "note": "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury."
     }
    ],
    "delta_since_last_pull": 0.12,
    "new_absences": [
     {
+     "player": "Jordan Battle",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T21:03Z",
+     "note": "Battle (neck) is questionable to return to Sunday's game against the Panthers."
+    },
+    {
+     "player": "Chase Brown",
+     "pos": "HB",
+     "status": "Questionable",
+     "points": 0.05,
+     "updated": "2026-12-20T21:05Z",
+     "note": "Brown is questionable to return to Sunday's game against the Panthers after sustaining a left ankle injury."
+    }
+   ]
+  },
+  "CLE": {
+   "adj_points": 0.24,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Tytus Howard",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T20:44Z",
+     "note": "Howard (knee) has been ruled out for the remainder of Sunday's Week 15 matchup against the Giants."
+    },
+    {
      "player": "Tyson Campbell",
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-20T20:09Z",
-     "note": "questionable"
+     "updated": "2026-12-20T20:35Z",
+     "note": "Campbell (ankle) has been ruled out for the remainder of Sunday's game against the Giants."
     }
-   ]
+   ],
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "DAL": {
    "adj_points": 0.3,
@@ -203,7 +260,7 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.3,
+   "adj_points": 0.36,
    "qb_out": false,
    "absences": [
     {
@@ -213,10 +270,27 @@
      "points": 0.3,
      "updated": "2026-12-20T16:34Z",
      "note": "inactive"
+    },
+    {
+     "player": "Henry To'oTo'o",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T20:49Z",
+     "note": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Henry To'oTo'o",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T20:49Z",
+     "note": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
+    }
+   ]
   },
   "IND": {
    "adj_points": 0.25,
@@ -251,7 +325,7 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 4.09,
+   "adj_points": 4.18,
    "qb_out": true,
    "absences": [
     {
@@ -263,23 +337,56 @@
      "note": "The Jaguars are \"hopeful\" that Lawrence (concussion), who has already been ruled out for Sunday's game against the Texans, will return for Week 16 against the C"
     },
     {
-     "player": "Daniel Faalele",
+     "player": "Cole Van Lanen",
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-20T20:01Z",
-     "note": "questionable"
-    }
-   ],
-   "delta_since_last_pull": 0.09,
-   "new_absences": [
+     "updated": "2026-12-20T20:51Z",
+     "note": "Van Lanen (ankle) is questionable to return to Sunday's game against the Texans, Aaron Wilson of KPRC 2 Houston reports."
+    },
     {
      "player": "Daniel Faalele",
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-20T20:01Z",
-     "note": "questionable"
+     "updated": "2026-12-20T20:46Z",
+     "note": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
+    }
+   ],
+   "delta_since_last_pull": 0.09,
+   "new_absences": [
+    {
+     "player": "Cole Van Lanen",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-20T20:51Z",
+     "note": "Van Lanen (ankle) is questionable to return to Sunday's game against the Texans, Aaron Wilson of KPRC 2 Houston reports."
+    }
+   ]
+  },
+  "LV": {
+   "adj_points": 0.07,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Trey Zuhn III",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T20:24Z",
+     "note": "Zuhn (illness) is active for Sunday's game against the Broncos."
+    }
+   ],
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Trey Zuhn III",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T20:24Z",
+     "note": "Zuhn (illness) is active for Sunday's game against the Broncos."
     }
    ]
   },
@@ -320,21 +427,13 @@
      "note": "The Rams placed McClendon (triceps) on injured reserve Wednesday."
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.87,
+   "adj_points": 0.37,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Chukwuebuka Godrick",
-     "pos": "T",
-     "status": "Injured Reserve",
-     "points": 0.5,
-     "updated": "2026-12-15T01:43Z",
-     "note": "The Dolphins placed Godrick (elbow) on injured reserve Monday."
-    },
     {
      "player": "Dante Trader Jr.",
      "pos": "S",
@@ -352,17 +451,8 @@
      "note": "Savaiinaea is dealing with an ankle injury and is questionable to return to Sunday's game against Green Bay."
     }
    ],
-   "delta_since_last_pull": -0.43,
-   "new_absences": [
-    {
-     "player": "Jonah Savaiinaea",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-20T19:48Z",
-     "note": "Savaiinaea is dealing with an ankle injury and is questionable to return to Sunday's game against Green Bay."
-    }
-   ]
+   "delta_since_last_pull": -0.5,
+   "new_absences": []
   },
   "MIN": {
    "adj_points": 0.07,
@@ -441,8 +531,33 @@
      "note": "Banks (concussion) has been ruled out for the remainder of Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "NYJ": {
+   "adj_points": 0.09,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Dylan Parham",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-20T21:51Z",
+     "note": "Parham (knee) is questionable to return to Sunday's game against the Cardinals."
+    }
+   ],
+   "delta_since_last_pull": 0.09,
+   "new_absences": [
+    {
+     "player": "Dylan Parham",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-20T21:51Z",
+     "note": "Parham (knee) is questionable to return to Sunday's game against the Cardinals."
+    }
+   ]
   },
   "PHI": {
    "adj_points": 1.06,
@@ -533,19 +648,19 @@
    "new_absences": []
   },
   "TEN": {
-   "adj_points": 0.5,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
      "player": "Carnell Tate",
      "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-20T19:54Z",
-     "note": "Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports."
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T21:38Z",
+     "note": "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any "
     }
    ],
-   "delta_since_last_pull": 0.38,
+   "delta_since_last_pull": -0.38,
    "new_absences": []
   },
   "WAS": {
@@ -562,13 +677,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "LV": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.14,
    "new_absences": []
   }
  }
