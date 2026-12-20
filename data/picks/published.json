@@ -41541,25 +41541,31 @@
     -3.5,
     -113,
     "draftkings"
+   ],
+   [
+    "2026-12-20T20:30:36.575543+00:00",
+    -3.5,
+    -115,
+    "fanduel"
    ]
   ],
   "current": {
    "line": -3.5,
-   "price": -113,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695518N350_1",
-   "ev_pct": 1.33,
-   "confidence": 53.8
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208483&selectionId=10782388",
+   "ev_pct": 1.44,
+   "confidence": 54.3
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 1.33,
-   "confidence": 53.8,
+   "ev_pct": 1.44,
+   "confidence": 54.3,
    "line": -3.5,
-   "price": -113,
-   "book": "draftkings",
-   "why": "Pinnacle makes Rams -5; DraftKings has -3.5 (-113). Our NFL model makes Rams -8, 3.0 pts better than the market. LA is without Josh Wallace (CB, out); injuries are worth ~0.5 pts to them by our injury model.",
+   "price": -115,
+   "book": "fanduel",
+   "why": "Pinnacle makes Rams -5; FanDuel has -3.5 (-115). Our NFL model makes Rams -8, 2.9 pts better than the market. LA is without Josh Wallace (CB, out); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -42079,8 +42085,8 @@
    "price": -105,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208503&selectionId=50193",
-   "ev_pct": 5.93,
-   "confidence": 54.3
+   "ev_pct": 5.2,
+   "confidence": 53.9
   },
   "scout": {
    "verdict": "agree",
@@ -42093,12 +42099,12 @@
   },
   "latest": {
    "tier": "play",
-   "ev_pct": 5.93,
-   "confidence": 54.3,
+   "ev_pct": 5.2,
+   "confidence": 53.9,
    "line": 3.5,
    "price": -105,
    "book": "fanduel",
-   "why": "Pinnacle makes Lions +4.5; FanDuel has +3.5 (-105). Our NFL model makes Lions +1, 3.7 pts better than the market. DET is without Blake Miller (T, out); injuries are worth ~0.2 pts to them by our injury model.",
+   "why": "Pinnacle makes Lions +5; FanDuel has +3.5 (-105). Our NFL model makes Lions +1, 3.8 pts better than the market. DET is without Blake Miller (T, out); injuries are worth ~0.2 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -42567,7 +42573,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-16T11:30:40.416255+00:00",
   "published_at": "2026-12-16T11:30:46.937064+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-16T11:30:46.937064+00:00",
@@ -42617,8 +42623,8 @@
    "price": -110,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.632208473&selectionId=50188",
-   "ev_pct": 4.36,
-   "confidence": 54.7
+   "ev_pct": null,
+   "confidence": null
   },
   "scout": {
    "verdict": "agree",
@@ -43137,6 +43143,80 @@
    "why": "The market average's fair total is 38; FanDuel has Over 39.5 (-106). Our model projects 43.9 points from both offenses' efficiency and pace.",
    "flags": [
     "no sharp book has this total, so the fair number is a market average"
+   ]
+  }
+ },
+ "d8cd12e7684fa2aa39f5b188ef6e62e0|New York Jets": {
+  "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+  "pick_key": "d8cd12e7684fa2aa39f5b188ef6e62e0|New York Jets",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "sun",
+  "tier": "lean",
+  "edges": [
+   "ARI QB faces pressure on ~17% of dropbacks"
+  ],
+  "matchup": "New York Jets @ Arizona Cardinals",
+  "kickoff_utc": "2026-12-20T21:05:00Z",
+  "kickoff_pt": "Sun Dec 20, 1:05 PM PST",
+  "side": "New York Jets",
+  "opponent": "Arizona Cardinals",
+  "side_is_home": false,
+  "line": -4.5,
+  "price": -107,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695560N450_3",
+  "fair_line": -4.5,
+  "open_line": null,
+  "confidence": 55.3,
+  "ev_pct": 6.94,
+  "units": 0.5,
+  "price_floor": -5.5,
+  "floor_text": "Good to -5.5 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": -4.7,
+  "model_home_margin": -1.0,
+  "model_weight": 0.229,
+  "hours_to_kick": 0.6,
+  "signals": [
+   "injury_news"
+  ],
+  "why": "Pinnacle makes Jets -4.5; DraftKings has -4.5 (-107). Our NFL model makes Jets -1, 3.7 pts worse than the market. ARI: Josh Johnson (out) since our last check is worth ~2.1 pts the sharp line hasn't absorbed yet.",
+  "flags": [
+   "our NFL model leans the other way by 3.7 pts"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-20T20:30:30.487711+00:00",
+  "published_at": "2026-12-20T20:30:36.575543+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-20T20:30:36.575543+00:00",
+    -4.5,
+    -107,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": -4.5,
+   "price": -107,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695560N450_3",
+   "ev_pct": 6.94,
+   "confidence": 55.3
+  },
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 6.94,
+   "confidence": 55.3,
+   "line": -4.5,
+   "price": -107,
+   "book": "draftkings",
+   "why": "Pinnacle makes Jets -4.5; DraftKings has -4.5 (-107). Our NFL model makes Jets -1, 3.7 pts worse than the market. ARI: Josh Johnson (out) since our last check is worth ~2.1 pts the sharp line hasn't absorbed yet.",
+   "flags": [
+    "our NFL model leans the other way by 3.7 pts"
    ]
   }
  }
