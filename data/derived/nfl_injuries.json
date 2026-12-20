@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 590,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-20T17:00:37.480440+00:00",
-  "previous_pull": "2026-12-20T16:00:30.084468+00:00",
-  "matched_absences": 32
+  "injury_pull": "2026-12-20T19:30:38.800893+00:00",
+  "previous_pull": "2026-12-20T17:00:37.480440+00:00",
+  "matched_absences": 41
  },
  "teams": {
   "ARI": {
@@ -23,6 +23,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "ATL": {
+   "adj_points": 0.5,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Drake London",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-20T19:03Z",
+     "note": "London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
+    }
+   ],
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Drake London",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-20T19:03Z",
+     "note": "London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
+    }
+   ]
   },
   "BAL": {
    "adj_points": 0.75,
@@ -45,7 +70,7 @@
      "note": "The Ravens placed Hendrickson (elbow) on injured reserve Friday."
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CAR": {
@@ -61,7 +86,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CHI": {
@@ -79,6 +104,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "CLE": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Tytus Howard",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T19:06Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Tytus Howard",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T19:06Z",
+     "note": "questionable"
+    }
+   ]
   },
   "DAL": {
    "adj_points": 0.3,
@@ -149,8 +199,65 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.18,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "IND": {
+   "adj_points": 0.25,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Justin Walley",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T19:09Z",
+     "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports."
+    },
+    {
+     "player": "Grover Stewart",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T19:23Z",
+     "note": "Stewart (calf) has been ruled out for the remainder of Sunday's game against the Titans."
+    },
+    {
+     "player": "CJ Allen",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T19:25Z",
+     "note": "Allen (hamstring) has been ruled out for the remainder of Sunday's game against the Titans."
+    }
+   ],
+   "delta_since_last_pull": 0.25,
+   "new_absences": [
+    {
+     "player": "Justin Walley",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T19:09Z",
+     "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports."
+    },
+    {
+     "player": "Grover Stewart",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T19:23Z",
+     "note": "Stewart (calf) has been ruled out for the remainder of Sunday's game against the Titans."
+    },
+    {
+     "player": "CJ Allen",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T19:25Z",
+     "note": "Allen (hamstring) has been ruled out for the remainder of Sunday's game against the Titans."
+    }
+   ]
   },
   "JAX": {
    "adj_points": 4.0,
@@ -265,11 +372,11 @@
      "pos": "S",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-20T16:36Z",
-     "note": "inactive"
+     "updated": "2026-12-20T17:12Z",
+     "note": "Trader (groin/quadriceps) is inactive for Sunday's game against the Packers."
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIN": {
@@ -304,8 +411,33 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
+  "NO": {
+   "adj_points": 0.06,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T16:51Z",
+     "note": "Elliss (hamstring) is active for Sunday's game against the Buccaneers."
+    }
+   ],
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Kaden Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-20T16:51Z",
+     "note": "Elliss (hamstring) is active for Sunday's game against the Buccaneers."
+    }
+   ]
+  },
   "NYG": {
-   "adj_points": 0.75,
+   "adj_points": 0.94,
    "qb_out": false,
    "absences": [
     {
@@ -323,10 +455,43 @@
      "points": 0.35,
      "updated": "2026-12-20T16:43Z",
      "note": "inactive"
+    },
+    {
+     "player": "Deonte Banks",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T18:50Z",
+     "note": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports."
+    },
+    {
+     "player": "Jevon Holland",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T19:01Z",
+     "note": "Holland (shoulder) is questionable to return to Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.19,
+   "new_absences": [
+    {
+     "player": "Deonte Banks",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T18:50Z",
+     "note": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports."
+    },
+    {
+     "player": "Jevon Holland",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-20T19:01Z",
+     "note": "Holland (shoulder) is questionable to return to Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
+    }
+   ]
   },
   "PHI": {
    "adj_points": 1.06,
@@ -337,8 +502,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-20T01:32Z",
-     "note": "Milton (ankle) was spotted on crutches following Saturday's loss to the Seahawks, Jimmy Kempski of PhillyVoice.com reports."
+     "updated": "2026-12-20T17:53Z",
+     "note": "Milton (ankle) is scheduled to undergo further medical evaluations Sunday and isn't expected to be available to play in Week 16 versus the Texans, Mike Garafolo"
     },
     {
      "player": "Nolan Smith Jr.",
@@ -393,8 +558,8 @@
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-20T01:30Z",
-     "note": "Seahawks head coach Mike Macdonald said after Saturday's 25-17 win over the Eagles that Jobe is believed to have sustained an MCL sprain during the game, Curtis"
+     "updated": "2026-12-19T23:38Z",
+     "note": "Jobe (knee) has been ruled out for the rest of Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -413,8 +578,33 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "TEN": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T18:42Z",
+     "note": "Tate is questionable to return to Sunday's game against the Colts after exiting in the first quarter with an ankle injury."
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-20T18:42Z",
+     "note": "Tate is questionable to return to Sunday's game against the Colts after exiting in the first quarter with an ankle injury."
+    }
+   ]
   },
   "WAS": {
    "adj_points": 0.5,
@@ -430,27 +620,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "NO": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.06,
-   "new_absences": []
-  },
-  "TEN": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.12,
-   "new_absences": []
-  },
-  "ATL": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.07,
    "new_absences": []
   }
  }
