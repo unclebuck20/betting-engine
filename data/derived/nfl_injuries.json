@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 590,
   "teams_with_qb": 32,
-  "injury_pull": "2026-12-21T01:30:34.729271+00:00",
-  "previous_pull": "2026-12-21T00:30:31.905814+00:00",
-  "matched_absences": 51
+  "injury_pull": "2026-12-21T05:00:34.788994+00:00",
+  "previous_pull": "2026-12-21T01:30:34.729271+00:00",
+  "matched_absences": 53
  },
  "teams": {
   "ARI": {
@@ -233,9 +233,17 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.5,
+   "adj_points": 1.0,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-21T03:26Z",
+     "note": "St. Brown (ribs) has been downgraded to out for the remainder of Sunday's game against the Vikings."
+    },
     {
      "player": "Blake Miller",
      "pos": "T",
@@ -245,8 +253,17 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-21T03:26Z",
+     "note": "St. Brown (ribs) has been downgraded to out for the remainder of Sunday's game against the Vikings."
+    }
+   ]
   },
   "GB": {
    "adj_points": 0.8,
@@ -497,8 +514,8 @@
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-20T19:17Z",
-     "note": "Banks (concussion) has been ruled out for the remainder of Sunday's game against the Browns, Dan Salomone of the Giants' official site reports."
+     "updated": "2026-12-20T18:50Z",
+     "note": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -543,6 +560,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "PIT": {
+   "adj_points": 1.0,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Mason Rudolph",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-21T01:28Z",
+     "note": "Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens."
+    }
+   ],
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Mason Rudolph",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-21T01:28Z",
+     "note": "Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens."
+    }
+   ]
   },
   "SF": {
    "adj_points": 0.47,
@@ -618,7 +660,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-20T21:38Z",
-     "note": "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low ankle sprain, and didn't suffer any "
+     "note": "Following Sunday's 20-14 win over the Colts, coach Robert Saleh said that the Titans are hopeful Tate is dealing with a low-ankle sprain and didn't suffer any b"
     }
    ],
    "delta_since_last_pull": 0.0,
