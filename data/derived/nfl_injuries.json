@@ -3,15 +3,31 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-21T18:30:29.725075+00:00",
-  "previous_pull": "2026-12-21T17:30:30.936310+00:00",
-  "matched_absences": 47
+  "injury_pull": "2026-12-21T22:00:41.137699+00:00",
+  "previous_pull": "2026-12-21T18:30:29.725075+00:00",
+  "matched_absences": 51
  },
  "teams": {
   "ARI": {
-   "adj_points": 0.57,
+   "adj_points": 1.09,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Hjalte Froholdt",
+     "pos": "OL",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-21T21:44Z",
+     "note": "out"
+    },
+    {
+     "player": "Jayden Williams",
+     "pos": "OL",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-20T22:56Z",
+     "note": "Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets."
+    },
     {
      "player": "Wydett Williams Jr.",
      "pos": "S",
@@ -27,25 +43,9 @@
      "points": 0.09,
      "updated": "2026-12-21T00:29Z",
      "note": "Seumalo suffered a shoulder injury during Sunday's 35-14 loss to the Jets, Tyler Drake of ArizonaSports.com reports."
-    },
-    {
-     "player": "Jayden Williams",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-20T22:56Z",
-     "note": "Williams (knee) has been ruled out for the remainder of Sunday's game against the Jets."
-    },
-    {
-     "player": "Hjalte Froholdt",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-20T21:55Z",
-     "note": "Froholdt (knee) has been ruled out for the remainder of Sunday's game against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.52,
    "new_absences": []
   },
   "ATL": {
@@ -57,16 +57,16 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-20T19:03Z",
-     "note": "London (concussion) has been ruled out for the remainder of Sunday's game against the Commanders, Daniel Flick of Sports Illustrated reports."
+     "updated": "2026-12-21T18:29Z",
+     "note": "Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports."
     },
     {
      "player": "Bijan Robinson",
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-21T17:38Z",
-     "note": "Robinson is expected to undergo precautionary medical testing on his knee Monday, but the Falcons remain optimistic that he's dealing with a minor injury, Jerem"
+     "updated": "2026-12-21T18:22Z",
+     "note": "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -141,28 +141,28 @@
    "qb_out": false,
    "absences": [
     {
+     "player": "Tyson Campbell",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-21T20:56Z",
+     "note": "Head coach Todd Monken said Monday that Campbell is week-to-week with a knee injury, Chris Easterling of the Akron Beacon Journal reports."
+    },
+    {
      "player": "Tytus Howard",
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-20T20:44Z",
-     "note": "Howard (knee) has been ruled out for the remainder of Sunday's Week 15 matchup against the Giants."
-    },
-    {
-     "player": "Tyson Campbell",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-20T20:35Z",
-     "note": "Campbell (ankle) has been ruled out for the remainder of Sunday's game against the Giants."
+     "note": "Howard (knee) has been ruled out for the remainder of Sunday's game against the Giants."
     },
     {
      "player": "Quincy Williams",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-21T17:09Z",
-     "note": "questionable"
+     "updated": "2026-12-21T19:45Z",
+     "note": "Head coach Todd Monken said Monday that Williams is in concussion protocol, Mary Kay Cabot of The Cleveland Plain Dealer reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -217,8 +217,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-21T05:03Z",
-     "note": "Lions head coach Dan Campbell said after Sunday's 27-24 win over the Vikings that St. Brown (ribs) doesn't appear to be dealing with a long-term injury, Eric Wo"
+     "updated": "2026-12-21T21:12Z",
+     "note": "Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week "
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -265,9 +265,25 @@
    "new_absences": []
   },
   "IND": {
-   "adj_points": 0.25,
+   "adj_points": 0.59,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Grover Stewart",
+     "pos": "DT",
+     "status": "Doubtful",
+     "points": 0.26,
+     "updated": "2026-12-21T19:32Z",
+     "note": "doubtful"
+    },
+    {
+     "player": "CJ Allen",
+     "pos": "LB",
+     "status": "Doubtful",
+     "points": 0.21,
+     "updated": "2026-12-21T19:29Z",
+     "note": "doubtful"
+    },
     {
      "player": "Justin Walley",
      "pos": "CB",
@@ -275,25 +291,9 @@
      "points": 0.12,
      "updated": "2026-12-20T19:09Z",
      "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports."
-    },
-    {
-     "player": "Grover Stewart",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-20T19:23Z",
-     "note": "Stewart (calf) has been ruled out for the remainder of Sunday's game against the Titans."
-    },
-    {
-     "player": "CJ Allen",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-20T19:25Z",
-     "note": "Allen (hamstring) has been ruled out for the remainder of Sunday's game against the Titans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.34,
    "new_absences": []
   },
   "JAX": {
@@ -305,8 +305,8 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-12-21T17:24Z",
-     "note": "out"
+     "updated": "2026-12-21T18:25Z",
+     "note": "Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O&#39;Halloran of The Florida Times-Union reports."
     },
     {
      "player": "Cole Van Lanen",
@@ -325,13 +325,21 @@
      "note": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
     }
    ],
-   "delta_since_last_pull": 0.26,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LV": {
-   "adj_points": 0.07,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Maxx Crosby",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-21T19:13Z",
+     "note": "questionable"
+    },
     {
      "player": "Trey Zuhn III",
      "pos": "G",
@@ -341,8 +349,17 @@
      "note": "Zuhn (illness) is questionable to return to Sunday's matchup against Denver."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Maxx Crosby",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-21T19:13Z",
+     "note": "questionable"
+    }
+   ]
   },
   "LAC": {
    "adj_points": 0.12,
@@ -391,6 +408,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "MIN": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "James Pierre",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-21T20:36Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "James Pierre",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-21T20:36Z",
+     "note": "questionable"
+    }
+   ]
   },
   "NE": {
    "adj_points": 1.0,
@@ -497,20 +539,37 @@
    "new_absences": []
   },
   "PIT": {
-   "adj_points": 1.0,
-   "qb_out": false,
+   "adj_points": 4.07,
+   "qb_out": true,
    "absences": [
     {
      "player": "Mason Rudolph",
      "pos": "QB",
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-21T20:14Z",
+     "note": "Steelers head coach Mike McCarthy said Monday that Rudolph will miss multiple weeks after sustaining a right hamstring injury in Sunday's 13-13 tie with the Rav"
+    },
+    {
+     "player": "Keeanu Benton",
+     "pos": "DT",
      "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-21T01:28Z",
-     "note": "Rudolph completed 26 of 43 passes for 209 yards while rushing six times for 19 yards and a touchdown in Sunday's 13-13 tie against the Ravens."
+     "points": 0.07,
+     "updated": "2026-12-21T19:38Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 3.07,
+   "new_absences": [
+    {
+     "player": "Keeanu Benton",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-21T19:38Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SF": {
    "adj_points": 0.47,
@@ -577,21 +636,12 @@
      "pos": "T",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-21T17:36Z",
-     "note": "questionable"
+     "updated": "2026-12-21T20:33Z",
+     "note": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Au"
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Tristan Wirfs",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-21T17:36Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "TEN": {
    "adj_points": 0.12,
@@ -608,6 +658,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "WAS": {
+   "adj_points": 0.42,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Treylon Burks",
+     "pos": "WR",
+     "status": "Doubtful",
+     "points": 0.42,
+     "updated": "2026-12-21T20:31Z",
+     "note": "Commanders head coach Dan Quinn said Monday that Burks is nursing a quadriceps injury and will face an \"uphill battle\" to play Week 16 versus the Vikings, John "
+    }
+   ],
+   "delta_since_last_pull": 0.42,
+   "new_absences": [
+    {
+     "player": "Treylon Burks",
+     "pos": "WR",
+     "status": "Doubtful",
+     "points": 0.42,
+     "updated": "2026-12-21T20:31Z",
+     "note": "Commanders head coach Dan Quinn said Monday that Burks is nursing a quadriceps injury and will face an \"uphill battle\" to play Week 16 versus the Vikings, John "
+    }
+   ]
   }
  }
 }
