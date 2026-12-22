@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-22T09:00:30.834714+00:00",
-  "previous_pull": "2026-12-22T05:30:31.621273+00:00",
+  "injury_pull": "2026-12-22T12:30:30.366716+00:00",
+  "previous_pull": "2026-12-22T09:00:30.834714+00:00",
   "matched_absences": 59
  },
  "teams": {
   "ARI": {
-   "adj_points": 1.09,
+   "adj_points": 0.86,
    "qb_out": false,
    "absences": [
     {
@@ -29,23 +29,23 @@
      "note": "Head coach Mike LaFleur said Monday that Froholdt will likely be sidelined for the rest of the 2026 season due to a knee injury that he sustained in the first q"
     },
     {
-     "player": "Wydett Williams Jr.",
-     "pos": "S",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-20T20:04Z",
-     "note": "Williams (knee) is inactive for Sunday's matchup versus the Jets, Darren Urban of the Cardinals' official site reports."
-    },
-    {
      "player": "Isaac Seumalo",
      "pos": "OL",
      "status": "Questionable",
      "points": 0.09,
      "updated": "2026-12-21T00:29Z",
      "note": "Seumalo suffered a shoulder injury during Sunday's 35-14 loss to the Jets, Tyler Drake of ArizonaSports.com reports."
+    },
+    {
+     "player": "Wydett Williams Jr.",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-22T12:23Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.23,
    "new_absences": []
   },
   "ATL": {
@@ -241,17 +241,9 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.86,
+   "adj_points": 0.63,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Ed Ingram",
-     "pos": "G",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-21T17:17Z",
-     "note": "out"
-    },
     {
      "player": "Xavier Hutchinson",
      "pos": "WR",
@@ -274,6 +266,14 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-22T00:53Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-22T12:23Z",
      "note": "questionable"
     },
     {
@@ -301,7 +301,7 @@
      "note": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.23,
    "new_absences": []
   },
   "IND": {
@@ -337,16 +337,16 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 4.44,
-   "qb_out": true,
+   "adj_points": 1.44,
+   "qb_out": false,
    "absences": [
     {
      "player": "Trevor Lawrence",
      "pos": "QB",
-     "status": "Out",
-     "points": 4.0,
-     "updated": "2026-12-21T18:25Z",
-     "note": "Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O'Halloran of The Florida Times-Union reports."
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-22T12:23Z",
+     "note": "questionable"
     },
     {
      "player": "Cole Van Lanen",
@@ -365,7 +365,7 @@
      "note": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -3.0,
    "new_absences": []
   },
   "LV": {
@@ -601,17 +601,9 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.47,
+   "adj_points": 0.21,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Deommodore Lenoir",
-     "pos": "DB",
-     "status": "Out",
-     "points": 0.35,
-     "updated": "2026-12-21T17:42Z",
-     "note": "out"
-    },
     {
      "player": "Mike Evans",
      "pos": "WR",
@@ -619,9 +611,17 @@
      "points": 0.12,
      "updated": "2026-12-18T20:21Z",
      "note": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous"
+    },
+    {
+     "player": "Deommodore Lenoir",
+     "pos": "DB",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-22T12:23Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.26,
    "new_absences": []
   },
   "SEA": {
@@ -649,17 +649,9 @@
    "new_absences": []
   },
   "TB": {
-   "adj_points": 0.42,
+   "adj_points": 0.19,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Bucky Irving",
-     "pos": "RB",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-21T17:53Z",
-     "note": "Buccaneers head coach Todd Bowles said Monday that Irving (ankle/personal) is \"doing better\" but didn't speculate on the running back's availability for the res"
-    },
     {
      "player": "Tristan Wirfs",
      "pos": "T",
@@ -667,9 +659,17 @@
      "points": 0.12,
      "updated": "2026-12-21T20:33Z",
      "note": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Au"
+    },
+    {
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-22T12:23Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.23,
    "new_absences": []
   },
   "TEN": {

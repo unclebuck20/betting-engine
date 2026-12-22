@@ -42752,7 +42752,7 @@
    "line": 7.0,
    "price": -108,
    "book": "draftkings",
-   "why": "Pinnacle makes Eagles +9; DraftKings has +7 (-108). Our NFL model makes Eagles +4.5, 4.5 pts better than the market.",
+   "why": "Pinnacle makes Eagles +9; DraftKings has +7 (-108). Our NFL model makes Eagles +5, 4.3 pts better than the market.",
    "flags": []
   }
  },
@@ -43898,7 +43898,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-21T11:30:37.340837+00:00",
   "published_at": "2026-12-21T11:30:54.533663+00:00",
-  "status": "live",
+  "status": "moved",
   "history": [
    [
     "2026-12-21T11:30:54.533663+00:00",
@@ -43918,8 +43918,8 @@
    "price": -105,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695572P350_1",
-   "ev_pct": 3.37,
-   "confidence": 52.9
+   "ev_pct": null,
+   "confidence": null
   },
   "scout": null,
   "latest": {
@@ -44003,6 +44003,80 @@
    "book": "fanduel",
    "why": "Pinnacle makes Steelers +2.5; FanDuel has +3 (-110). Our NFL model makes Steelers -1.5, 4.1 pts better than the market.",
    "flags": []
+  }
+ },
+ "b1c4ec04c3398a9efa25492000858384|Jacksonville Jaguars": {
+  "id": "b1c4ec04c3398a9efa25492000858384",
+  "pick_key": "b1c4ec04c3398a9efa25492000858384|Jacksonville Jaguars",
+  "market": "spread",
+  "league": "nfl",
+  "slot": "snf",
+  "tier": "lean",
+  "edges": [
+   "JAX passing vs DAL pass D: +0.06 EPA/play vs average"
+  ],
+  "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
+  "kickoff_utc": "2026-12-28T01:20:00Z",
+  "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
+  "side": "Jacksonville Jaguars",
+  "opponent": "Dallas Cowboys",
+  "side_is_home": false,
+  "line": -3.5,
+  "price": -110,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228821&selectionId=50207",
+  "fair_line": -4.5,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 6.91,
+  "units": 0.5,
+  "price_floor": -4.0,
+  "floor_text": "Good to -4 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": -4.3,
+  "model_home_margin": -1.2,
+  "model_weight": 0.174,
+  "hours_to_kick": 132.8,
+  "signals": [
+   "injury_news"
+  ],
+  "why": "Pinnacle makes Jaguars -4.5; FanDuel has -3.5 (-110). Our NFL model makes Jaguars -1, 3.1 pts worse than the market. JAX: new injury news since our last check is worth ~1.5 pts the sharp line hasn't absorbed yet.",
+  "flags": [
+   "our NFL model leans the other way by 3.1 pts"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-22T00:30:33.759034+00:00",
+  "published_at": "2026-12-22T12:30:34.867247+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-22T12:30:34.867247+00:00",
+    -3.5,
+    -110,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": -3.5,
+   "price": -110,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228821&selectionId=50207",
+   "ev_pct": 6.91,
+   "confidence": 56.0
+  },
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 6.91,
+   "confidence": 56.0,
+   "line": -3.5,
+   "price": -110,
+   "book": "fanduel",
+   "why": "Pinnacle makes Jaguars -4.5; FanDuel has -3.5 (-110). Our NFL model makes Jaguars -1, 3.1 pts worse than the market. JAX: new injury news since our last check is worth ~1.5 pts the sharp line hasn't absorbed yet.",
+   "flags": [
+    "our NFL model leans the other way by 3.1 pts"
+   ]
   }
  }
 }
