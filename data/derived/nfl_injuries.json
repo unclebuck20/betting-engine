@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-22T17:30:37.868541+00:00",
-  "previous_pull": "2026-12-22T16:30:40.616599+00:00",
-  "matched_absences": 61
+  "injury_pull": "2026-12-22T20:00:33.927282+00:00",
+  "previous_pull": "2026-12-22T17:30:37.868541+00:00",
+  "matched_absences": 62
  },
  "teams": {
   "ARI": {
@@ -81,8 +81,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-22T16:20Z",
-     "note": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports."
+     "updated": "2026-12-21T23:18Z",
+     "note": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
     },
     {
      "player": "Nate Wiggins",
@@ -101,17 +101,8 @@
      "note": "Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.5,
-   "new_absences": [
-    {
-     "player": "Rashod Bateman",
-     "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-22T16:20Z",
-     "note": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "CHI": {
    "adj_points": 0.09,
@@ -130,9 +121,17 @@
    "new_absences": []
   },
   "CIN": {
-   "adj_points": 0.12,
+   "adj_points": 1.12,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-22T19:06Z",
+     "note": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of T"
+    },
     {
      "player": "Jordan Battle",
      "pos": "S",
@@ -146,12 +145,21 @@
      "pos": "HB",
      "status": "Questionable",
      "points": 0.05,
-     "updated": "2026-12-22T15:32Z",
-     "note": "The left ankle sprain that Brown sustained late in Sunday's 45-20 loss to the Panthers isn't considered a long-term injury but puts his availability \"in real do"
+     "updated": "2026-12-22T18:04Z",
+     "note": "Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Joe Burrow",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-22T19:06Z",
+     "note": "Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of T"
+    }
+   ]
   },
   "CLE": {
    "adj_points": 0.3,
@@ -330,16 +338,16 @@
      "pos": "DT",
      "status": "Injured Reserve",
      "points": 0.3,
-     "updated": "2026-12-22T00:39Z",
-     "note": "Stewart (calf) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday."
+     "updated": "2026-12-22T19:24Z",
+     "note": "The Colts placed Stewart (calf) on injured reserve Tuesday."
     },
     {
      "player": "CJ Allen",
      "pos": "LB",
      "status": "Injured Reserve",
      "points": 0.25,
-     "updated": "2026-12-22T00:31Z",
-     "note": "Allen will miss some time after sustaining a hamstring injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday."
+     "updated": "2026-12-22T19:32Z",
+     "note": "The Colts placed Allen (hamstring) on injured reserve Tuesday."
     },
     {
      "player": "Justin Walley",
@@ -526,17 +534,8 @@
      "note": "Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Paulson Adebo",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-22T17:01Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYJ": {
    "adj_points": 0.09,
@@ -564,7 +563,7 @@
      "status": "Doubtful",
      "points": 3.4,
      "updated": "2026-12-21T23:39Z",
-     "note": "Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
+     "note": "Milton (ankle) was spotted using a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
     },
     {
      "player": "DeVonta Smith",
