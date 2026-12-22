@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-21T23:30:34.470732+00:00",
-  "previous_pull": "2026-12-21T22:00:41.137699+00:00",
-  "matched_absences": 51
+  "injury_pull": "2026-12-22T00:30:33.759034+00:00",
+  "previous_pull": "2026-12-21T23:30:34.470732+00:00",
+  "matched_absences": 54
  },
  "teams": {
   "ARI": {
@@ -217,8 +217,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-21T21:12Z",
-     "note": "Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week "
+     "updated": "2026-12-21T23:12Z",
+     "note": "St. Brown received good news regarding tests on his injured  ribs, according to Ian Rapoport of NFL Network, who indicates \"there's even a chance\" that the star"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -416,22 +416,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "NE": {
-   "adj_points": 1.0,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Tommy DeVito",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-21T14:02Z",
-     "note": "DeVito (chest) remains listed as questionable but is expected to play in Monday's game against the Chiefs, Ian Rapoport of NFL Network reports."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "NO": {
    "adj_points": 0.06,
    "qb_out": false,
@@ -497,7 +481,7 @@
    "new_absences": []
   },
   "PHI": {
-   "adj_points": 3.46,
+   "adj_points": 3.81,
    "qb_out": true,
    "absences": [
     {
@@ -505,8 +489,40 @@
      "pos": "QB",
      "status": "Doubtful",
      "points": 3.4,
-     "updated": "2026-12-20T23:19Z",
-     "note": "Milton sustained a left high-ankle sprain during Saturday's loss to the Seahawks, putting the rest of his 2026 season in peril, Adam Schefter of ESPN reports."
+     "updated": "2026-12-21T23:39Z",
+     "note": "Milton (ankle) was seen on a rolling scooter in the Eagles' locker room Monday, Dave Zangaro of NBC Sports Philadelphia reports."
+    },
+    {
+     "player": "DeVonta Smith",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-22T00:20Z",
+     "note": "Smith was limited at Monday's walkthrough due to a glute injury."
+    },
+    {
+     "player": "Drew Kendall",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-22T00:27Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Landon Dickerson",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-22T00:25Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Jihaad Campbell",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-22T00:26Z",
+     "note": "questionable"
     },
     {
      "player": "Nolan Smith Jr.",
@@ -517,8 +533,41 @@
      "note": "Smith (elbow) is questionable to return to Saturday's matchup against Seattle."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.35,
+   "new_absences": [
+    {
+     "player": "DeVonta Smith",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-22T00:20Z",
+     "note": "Smith was limited at Monday's walkthrough due to a glute injury."
+    },
+    {
+     "player": "Drew Kendall",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-22T00:27Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Landon Dickerson",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-22T00:25Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Jihaad Campbell",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-22T00:26Z",
+     "note": "questionable"
+    }
+   ]
   },
   "PIT": {
    "adj_points": 4.07,
@@ -646,6 +695,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "NE": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -1.0,
    "new_absences": []
   }
  }
