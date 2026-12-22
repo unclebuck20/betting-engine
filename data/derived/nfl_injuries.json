@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-22T16:30:40.616599+00:00",
-  "previous_pull": "2026-12-22T14:58:53.991025+00:00",
-  "matched_absences": 59
+  "injury_pull": "2026-12-22T17:30:37.868541+00:00",
+  "previous_pull": "2026-12-22T16:30:40.616599+00:00",
+  "matched_absences": 61
  },
  "teams": {
   "ARI": {
@@ -73,9 +73,17 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.24,
+   "adj_points": 0.74,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Rashod Bateman",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-22T16:20Z",
+     "note": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports."
+    },
     {
      "player": "Nate Wiggins",
      "pos": "CB",
@@ -93,8 +101,17 @@
      "note": "Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.5,
+   "new_absences": [
+    {
+     "player": "Rashod Bateman",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-22T16:20Z",
+     "note": "The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports."
+    }
+   ]
   },
   "CHI": {
    "adj_points": 0.09,
@@ -322,7 +339,7 @@
      "status": "Injured Reserve",
      "points": 0.25,
      "updated": "2026-12-22T00:31Z",
-     "note": "Allen (hamstring) will miss some time after sustaining an injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday."
+     "note": "Allen will miss some time after sustaining a hamstring injury in Sunday's loss to the Titans, Nathan Brown of The Indianapolis Star reported Monday."
     },
     {
      "player": "Justin Walley",
@@ -333,7 +350,7 @@
      "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.08,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "JAX": {
@@ -473,7 +490,7 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.59,
+   "adj_points": 0.71,
    "qb_out": false,
    "absences": [
     {
@@ -483,6 +500,14 @@
      "points": 0.4,
      "updated": "2026-12-18T01:45Z",
      "note": "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports."
+    },
+    {
+     "player": "Paulson Adebo",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-22T17:01Z",
+     "note": "questionable"
     },
     {
      "player": "Deonte Banks",
@@ -501,8 +526,17 @@
      "note": "Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Paulson Adebo",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-22T17:01Z",
+     "note": "questionable"
+    }
+   ]
   },
   "NYJ": {
    "adj_points": 0.09,
@@ -658,7 +692,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-21T20:33Z",
-     "note": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated more in the practice week to determine his availability in Week 16, Greg Au"
+     "note": "Head coach Todd Bowles said Monday that Wirfs (knee) is \"sore\" and will be evaluated further during the practice week to determine his availability in Week 16, "
     },
     {
      "player": "Bucky Irving",
