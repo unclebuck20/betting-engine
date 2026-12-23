@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-23T22:30:29.867460+00:00",
-  "previous_pull": "2026-12-23T21:30:37.479474+00:00",
-  "matched_absences": 73
+  "injury_pull": "2026-12-23T23:30:26.596776+00:00",
+  "previous_pull": "2026-12-23T22:30:29.867460+00:00",
+  "matched_absences": 84
  },
  "teams": {
   "ARI": {
@@ -105,7 +105,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.74,
+   "adj_points": 0.99,
    "qb_out": false,
    "absences": [
     {
@@ -115,6 +115,14 @@
      "points": 0.5,
      "updated": "2026-12-21T23:18Z",
      "note": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
+    },
+    {
+     "player": "Marlon Humphrey",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:48Z",
+     "note": "questionable"
     },
     {
      "player": "Nate Wiggins",
@@ -131,10 +139,51 @@
      "points": 0.12,
      "updated": "2026-12-22T01:04Z",
      "note": "Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
+    },
+    {
+     "player": "Kyle Hamilton",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T22:50Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-23T22:50Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.25,
+   "new_absences": [
+    {
+     "player": "Marlon Humphrey",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:48Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Kyle Hamilton",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T22:50Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mike Green",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-23T22:50Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.07,
@@ -169,7 +218,7 @@
    "new_absences": []
   },
   "CIN": {
-   "adj_points": 1.05,
+   "adj_points": 1.17,
    "qb_out": false,
    "absences": [
     {
@@ -181,6 +230,14 @@
      "note": "The Bengals listed Burrow (ribs) as a limited participant in Wednesday's practice, Ben Baby of ESPN.com reports."
     },
     {
+     "player": "Boye Mafe",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:57Z",
+     "note": "questionable"
+    },
+    {
      "player": "Chase Brown",
      "pos": "HB",
      "status": "Questionable",
@@ -189,13 +246,30 @@
      "note": "Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Boye Mafe",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:57Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CLE": {
-   "adj_points": 0.42,
+   "adj_points": 0.78,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Myles Harden",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T23:03Z",
+     "note": "questionable"
+    },
     {
      "player": "KC Concepcion",
      "pos": "WR",
@@ -221,6 +295,30 @@
      "note": "Head coach Todd Monken said Monday that Campbell is week-to-week with a knee injury, Chris Easterling of the Akron Beacon Journal reports."
     },
     {
+     "player": "Elgton Jenkins",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-23T23:02Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mason Graham",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:03Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Maliek Collins",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:01Z",
+     "note": "questionable"
+    },
+    {
      "player": "Quincy Williams",
      "pos": "LB",
      "status": "Questionable",
@@ -229,15 +327,39 @@
      "note": "Head coach Todd Monken said Monday that Williams is in concussion protocol, Mary Kay Cabot of The Cleveland Plain Dealer reports."
     }
    ],
-   "delta_since_last_pull": 0.12,
+   "delta_since_last_pull": 0.36,
    "new_absences": [
     {
-     "player": "KC Concepcion",
-     "pos": "WR",
+     "player": "Myles Harden",
+     "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-23T21:53Z",
-     "note": "The Browns listed Concepcion (knee) as a limited participant in Wednesday's practice."
+     "updated": "2026-12-23T23:03Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Elgton Jenkins",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-23T23:02Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Mason Graham",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:03Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Maliek Collins",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:01Z",
+     "note": "questionable"
     }
    ]
   },
@@ -322,35 +444,35 @@
    "new_absences": []
   },
   "HOU": {
-   "adj_points": 0.39,
+   "adj_points": 0.85,
    "qb_out": false,
    "absences": [
     {
-     "player": "Ed Ingram",
-     "pos": "G",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-22T20:05Z",
-     "note": "doubtful"
-    },
-    {
      "player": "Tommy Togiai",
      "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-22T00:52Z",
-     "note": "questionable"
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-23T23:12Z",
+     "note": "out"
+    },
+    {
+     "player": "Ed Ingram",
+     "pos": "G",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-23T23:09Z",
+     "note": "out"
     },
     {
      "player": "Henry To'oTo'o",
      "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-20T20:49Z",
-     "note": "To'oTo'o (shoulder) is questionable to return to Sunday's matchup against the Jaguars."
+     "status": "Out",
+     "points": 0.25,
+     "updated": "2026-12-23T23:12Z",
+     "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.46,
    "new_absences": []
   },
   "IND": {
@@ -438,25 +560,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.19,
-   "new_absences": [
-    {
-     "player": "Travis Hunter",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-23T21:26Z",
-     "note": "Hunter didn't practice Wednesday due to a thumb injury."
-    },
-    {
-     "player": "Antonio Johnson",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T21:18Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "KC": {
    "adj_points": 0.1,
@@ -475,7 +580,7 @@
    "new_absences": []
   },
   "LV": {
-   "adj_points": 0.19,
+   "adj_points": 0.26,
    "qb_out": false,
    "absences": [
     {
@@ -487,6 +592,14 @@
      "note": "Head coach Klint Kubiak said Monday that Crosby is undergoing more imaging on his right shoulder injury that he sustained during the Raiders' 31-30 loss to the "
     },
     {
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:00Z",
+     "note": "Mayer didn't practice Wednesday due to a knee injury."
+    },
+    {
      "player": "Trey Zuhn III",
      "pos": "G",
      "status": "Questionable",
@@ -495,8 +608,17 @@
      "note": "Zuhn (illness) is questionable to return to Sunday's matchup against Denver."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T23:00Z",
+     "note": "Mayer didn't practice Wednesday due to a knee injury."
+    }
+   ]
   },
   "LAC": {
    "adj_points": 0.12,
@@ -539,19 +661,19 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.26,
+   "adj_points": 0.07,
    "qb_out": false,
    "absences": [
     {
      "player": "Jonah Savaiinaea",
      "pos": "G",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-23T16:26Z",
-     "note": "doubtful"
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T22:40Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.19,
    "new_absences": []
   },
   "MIN": {
@@ -567,7 +689,7 @@
      "note": "Pierre entered concussion protocol following Sunday night's 27-24 loss to the Lions, Emily Leiker of The Minnesota Star Tribune reports."
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
@@ -623,17 +745,8 @@
      "note": "Elliss (knee) has been ruled out for the remainder of Sunday's game against the Buccaneers."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Jordyn Tyson",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-23T21:56Z",
-     "note": "Tyson was limited at Wednesday's practice due to a knee injury, Ross Jackson of WWL-TV reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYG": {
    "adj_points": 0.71,
@@ -676,9 +789,17 @@
    "new_absences": []
   },
   "NYJ": {
-   "adj_points": 0.09,
+   "adj_points": 0.21,
    "qb_out": false,
    "absences": [
+    {
+     "player": "David Bailey",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:20Z",
+     "note": "questionable"
+    },
     {
      "player": "Dylan Parham",
      "pos": "OL",
@@ -688,8 +809,17 @@
      "note": "Parham (knee) is questionable to return to Sunday's game against the Cardinals."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "David Bailey",
+     "pos": "DE",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-23T22:20Z",
+     "note": "questionable"
+    }
+   ]
   },
   "PHI": {
    "adj_points": 4.0,
@@ -708,7 +838,7 @@
    "new_absences": []
   },
   "PIT": {
-   "adj_points": 4.3,
+   "adj_points": 4.37,
    "qb_out": true,
    "absences": [
     {
@@ -726,10 +856,27 @@
      "points": 0.3,
      "updated": "2026-12-23T21:01Z",
      "note": "The Steelers placed Benton (lower leg) on injured reserve Wednesday, Teresa Varley of the Steelers' official site reports."
+    },
+    {
+     "player": "Pat Freiermuth",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T22:31Z",
+     "note": "Freiermuth didn't participate in Wednesday's practice due to a knee injury."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Pat Freiermuth",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T22:31Z",
+     "note": "Freiermuth didn't participate in Wednesday's practice due to a knee injury."
+    }
+   ]
   },
   "SF": {
    "adj_points": 0.21,
