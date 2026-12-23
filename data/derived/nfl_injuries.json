@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-23T18:00:35.813439+00:00",
-  "previous_pull": "2026-12-23T17:00:35.059678+00:00",
-  "matched_absences": 65
+  "injury_pull": "2026-12-23T20:30:38.413240+00:00",
+  "previous_pull": "2026-12-23T18:00:35.813439+00:00",
+  "matched_absences": 67
  },
  "teams": {
   "ARI": {
@@ -15,18 +15,18 @@
     {
      "player": "Jayden Williams",
      "pos": "OL",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.35,
-     "updated": "2026-12-22T01:24Z",
-     "note": "Williams (knee) will be out for the rest of the 2026 season, Darren Urban of the Cardinals' official site reports."
+     "updated": "2026-12-23T20:08Z",
+     "note": "ir"
     },
     {
      "player": "Hjalte Froholdt",
      "pos": "OL",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.35,
-     "updated": "2026-12-22T01:23Z",
-     "note": "Head coach Mike LaFleur said Monday that Froholdt will likely be sidelined for the rest of the 2026 season due to a knee injury that he sustained in the first q"
+     "updated": "2026-12-23T20:08Z",
+     "note": "ir"
     },
     {
      "player": "Isaac Seumalo",
@@ -49,7 +49,7 @@
    "new_absences": []
   },
   "ATL": {
-   "adj_points": 0.19,
+   "adj_points": 0.26,
    "qb_out": false,
    "absences": [
     {
@@ -57,20 +57,37 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-21T18:29Z",
-     "note": "Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports."
+     "updated": "2026-12-23T19:41Z",
+     "note": "London (concussion) was listed as a limited participant in Wednesday's practice, Tori McElhaney of the Falcons' official site reports."
     },
     {
      "player": "Bijan Robinson",
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-21T18:22Z",
-     "note": "Head coach Kevin Stefanski said Monday that \"there is nothing structurally wrong, nothing torn\" after Robinson left Sunday's win against the Commanders due to a"
+     "updated": "2026-12-23T20:09Z",
+     "note": "Robinson (knee) didn't practice Wednesday, Tori McElhaney of the Falcons' official site reports."
+    },
+    {
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T19:57Z",
+     "note": "Atlanta listed Pitts (foot) as a limited participant in Wednesday's practice, Josh Kendall of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-23T19:57Z",
+     "note": "Atlanta listed Pitts (foot) as a limited participant in Wednesday's practice, Josh Kendall of The Athletic reports."
+    }
+   ]
   },
   "BAL": {
    "adj_points": 0.74,
@@ -137,16 +154,16 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-23T00:32Z",
-     "note": "Burrow (ribs) was listed as limited for Tuesday's practice walkthrough, according to Charlie Goldsmith of Fox 19 Now Cincinnati."
+     "updated": "2026-12-23T19:13Z",
+     "note": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports."
     },
     {
      "player": "Chase Brown",
      "pos": "HB",
      "status": "Questionable",
      "points": 0.05,
-     "updated": "2026-12-23T00:08Z",
-     "note": "Brown (ankle) was deemed a limited participant in Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
+     "updated": "2026-12-23T18:33Z",
+     "note": "Brown (ankle) is in uniform for Wednesday's practice session, Charlie Goldsmith of Fox 19 Now Cincinnati reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -249,8 +266,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-22T21:39Z",
-     "note": "The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports."
+     "updated": "2026-12-23T17:52Z",
+     "note": "Watson (quadriceps) is on the field for the start of practice Wednesday, Matt Schneidman of The Athletic reports."
     },
     {
      "player": "Josh Jacobs",
@@ -359,6 +376,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "KC": {
+   "adj_points": 0.1,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Creed Humphrey",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-23T18:03Z",
+     "note": "questionable"
+    }
+   ],
+   "delta_since_last_pull": 0.1,
+   "new_absences": [
+    {
+     "player": "Creed Humphrey",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-23T18:03Z",
+     "note": "questionable"
+    }
+   ]
   },
   "LV": {
    "adj_points": 0.19,
@@ -585,7 +627,7 @@
    "new_absences": []
   },
   "PIT": {
-   "adj_points": 4.07,
+   "adj_points": 4.3,
    "qb_out": true,
    "absences": [
     {
@@ -599,13 +641,13 @@
     {
      "player": "Keeanu Benton",
      "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-22T00:33Z",
-     "note": "Benton was seen with a walking boot on his right leg and holding crutches after Sunday's tie versus the Ravens, Brendan Howe of SteelersNow.com reports."
+     "status": "Injured Reserve",
+     "points": 0.3,
+     "updated": "2026-12-23T19:50Z",
+     "note": "ir"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "SF": {
@@ -617,8 +659,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-18T20:21Z",
-     "note": "Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers \"doesn't seem as bad\" as his previous"
+     "updated": "2026-12-23T19:35Z",
+     "note": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
     },
     {
      "player": "Deommodore Lenoir",
@@ -665,16 +707,16 @@
      "pos": "T",
      "status": "Injured Reserve",
      "points": 0.5,
-     "updated": "2026-12-23T00:49Z",
-     "note": "Wirfs is a strong candidate for injured reserve after hurting his knee during Sunday's loss versus the Saints, Jeremy Fowler of ESPN.com reports."
+     "updated": "2026-12-23T19:50Z",
+     "note": "The Buccaneers placed Wirfs (knee) on injured reserve Wednesday."
     },
     {
      "player": "Bucky Irving",
      "pos": "RB",
      "status": "Doubtful",
      "points": 0.26,
-     "updated": "2026-12-23T17:33Z",
-     "note": "doubtful"
+     "updated": "2026-12-23T17:15Z",
+     "note": "Irving (personal/ankle) wasn't present for Wednesday's practice, Greg Auman of Fox Sports reports."
     },
     {
      "player": "Vita Vea",
@@ -682,10 +724,10 @@
      "status": "Injured Reserve",
      "points": 0.25,
      "updated": "2026-12-23T16:54Z",
-     "note": "Tampa Bay placed Vea on injured reserve Wednesday due to an unspecified injury."
+     "note": "Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
