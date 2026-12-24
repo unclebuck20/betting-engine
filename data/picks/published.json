@@ -43747,7 +43747,7 @@
    "line": 3.0,
    "price": -102,
    "book": "draftkings",
-   "why": "Pinnacle makes Broncos +3; DraftKings has +3 (-102). Our NFL model makes Broncos -1.5, 4.6 pts better than the market.",
+   "why": "Pinnacle makes Broncos +3; DraftKings has +3 (-102). Our NFL model makes Broncos -1.5, 4.5 pts better than the market.",
    "flags": []
   }
  },
@@ -44287,7 +44287,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-22T14:58:53.991025+00:00",
   "published_at": "2026-12-22T14:58:57.686082+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-22T14:58:57.686082+00:00",
@@ -44307,20 +44307,94 @@
    "price": -110,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597367P350_1",
-   "ev_pct": 2.73,
-   "confidence": 53.8
+   "ev_pct": 1.4,
+   "confidence": 53.1
+  },
+  "scout": null,
+  "latest": {
+   "tier": "pass",
+   "ev_pct": 1.4,
+   "confidence": 53.1,
+   "line": 3.5,
+   "price": -110,
+   "book": "draftkings",
+   "why": "Pinnacle makes Central Michigan +4.5; DraftKings has +3.5 (-110). Our in-season power ratings have Central Michigan 6.8 pts better than the market. The line opened +2.5 and has moved toward Marshall.",
+   "flags": [
+    "college injuries not checked yet"
+   ]
+  }
+ },
+ "6fd97de30fbff4a569670f4fd117c34f|San Diego State Aztecs": {
+  "id": "6fd97de30fbff4a569670f4fd117c34f",
+  "pick_key": "6fd97de30fbff4a569670f4fd117c34f|San Diego State Aztecs",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "thu",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "San Diego State Aztecs @ UNLV Rebels",
+  "kickoff_utc": "2026-12-25T00:00:00Z",
+  "kickoff_pt": "Thu Dec 24, 4:00 PM PST",
+  "side": "San Diego State Aztecs",
+  "opponent": "UNLV Rebels",
+  "side_is_home": false,
+  "line": 3.5,
+  "price": 100,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631809544&selectionId=3430534",
+  "fair_line": 5.0,
+  "open_line": 1.5,
+  "confidence": 51.1,
+  "ev_pct": 2.17,
+  "units": 0.5,
+  "price_floor": null,
+  "floor_text": "Only at +3.5 -104 or better",
+  "fair_source": "pinnacle",
+  "market_home_margin": 4.9,
+  "model_home_margin": 0.2,
+  "model_weight": 0.1,
+  "hours_to_kick": 6.5,
+  "signals": [
+   "steam"
+  ],
+  "why": "Pinnacle makes San Diego State +5; FanDuel has +3.5 (+100). Our in-season power ratings have San Diego State 4.7 pts better than the market. The line opened +1.5 and has moved toward UNLV.",
+  "flags": [
+   "college injuries not checked yet",
+   "sharp line moved 1.0 pts against this side recently"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-24T17:30:30.158646+00:00",
+  "published_at": "2026-12-24T17:30:35.194889+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-24T17:30:35.194889+00:00",
+    3.5,
+    100,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 3.5,
+   "price": 100,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631809544&selectionId=3430534",
+   "ev_pct": 2.17,
+   "confidence": 51.1
   },
   "scout": null,
   "latest": {
    "tier": "lean",
-   "ev_pct": 2.73,
-   "confidence": 53.8,
+   "ev_pct": 2.17,
+   "confidence": 51.1,
    "line": 3.5,
-   "price": -110,
+   "price": 100,
    "book": "fanduel",
-   "why": "Pinnacle makes Central Michigan +4.5; FanDuel has +3.5 (-110). Our in-season power ratings have Central Michigan 6.6 pts better than the market. The line opened +2.5 and has moved toward Marshall.",
+   "why": "Pinnacle makes San Diego State +5; FanDuel has +3.5 (+100). Our in-season power ratings have San Diego State 4.7 pts better than the market. The line opened +1.5 and has moved toward UNLV.",
    "flags": [
-    "college injuries not checked yet"
+    "college injuries not checked yet",
+    "sharp line moved 1.0 pts against this side recently"
    ]
   }
  }
