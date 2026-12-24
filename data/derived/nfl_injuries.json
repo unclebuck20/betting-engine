@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-24T23:00:32.011142+00:00",
-  "previous_pull": "2026-12-24T22:00:34.060897+00:00",
-  "matched_absences": 75
+  "injury_pull": "2026-12-24T23:30:29.824226+00:00",
+  "previous_pull": "2026-12-24T23:00:32.011142+00:00",
+  "matched_absences": 74
  },
  "teams": {
   "ARI": {
@@ -37,7 +37,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.09,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "ATL": {
@@ -105,7 +105,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.99,
+   "adj_points": 1.06,
    "qb_out": false,
    "absences": [
     {
@@ -141,6 +141,14 @@
      "note": "Rosengarten sustained a concussion during Sunday's game against the Steelers, Ryan Mink of the Ravens' official site reports."
     },
     {
+     "player": "Jaylinn Hawkins",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-24T23:11Z",
+     "note": "questionable"
+    },
+    {
      "player": "Kyle Hamilton",
      "pos": "S",
      "status": "Questionable",
@@ -157,8 +165,17 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Jaylinn Hawkins",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-24T23:11Z",
+     "note": "questionable"
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.19,
@@ -179,22 +196,6 @@
      "points": 0.07,
      "updated": "2026-12-23T20:37Z",
      "note": "questionable"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "CHI": {
-   "adj_points": 0.09,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Dillon Thieneman",
-     "pos": "DB",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-24T19:41Z",
-     "note": "Thieneman (concussion) is listed as questionable for Friday's game against the Packers."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -225,7 +226,7 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 0.78,
+   "adj_points": 0.71,
    "qb_out": false,
    "absences": [
     {
@@ -269,14 +270,6 @@
      "note": "questionable"
     },
     {
-     "player": "Mason Graham",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T23:03Z",
-     "note": "questionable"
-    },
-    {
      "player": "Maliek Collins",
      "pos": "DT",
      "status": "Questionable",
@@ -293,7 +286,7 @@
      "note": "Head coach Todd Monken said Monday that Williams is in concussion protocol, Mary Kay Cabot of The Cleveland Plain Dealer reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.07,
    "new_absences": []
   },
   "DAL": {
@@ -621,17 +614,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": -0.34,
-   "new_absences": [
-    {
-     "player": "Kayvon Thibodeaux",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-24T22:00Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYJ": {
    "adj_points": 0.21,
@@ -758,7 +742,7 @@
      "note": "Jobe (knee) has been ruled out for Friday's game against the Seahawks, John Boyle of the Seahawks' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.31,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TB": {
@@ -838,7 +822,14 @@
      "note": "Luvu (ankle) is listed as questionable for Saturday's game against the Vikings."
     }
    ],
-   "delta_since_last_pull": -0.18,
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "CHI": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.09,
    "new_absences": []
   }
  }
