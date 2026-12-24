@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 594,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-24T01:30:30.238657+00:00",
-  "previous_pull": "2026-12-24T00:30:25.656919+00:00",
-  "matched_absences": 83
+  "injury_pull": "2026-12-24T05:00:34.195931+00:00",
+  "previous_pull": "2026-12-24T01:30:30.238657+00:00",
+  "matched_absences": 85
  },
  "teams": {
   "ARI": {
@@ -217,8 +217,8 @@
      "pos": "HB",
      "status": "Questionable",
      "points": 0.05,
-     "updated": "2026-12-23T22:00Z",
-     "note": "Brown (ankle) was deemed a limited participant on Wednesday's injury report, Ben Baby of ESPN.com reports."
+     "updated": "2026-12-23T20:39Z",
+     "note": "Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -769,9 +769,17 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.21,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Upton Stout",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-24T02:27Z",
+     "note": "questionable"
+    },
     {
      "player": "Mike Evans",
      "pos": "WR",
@@ -779,6 +787,14 @@
      "points": 0.12,
      "updated": "2026-12-23T19:35Z",
      "note": "Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports."
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-24T02:27Z",
+     "note": "questionable"
     },
     {
      "player": "Deommodore Lenoir",
@@ -789,8 +805,25 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.21,
+   "new_absences": [
+    {
+     "player": "Upton Stout",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-24T02:27Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Dominick Puni",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-24T02:27Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.19,
