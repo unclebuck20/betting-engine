@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-12-24T22:01:03.775519+00:00",
+  "built_at": "2026-12-24T23:01:04.694946+00:00",
   "nfl_history_games": 5655,
   "cfb_history_games": 3730,
   "games": 65
@@ -1007,13 +1007,6 @@
    "fair_home_margin": 5.5,
    "best": [
     {
-     "book": "bovada",
-     "side": "away",
-     "home_line": -6.0,
-     "price": 102,
-     "ev": 0.0244
-    },
-    {
      "book": "betonlineag",
      "side": "away",
      "home_line": -6.5,
@@ -1026,6 +1019,13 @@
      "home_line": -6.5,
      "price": -104,
      "ev": 0.005
+    },
+    {
+     "book": "bovada",
+     "side": "away",
+     "home_line": -6.5,
+     "price": -105,
+     "ev": 0.0003
     }
    ]
   },
@@ -1035,28 +1035,28 @@
    "matchup": "Virginia Cavaliers @ Northwestern Wildcats",
    "kickoff_pt": "Sat Dec 26 9:00 AM PST",
    "fair_source": "sharp",
-   "fair_home_margin": 0.7,
+   "fair_home_margin": 1.5,
    "best": [
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -2.5,
+     "price": -106,
+     "ev": -0.0255
+    },
     {
      "book": "betmgm",
      "side": "away",
      "home_line": -2.5,
-     "price": -108,
-     "ev": -0.0089
+     "price": -105,
+     "ev": -0.0267
     },
     {
-     "book": "fanduel",
+     "book": "lowvig",
      "side": "away",
      "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0176
-    },
-    {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0176
+     "price": -106,
+     "ev": -0.0311
     }
    ]
   },
@@ -1066,28 +1066,28 @@
    "matchup": "James Madison Dukes @ Pittsburgh Panthers",
    "kickoff_pt": "Sat Dec 26 11:00 AM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -6.1,
+   "fair_home_margin": -6.4,
    "best": [
     {
      "book": "hardrockbet",
      "side": "away",
      "home_line": 4.5,
      "price": -105,
-     "ev": 0.0056
+     "ev": 0.0215
     },
     {
      "book": "betrivers",
      "side": "away",
      "home_line": 4.5,
      "price": -108,
-     "ev": -0.008
+     "ev": 0.0076
     },
     {
      "book": "lowvig",
      "side": "away",
      "home_line": 5.0,
      "price": -106,
-     "ev": -0.0149
+     "ev": 0.0007
     }
    ]
   },
