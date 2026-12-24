@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-12-24T14:30:35.200283+00:00",
+  "built_at": "2026-12-24T15:00:53.837935+00:00",
   "nfl_history_games": 5655,
   "cfb_history_games": 3730,
   "games": 66
@@ -12,28 +12,28 @@
    "matchup": "Houston Texans @ Philadelphia Eagles",
    "kickoff_pt": "Thu Dec 24 5:15 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -6.1,
+   "fair_home_margin": -6.0,
    "best": [
-    {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": 7.0,
-     "price": -108,
-     "ev": 0.0039
-    },
     {
      "book": "betrivers",
      "side": "home",
      "home_line": 7.0,
      "price": -109,
-     "ev": -0.0003
+     "ev": 0.0048
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": 7.0,
+     "price": -110,
+     "ev": 0.0006
     },
     {
      "book": "betmgm",
      "side": "home",
      "home_line": 7.0,
      "price": -110,
-     "ev": -0.0044
+     "ev": 0.0006
     }
    ]
   },
@@ -80,8 +80,8 @@
      "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
-     "price": 105,
-     "ev": 0.0002
+     "price": 102,
+     "ev": -0.0133
     },
     {
      "book": "hardrockbet",
@@ -105,28 +105,28 @@
    "matchup": "Los Angeles Rams @ Seattle Seahawks",
    "kickoff_pt": "Fri Dec 25 5:15 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 4.8,
+   "fair_home_margin": 4.9,
    "best": [
-    {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -102,
-     "ev": -0.0115
-    },
-    {
-     "book": "pinnacle",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -104,
-     "ev": -0.0209
-    },
     {
      "book": "espnbet",
      "side": "home",
      "home_line": -3.5,
      "price": -105,
-     "ev": -0.0221
+     "ev": -0.0122
+    },
+    {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -101,
+     "ev": -0.0167
+    },
+    {
+     "book": "pinnacle",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -103,
+     "ev": -0.0262
     }
    ]
   },
@@ -140,20 +140,20 @@
    "best": [
     {
      "book": "lowvig",
+     "side": "home",
+     "home_line": 9.0,
+     "price": -120,
+     "ev": 0.0165
+    },
+    {
+     "book": "fanduel",
      "side": "away",
      "home_line": 7.5,
      "price": -105,
      "ev": -0.0068
     },
     {
-     "book": "draftkings",
-     "side": "away",
-     "home_line": 7.5,
-     "price": -106,
-     "ev": -0.0114
-    },
-    {
-     "book": "fanduel",
+     "book": "betmgm",
      "side": "away",
      "home_line": 7.5,
      "price": -108,
@@ -177,18 +177,18 @@
      "ev": -0.0095
     },
     {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": -6.5,
-     "price": -120,
-     "ev": -0.018
-    },
-    {
      "book": "pinnacle",
      "side": "away",
      "home_line": -7.0,
      "price": -103,
      "ev": -0.0184
+    },
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -7.0,
+     "price": -105,
+     "ev": -0.027
     }
    ]
   },
@@ -233,20 +233,20 @@
    "best": [
     {
      "book": "lowvig",
-     "side": "away",
+     "side": "home",
      "home_line": 3.0,
-     "price": 104,
-     "ev": -0.022
+     "price": -114,
+     "ev": -0.0192
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 3.0,
+     "price": -114,
+     "ev": -0.0192
     },
     {
      "book": "fanduel",
-     "side": "home",
-     "home_line": 3.0,
-     "price": -115,
-     "ev": -0.0228
-    },
-    {
-     "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
      "price": -115,
@@ -266,8 +266,8 @@
      "book": "lowvig",
      "side": "home",
      "home_line": -3.0,
-     "price": -103,
-     "ev": -0.0051
+     "price": -105,
+     "ev": -0.0135
     },
     {
      "book": "pinnacle",
@@ -297,8 +297,8 @@
      "book": "lowvig",
      "side": "away",
      "home_line": 3.0,
-     "price": 101,
-     "ev": -0.011
+     "price": -101,
+     "ev": -0.0199
     },
     {
      "book": "pinnacle",
@@ -308,11 +308,11 @@
      "ev": -0.0199
     },
     {
-     "book": "fanduel",
+     "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
-     "price": -110,
-     "ev": -0.027
+     "price": -109,
+     "ev": -0.0231
     }
    ]
   },
@@ -356,6 +356,13 @@
    "fair_home_margin": 2.8,
    "best": [
     {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -2.5,
+     "price": 105,
+     "ev": -0.0118
+    },
+    {
      "book": "draftkings",
      "side": "away",
      "home_line": -3.0,
@@ -363,14 +370,7 @@
      "ev": -0.0145
     },
     {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -113,
-     "ev": -0.0237
-    },
-    {
-     "book": "lowvig",
+     "book": "pinnacle",
      "side": "away",
      "home_line": -2.5,
      "price": 102,
@@ -387,21 +387,21 @@
    "fair_home_margin": 3.2,
    "best": [
     {
-     "book": "draftkings",
-     "side": "away",
-     "home_line": -3.0,
-     "price": -112,
-     "ev": -0.0183
-    },
-    {
      "book": "lowvig",
      "side": "away",
      "home_line": -2.5,
-     "price": 109,
-     "ev": -0.0189
+     "price": 111,
+     "ev": -0.0095
     },
     {
-     "book": "fanduel",
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -3.0,
+     "price": -110,
+     "ev": -0.0107
+    },
+    {
+     "book": "pinnacle",
      "side": "home",
      "home_line": -2.5,
      "price": -120,
@@ -421,8 +421,8 @@
      "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
-     "price": 104,
-     "ev": 0.0086
+     "price": 100,
+     "ev": -0.0095
     },
     {
      "book": "betmgm",
@@ -449,18 +449,18 @@
    "fair_home_margin": -4.1,
    "best": [
     {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": 4.0,
-     "price": -110,
-     "ev": -0.0092
-    },
-    {
      "book": "betrivers",
      "side": "home",
      "home_line": 4.0,
-     "price": -110,
-     "ev": -0.0092
+     "price": -109,
+     "ev": -0.005
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": 3.5,
+     "price": -104,
+     "ev": -0.0207
     },
     {
      "book": "draftkings",
@@ -481,10 +481,10 @@
    "best": [
     {
      "book": "lowvig",
-     "side": "home",
+     "side": "away",
      "home_line": -5.5,
-     "price": -110,
-     "ev": -0.0084
+     "price": 104,
+     "ev": -0.0196
     },
     {
      "book": "pinnacle",
@@ -1004,28 +1004,28 @@
    "matchup": "Wyoming Cowboys @ Tulane Green Wave",
    "kickoff_pt": "Thu Dec 24 11:30 AM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -0.4,
+   "fair_home_margin": 0.1,
    "best": [
     {
-     "book": "fanduel",
+     "book": "espnbet",
      "side": "home",
      "home_line": 1.5,
-     "price": -110,
-     "ev": -0.0143
+     "price": -115,
+     "ev": -0.0121
     },
     {
-     "book": "lowvig",
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": 1.5,
+     "price": -115,
+     "ev": -0.0121
+    },
+    {
+     "book": "betmgm",
      "side": "home",
      "home_line": 1.0,
-     "price": -106,
-     "ev": -0.0222
-    },
-    {
-     "book": "pinnacle",
-     "side": "away",
-     "home_line": 1.5,
-     "price": 101,
-     "ev": -0.0278
+     "price": -110,
+     "ev": -0.0152
     }
    ]
   },
@@ -1035,28 +1035,28 @@
    "matchup": "San Diego State Aztecs @ UNLV Rebels",
    "kickoff_pt": "Thu Dec 24 4:00 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 3.6,
+   "fair_home_margin": 3.9,
    "best": [
     {
      "book": "fanduel",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -124,
-     "ev": -0.011
+     "side": "away",
+     "home_line": -3.5,
+     "price": -114,
+     "ev": -0.0076
     },
     {
      "book": "espnbet",
      "side": "away",
      "home_line": -3.5,
-     "price": -120,
-     "ev": -0.0154
+     "price": -115,
+     "ev": -0.0117
     },
     {
      "book": "hardrockbet",
      "side": "away",
      "home_line": -3.5,
-     "price": -120,
-     "ev": -0.0154
+     "price": -115,
+     "ev": -0.0117
     }
    ]
   },
@@ -1100,18 +1100,18 @@
    "fair_home_margin": -6.0,
    "best": [
     {
-     "book": "hardrockbet",
-     "side": "away",
-     "home_line": 4.5,
-     "price": -105,
-     "ev": -0.0
-    },
-    {
      "book": "betrivers",
      "side": "away",
      "home_line": 4.0,
-     "price": -113,
-     "ev": -0.0023
+     "price": -112,
+     "ev": 0.0018
+    },
+    {
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": 3.5,
+     "price": -120,
+     "ev": -0.0018
     },
     {
      "book": "lowvig",
@@ -1128,28 +1128,28 @@
    "matchup": "Illinois Fighting Illini @ North Carolina Tar Heels",
    "kickoff_pt": "Sat Dec 26 12:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 5.8,
+   "fair_home_margin": 6.1,
    "best": [
     {
      "book": "lowvig",
      "side": "away",
      "home_line": -6.5,
-     "price": -101,
-     "ev": -0.0137
+     "price": 109,
+     "ev": 0.0035
     },
     {
-     "book": "pinnacle",
+     "book": "betrivers",
      "side": "home",
      "home_line": -6.5,
-     "price": -108,
-     "ev": -0.0286
+     "price": -110,
+     "ev": -0.0076
     },
     {
-     "book": "fanduel",
-     "side": "away",
+     "book": "hardrockbet",
+     "side": "home",
      "home_line": -6.5,
-     "price": -105,
-     "ev": -0.0324
+     "price": -110,
+     "ev": -0.0076
     }
    ]
   },
@@ -1165,22 +1165,22 @@
      "book": "lowvig",
      "side": "home",
      "home_line": 3.5,
-     "price": -101,
-     "ev": 0.0197
+     "price": -106,
+     "ev": -0.0042
     },
     {
-     "book": "betonlineag",
+     "book": "fanduel",
      "side": "home",
      "home_line": 3.5,
-     "price": -105,
-     "ev": 0.0004
+     "price": -110,
+     "ev": -0.0218
     },
     {
-     "book": "betmgm",
+     "book": "espnbet",
      "side": "home",
      "home_line": 3.5,
-     "price": -108,
-     "ev": -0.0132
+     "price": -110,
+     "ev": -0.0218
     }
    ]
   },
@@ -1190,28 +1190,28 @@
    "matchup": "Minnesota Golden Gophers @ UCF Knights",
    "kickoff_pt": "Sat Dec 26 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 3.7,
+   "fair_home_margin": 4.4,
    "best": [
-    {
-     "book": "espnbet",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -120,
-     "ev": 0.0097
-    },
     {
      "book": "betrivers",
      "side": "home",
      "home_line": -2.5,
-     "price": -120,
-     "ev": 0.0097
+     "price": -130,
+     "ev": 0.0216
     },
     {
      "book": "hardrockbet",
      "side": "home",
      "home_line": -2.5,
-     "price": -120,
-     "ev": 0.0097
+     "price": -130,
+     "ev": 0.0216
+    },
+    {
+     "book": "espnbet",
+     "side": "home",
+     "home_line": -3.5,
+     "price": 105,
+     "ev": 0.0028
     }
    ]
   },
@@ -1231,18 +1231,18 @@
      "ev": -0.0025
     },
     {
-     "book": "fanduel",
-     "side": "away",
-     "home_line": -2.5,
-     "price": -108,
-     "ev": -0.0043
-    },
-    {
      "book": "espnbet",
      "side": "away",
-     "home_line": -2.5,
-     "price": -110,
-     "ev": -0.013
+     "home_line": -1.5,
+     "price": -105,
+     "ev": -0.0166
+    },
+    {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -1.5,
+     "price": -106,
+     "ev": -0.0212
     }
    ]
   },
@@ -1257,23 +1257,23 @@
     {
      "book": "lowvig",
      "side": "away",
-     "home_line": -5.0,
+     "home_line": -5.5,
      "price": -101,
-     "ev": -0.0069
-    },
-    {
-     "book": "betonlineag",
-     "side": "away",
-     "home_line": -5.0,
-     "price": -105,
-     "ev": -0.0254
+     "ev": 0.0095
     },
     {
      "book": "fanduel",
      "side": "away",
      "home_line": -5.5,
-     "price": -110,
-     "ev": -0.0316
+     "price": -104,
+     "ev": -0.005
+    },
+    {
+     "book": "betonlineag",
+     "side": "away",
+     "home_line": -5.5,
+     "price": -105,
+     "ev": -0.0097
     }
    ]
   },
@@ -1286,25 +1286,25 @@
    "fair_home_margin": 16.1,
    "best": [
     {
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -14.5,
+     "price": 100,
+     "ev": 0.0008
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -14.0,
+     "price": -110,
+     "ev": -0.0102
+    },
+    {
      "book": "lowvig",
      "side": "away",
      "home_line": -15.5,
      "price": -106,
      "ev": -0.0137
-    },
-    {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": -14.5,
-     "price": -106,
-     "ev": -0.0276
-    },
-    {
-     "book": "betonlineag",
-     "side": "away",
-     "home_line": -15.5,
-     "price": -110,
-     "ev": -0.0311
     }
    ]
   },
@@ -1324,18 +1324,18 @@
      "ev": -0.0079
     },
     {
-     "book": "betonlineag",
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -2.5,
+     "price": -105,
+     "ev": -0.021
+    },
+    {
+     "book": "fanduel",
      "side": "away",
      "home_line": -2.5,
      "price": -105,
      "ev": -0.0267
-    },
-    {
-     "book": "bovada",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -108,
-     "ev": -0.0342
     }
    ]
   },
@@ -1393,7 +1393,7 @@
      "ev": -0.0248
     },
     {
-     "book": "fanduel",
+     "book": "hardrockbet",
      "side": "home",
      "home_line": -7.5,
      "price": -105,
@@ -1407,28 +1407,28 @@
    "matchup": "Penn State Nittany Lions @ Kentucky Wildcats",
    "kickoff_pt": "Wed Dec 30 12:00 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 3.2,
+   "fair_home_margin": 3.7,
    "best": [
-    {
-     "book": "fanduel",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -120,
-     "ev": 0.001
-    },
-    {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -120,
-     "ev": 0.001
-    },
     {
      "book": "lowvig",
      "side": "away",
      "home_line": -3.0,
-     "price": -108,
-     "ev": -0.0241
+     "price": 104,
+     "ev": 0.0016
+    },
+    {
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -2.5,
+     "price": -125,
+     "ev": -0.0086
+    },
+    {
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -2.5,
+     "price": -125,
+     "ev": -0.0086
     }
    ]
   },
@@ -1441,25 +1441,25 @@
    "fair_home_margin": -0.9,
    "best": [
     {
+     "book": "betrivers",
+     "side": "away",
+     "home_line": 1.0,
+     "price": -110,
+     "ev": -0.0279
+    },
+    {
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": 1.5,
+     "price": -105,
+     "ev": -0.0329
+    },
+    {
      "book": "espnbet",
      "side": "away",
      "home_line": 1.5,
      "price": -105,
      "ev": -0.0329
-    },
-    {
-     "book": "pinnacle",
-     "side": "away",
-     "home_line": 1.5,
-     "price": -105,
-     "ev": -0.0329
-    },
-    {
-     "book": "bovada",
-     "side": "away",
-     "home_line": 1.0,
-     "price": -112,
-     "ev": -0.036
     }
    ]
   },
@@ -1472,25 +1472,25 @@
    "fair_home_margin": -3.7,
    "best": [
     {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": 2.5,
-     "price": -115,
-     "ev": -0.0208
-    },
-    {
      "book": "lowvig",
      "side": "away",
      "home_line": 3.0,
-     "price": -101,
-     "ev": -0.0223
+     "price": 104,
+     "ev": 0.0006
     },
     {
-     "book": "draftkings",
+     "book": "betmgm",
+     "side": "away",
+     "home_line": 2.5,
+     "price": -112,
+     "ev": -0.0086
+    },
+    {
+     "book": "betonlineag",
      "side": "away",
      "home_line": 3.0,
-     "price": -102,
-     "ev": -0.0267
+     "price": 100,
+     "ev": -0.0177
     }
    ]
   },
@@ -1510,18 +1510,18 @@
      "ev": -0.0131
     },
     {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": -4.5,
+     "price": -104,
+     "ev": -0.0273
+    },
+    {
      "book": "pinnacle",
      "side": "home",
      "home_line": -4.5,
      "price": -108,
      "ev": -0.0291
-    },
-    {
-     "book": "betonlineag",
-     "side": "away",
-     "home_line": -4.5,
-     "price": -105,
-     "ev": -0.0318
     }
    ]
   },
@@ -1534,18 +1534,18 @@
    "fair_home_margin": -0.5,
    "best": [
     {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": 1.5,
-     "price": -110,
-     "ev": -0.0189
-    },
-    {
      "book": "espnbet",
      "side": "away",
      "home_line": 1.5,
      "price": 100,
      "ev": -0.0278
+    },
+    {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": 1.5,
+     "price": -114,
+     "ev": -0.0353
     },
     {
      "book": "pinnacle",
@@ -1593,28 +1593,28 @@
    "matchup": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
    "kickoff_pt": "Fri Jan 1 9:00 AM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 11.3,
+   "fair_home_margin": 11.2,
    "best": [
-    {
-     "book": "betrivers",
-     "side": "home",
-     "home_line": -8.5,
-     "price": -110,
-     "ev": 0.0161
-    },
-    {
-     "book": "hardrockbet",
-     "side": "home",
-     "home_line": -8.5,
-     "price": -110,
-     "ev": 0.0161
-    },
     {
      "book": "espnbet",
      "side": "home",
      "home_line": -9.5,
      "price": -110,
-     "ev": 0.0006
+     "ev": -0.0018
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -9.5,
+     "price": -111,
+     "ev": -0.0061
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -9.5,
+     "price": -112,
+     "ev": -0.0103
     }
    ]
   },
@@ -1626,6 +1626,13 @@
    "fair_source": "pinnacle",
    "fair_home_margin": 18.3,
    "best": [
+    {
+     "book": "hardrockbet",
+     "side": "away",
+     "home_line": -17.5,
+     "price": -105,
+     "ev": -0.0058
+    },
     {
      "book": "betmgm",
      "side": "home",
@@ -1639,13 +1646,6 @@
      "home_line": -17.0,
      "price": -111,
      "ev": -0.0224
-    },
-    {
-     "book": "hardrockbet",
-     "side": "away",
-     "home_line": -17.5,
-     "price": -110,
-     "ev": -0.0279
     }
    ]
   },
@@ -1696,18 +1696,18 @@
      "ev": -0.0078
     },
     {
+     "book": "fanduel",
+     "side": "home",
+     "home_line": 2.5,
+     "price": 104,
+     "ev": -0.0116
+    },
+    {
      "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
      "price": -111,
      "ev": -0.0123
-    },
-    {
-     "book": "draftkings",
-     "side": "home",
-     "home_line": 3.0,
-     "price": -112,
-     "ev": -0.0162
     }
    ]
   },
@@ -1760,9 +1760,9 @@
     {
      "book": "espnbet",
      "side": "away",
-     "home_line": -10.5,
-     "price": -105,
-     "ev": -0.0075
+     "home_line": -11.5,
+     "price": -115,
+     "ev": -0.0126
     },
     {
      "book": "betonlineag",
