@@ -42890,28 +42890,34 @@
     37.5,
     -115,
     "draftkings"
+   ],
+   [
+    "2026-12-25T20:30:53.102120+00:00",
+    38.5,
+    -104,
+    "draftkings"
    ]
   ],
   "current": {
-   "line": 37.5,
-   "price": -115,
+   "line": 38.5,
+   "price": -104,
    "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695443O3750_1",
-   "ev_pct": 6.98,
-   "confidence": 54.8
+   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695443O3850_1",
+   "ev_pct": 8.8,
+   "confidence": 55.5
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 6.98,
-   "confidence": 54.8,
+   "ev_pct": 8.8,
+   "confidence": 55.5,
    "line": 38.5,
-   "price": -105,
-   "book": "fanduel",
-   "why": "Pinnacle's fair total is 37; FanDuel has Over 38.5 (-105). Our model projects 44.3 points from both offenses' efficiency and pace.",
+   "price": -104,
+   "book": "draftkings",
+   "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-104). Our model projects 44.3 points from both offenses' efficiency and pace.",
    "flags": [
-    "model total is 7.2 pts off the market; usually missing weather or injury news",
+    "model total is 6.9 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ]
   }
@@ -43559,21 +43565,21 @@
    "price": -114,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695716U5350_3",
-   "ev_pct": 11.34,
-   "confidence": 55.7
+   "ev_pct": 9.31,
+   "confidence": 54.7
   },
   "inj_check": null,
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 11.34,
-   "confidence": 55.7,
+   "ev_pct": 9.31,
+   "confidence": 54.7,
    "line": 52.5,
    "price": 100,
    "book": "fanduel",
    "why": "Pinnacle's fair total is 53; FanDuel has Under 52.5 (+100). Our model projects 46.1 points from both offenses' efficiency and pace.",
    "flags": [
-    "model total is 6.9 pts off the market; usually missing weather or injury news",
+    "model total is 7.0 pts off the market; usually missing weather or injury news",
     "totals backtest: 6+ pt disagreements went 45-54"
    ]
   }
@@ -43856,7 +43862,16 @@
    "ev_pct": 3.31,
    "confidence": 53.6
   },
-  "scout": null,
+  "scout": {
+   "verdict": "agree",
+   "reason": "DEN starters Singleton and Cooper out since Thursday, yet Pinnacle is now +2.5; BUF down three linemen; Nix and Allen healthy; light wind.",
+   "at": "2026-12-25T19:48:00Z",
+   "sources": [
+    "https://www.denverbroncos.com/news/injuryreport/injury-report-ilb-alex-singleton-and-olb-jonathon-cooper-ruled-out-2-players-questionable-for-christmas-day-game-vs-bills",
+    "https://www.buffalobills.com/news/buffalo-bills-injury-report-and-practice-squad-elevations-vs-broncos-week-16",
+    "https://www.covers.com/nfl/bills-vs-broncos-weather-forecast-week-16-dec-25-2026"
+   ]
+  },
   "latest": {
    "tier": "play",
    "ev_pct": 3.31,
@@ -43864,7 +43879,7 @@
    "line": 3.0,
    "price": -107,
    "book": "draftkings",
-   "why": "Pinnacle makes Broncos +2.5; DraftKings has +3 (-107). Our NFL model makes Broncos -1.5, 4.0 pts better than the market.",
+   "why": "Pinnacle makes Broncos +3; DraftKings has +3 (-107). Our NFL model makes Broncos -1.5, 4.2 pts better than the market.",
    "flags": []
   }
  },
