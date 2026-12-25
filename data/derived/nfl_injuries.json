@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 597,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-25T20:30:47.550587+00:00",
-  "previous_pull": "2026-12-25T19:30:39.052346+00:00",
-  "matched_absences": 66
+  "injury_pull": "2026-12-25T22:00:37.426007+00:00",
+  "previous_pull": "2026-12-25T20:30:47.550587+00:00",
+  "matched_absences": 61
  },
  "teams": {
   "ARI": {
@@ -41,16 +41,24 @@
    "new_absences": []
   },
   "ATL": {
-   "adj_points": 0.63,
+   "adj_points": 0.92,
    "qb_out": false,
    "absences": [
     {
      "player": "Drake London",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-24T18:15Z",
-     "note": "London (concussion) practiced in a limited capacity Thursday, Daniel Flick of The Atlanta Journal-Constitution reports."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-25T20:38Z",
+     "note": "London (concussion) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons&#39; official site reports."
+    },
+    {
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-25T20:39Z",
+     "note": "Robinson (knee) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports."
     },
     {
      "player": "C.J. Henderson",
@@ -59,49 +67,9 @@
      "points": 0.12,
      "updated": "2026-12-24T18:10Z",
      "note": "questionable"
-    },
-    {
-     "player": "Cameron Thomas",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-24T18:09Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Bijan Robinson",
-     "pos": "RB",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-24T18:22Z",
-     "note": "Robinson (knee) was a non-participant in Thursday's practice, per Daniel Flick of The Atlanta Journal-Constitution, but he is \"improving\" and could still play S"
-    },
-    {
-     "player": "Kyle Pitts Sr.",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-24T18:12Z",
-     "note": "Pitts (foot) was listed as a limited participant on Thursday's injury report, Daniel Flick of The Atlanta Journal-Constitution reports."
-    },
-    {
-     "player": "DeMarcco Hellams",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T20:56Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Kendal Daniels",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-24T18:32Z",
-     "note": "Daniels (Achilles) was a limited practice participant Thursday, Tori McElhaney of the Falcons' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.29,
    "new_absences": []
   },
   "BAL": {
@@ -149,11 +117,11 @@
      "note": "Hamilton (groin) is listed as questionable for Sunday's game against Cleveland."
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CAR": {
-   "adj_points": 0.19,
+   "adj_points": 0.12,
    "qb_out": false,
    "absences": [
     {
@@ -161,19 +129,11 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-24T20:04Z",
-     "note": "Coker didn't practice Thursday due to a quadriceps injury, Joe Person of The Athletic reports."
-    },
-    {
-     "player": "Damien Lewis",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T20:37Z",
-     "note": "questionable"
+     "updated": "2026-12-25T20:53Z",
+     "note": "Coker (quadriceps) is listed as questionable for Sunday's game at Pittsburgh, Sheena Quick of Fox Sports Radio 1340 reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.07,
    "new_absences": []
   },
   "CHI": {
@@ -189,17 +149,8 @@
      "note": "Jackson (back) is questionable to return to Friday's game against the Packers."
     }
    ],
-   "delta_since_last_pull": 0.09,
-   "new_absences": [
-    {
-     "player": "Jonah Jackson",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-25T20:12Z",
-     "note": "Jackson (back) is questionable to return to Friday's game against the Packers."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "CIN": {
    "adj_points": 0.12,
@@ -254,7 +205,7 @@
      "note": "Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports."
     }
    ],
-   "delta_since_last_pull": -0.03,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DAL": {
@@ -286,7 +237,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DET": {
@@ -298,12 +249,37 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-24T21:43Z",
-     "note": "St. Brown said Thursday that he has a broken rib, and his status for Monday's game versus the Giants will be dependent on \"pain tolerance,\" Tim Twentyman of the"
+     "updated": "2026-12-25T21:27Z",
+     "note": "St. Brown (ribs) was listed as limited on Friday's practice estimate."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "GB": {
+   "adj_points": 0.07,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Kevin Zeitler",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-25T21:08Z",
+     "note": "Zeitler (quadriceps) is questionable to return to Friday's game against the Texans."
+    }
+   ],
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Kevin Zeitler",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-25T21:08Z",
+     "note": "Zeitler (quadriceps) is questionable to return to Friday's game against the Texans."
+    }
+   ]
   },
   "HOU": {
    "adj_points": 0.55,
@@ -466,19 +442,19 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.07,
+   "adj_points": 0.3,
    "qb_out": false,
    "absences": [
     {
      "player": "Jonah Savaiinaea",
      "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-24T00:56Z",
-     "note": "Savaiinaea (ankle) is unlikely to play in Sunday's game against the Chargers, C. Isaiah Smalls II of the Miami Herald reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-25T21:40Z",
+     "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "MIN": {
@@ -498,7 +474,7 @@
    "new_absences": []
   },
   "NE": {
-   "adj_points": 1.19,
+   "adj_points": 1.07,
    "qb_out": false,
    "absences": [
     {
@@ -506,27 +482,19 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-25T17:20Z",
-     "note": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
-    },
-    {
-     "player": "Morgan Moses",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-23T21:22Z",
-     "note": "questionable"
+     "updated": "2026-12-25T21:27Z",
+     "note": "DeVito (chest/ribs) is listed as questionable for Sunday's game against the Jets."
     },
     {
      "player": "Rhamondre Stevenson",
      "pos": "RB",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-24T21:23Z",
-     "note": "Stevenson (knee) was listed as a limited practice participant Thursday."
+     "updated": "2026-12-25T21:19Z",
+     "note": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   },
   "NYG": {
@@ -626,16 +594,16 @@
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.42,
+   "adj_points": 0.8,
    "qb_out": false,
    "absences": [
     {
      "player": "Mike Evans",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-24T21:19Z",
-     "note": "Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-25T21:15Z",
+     "note": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
     },
     {
      "player": "Upton Stout",
@@ -662,7 +630,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.38,
    "new_absences": []
   },
   "SEA": {
@@ -682,7 +650,7 @@
    "new_absences": []
   },
   "TB": {
-   "adj_points": 1.07,
+   "adj_points": 1.11,
    "qb_out": false,
    "absences": [
     {
@@ -696,10 +664,10 @@
     {
      "player": "Bucky Irving",
      "pos": "RB",
-     "status": "Doubtful",
-     "points": 0.26,
-     "updated": "2026-12-24T19:31Z",
-     "note": "Irving (personal/ankle) remained a non-participant at Thursday's practice, Scott Smith of the Buccaneers' official site reports."
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-25T20:58Z",
+     "note": "Irving (personal/ankle) has been ruled out for Sunday's game in Atlanta, Scott Smith of the Buccaneers' official site reports."
     },
     {
      "player": "Vita Vea",
@@ -718,7 +686,7 @@
      "note": "Anzalone (ankle) did not participate in Thursday's practice."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.04,
    "new_absences": []
   },
   "TEN": {
@@ -734,7 +702,7 @@
      "note": "Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.38,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "WAS": {
