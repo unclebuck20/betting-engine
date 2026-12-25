@@ -42697,7 +42697,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-18T00:30:27.268367+00:00",
   "published_at": "2026-12-18T04:00:44.101321+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-12-18T04:00:44.101321+00:00",
@@ -43275,7 +43275,7 @@
   ],
   "odds_pulled_at": "2026-12-20T15:00:37.282051+00:00",
   "published_at": "2026-12-20T15:01:18.460541+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-12-20T15:01:18.460541+00:00",
@@ -44489,6 +44489,74 @@
     "our ratings disagree with SP+ and the market by 5 pts; likely a roster or QB change, so no model weight",
     "college injuries not checked yet"
    ]
+  }
+ },
+ "be268ce293cf4fad1c0c867a3ca4c257|Under": {
+  "id": "be268ce293cf4fad1c0c867a3ca4c257",
+  "pick_key": "be268ce293cf4fad1c0c867a3ca4c257|Under",
+  "market": "total",
+  "league": "nfl",
+  "slot": "thu",
+  "tier": "play",
+  "edges": [
+   "CIN passing vs BAL pass D: +0.07 EPA/play vs average",
+   "CIN QB faces pressure on ~17% of dropbacks"
+  ],
+  "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+  "kickoff_utc": "2027-01-01T01:15:00Z",
+  "kickoff_pt": "Thu Dec 31, 5:15 PM PST",
+  "side": "Under",
+  "opponent": "",
+  "side_is_home": false,
+  "line": 51.5,
+  "price": -115,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180056&selectionId=7017917",
+  "fair_line": 51.0,
+  "open_line": null,
+  "confidence": 56.0,
+  "ev_pct": 4.7,
+  "units": 1.5,
+  "price_floor": 49.5,
+  "floor_text": "Good to under 49.5 at -110",
+  "fair_source": "sharp",
+  "market_home_margin": 50.9,
+  "model_home_margin": 46.9,
+  "model_weight": 0.251,
+  "hours_to_kick": 165.2,
+  "signals": [],
+  "why": "BetOnline/LowVig's fair total is 51; FanDuel has Under 51.5 (-115). Our model projects 46.9 points from both offenses' efficiency and pace.",
+  "flags": [],
+  "odds_pulled_at": "2026-12-25T00:30:30.265093+00:00",
+  "published_at": "2026-12-25T04:01:11.626317+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-25T04:01:11.626317+00:00",
+    51.5,
+    -115,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 51.5,
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180056&selectionId=7017917",
+   "ev_pct": 4.7,
+   "confidence": 56.0
+  },
+  "inj_check": null,
+  "scout": null,
+  "latest": {
+   "tier": "play",
+   "ev_pct": 4.7,
+   "confidence": 56.0,
+   "line": 51.5,
+   "price": -115,
+   "book": "fanduel",
+   "why": "BetOnline/LowVig's fair total is 51; FanDuel has Under 51.5 (-115). Our model projects 46.9 points from both offenses' efficiency and pace.",
+   "flags": []
   }
  }
 }
