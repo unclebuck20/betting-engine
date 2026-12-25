@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 597,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-25T22:00:37.426007+00:00",
-  "previous_pull": "2026-12-25T20:30:47.550587+00:00",
-  "matched_absences": 61
+  "injury_pull": "2026-12-25T23:30:32.785818+00:00",
+  "previous_pull": "2026-12-25T22:00:37.426007+00:00",
+  "matched_absences": 62
  },
  "teams": {
   "ARI": {
@@ -69,7 +69,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.29,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BAL": {
@@ -133,7 +133,7 @@
      "note": "Coker (quadriceps) is listed as questionable for Sunday's game at Pittsburgh, Sheena Quick of Fox Sports Radio 1340 reports."
     }
    ],
-   "delta_since_last_pull": -0.07,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "CHI": {
@@ -225,7 +225,7 @@
    "new_absences": []
   },
   "DEN": {
-   "adj_points": 0.25,
+   "adj_points": 0.37,
    "qb_out": false,
    "absences": [
     {
@@ -235,10 +235,27 @@
      "points": 0.25,
      "updated": "2026-12-25T20:15Z",
      "note": "inactive"
+    },
+    {
+     "player": "Riley Moss",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-25T23:10Z",
+     "note": "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Riley Moss",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-25T23:10Z",
+     "note": "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
+    }
+   ]
   },
   "DET": {
    "adj_points": 0.12,
@@ -266,20 +283,11 @@
      "status": "Questionable",
      "points": 0.07,
      "updated": "2026-12-25T21:08Z",
-     "note": "Zeitler (quadriceps) is questionable to return to Friday's game against the Texans."
+     "note": "Zeitler (quadriceps) is questionable to return to Friday's game against the Bears."
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Kevin Zeitler",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-25T21:08Z",
-     "note": "Zeitler (quadriceps) is questionable to return to Friday's game against the Texans."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "HOU": {
    "adj_points": 0.55,
@@ -354,8 +362,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-24T17:35Z",
-     "note": "Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports."
+     "updated": "2026-12-25T22:42Z",
+     "note": "Head coach Liam Coen said Friday that he is \"not concerned\" about Hunter's thumb injury ahead of Sunday's game against the Cowboys, John Shipley of SI.com repor"
     },
     {
      "player": "Daniel Faalele",
@@ -454,7 +462,7 @@
      "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "MIN": {
@@ -494,7 +502,7 @@
      "note": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYG": {
@@ -546,8 +554,8 @@
      "pos": "DE",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-24T15:57Z",
-     "note": "Bailey (hamstring) will be a limited practice participant Thursday, though head coach Aaron Glenn is optimistic about the rookie's likelihood of playing Sunday "
+     "updated": "2026-12-25T23:13Z",
+     "note": "Bailey (hamstring) is listed as questionable but is expected to play against the Patriots on Sunday, Rich Cimini of ESPN.com reports."
     },
     {
      "player": "Dylan Parham",
@@ -586,15 +594,15 @@
      "pos": "TE",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-24T20:47Z",
-     "note": "Freiermuth (knee/hamstring) did not participate in Thursday's practice, Brooke Pryor of ESPN.com reports."
+     "updated": "2026-12-25T22:14Z",
+     "note": "Freiermuth (knee/hamstring) is listed as questionable for Sunday's game against the Panthers after missing practice all week."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SF": {
-   "adj_points": 0.8,
+   "adj_points": 1.26,
    "qb_out": false,
    "absences": [
     {
@@ -606,32 +614,41 @@
      "note": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
     },
     {
-     "player": "Upton Stout",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-24T02:27Z",
-     "note": "questionable"
-    },
-    {
      "player": "Dominick Puni",
      "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-24T02:27Z",
-     "note": "questionable"
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-25T21:57Z",
+     "note": "out"
     },
     {
      "player": "Deommodore Lenoir",
      "pos": "DB",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-25T21:57Z",
+     "note": "out"
+    },
+    {
+     "player": "Dre Greenlaw",
+     "pos": "LB",
      "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-22T12:23Z",
+     "points": 0.06,
+     "updated": "2026-12-25T21:59Z",
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.38,
-   "new_absences": []
+   "delta_since_last_pull": 0.46,
+   "new_absences": [
+    {
+     "player": "Dre Greenlaw",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-25T21:59Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SEA": {
    "adj_points": 0.5,
@@ -682,11 +699,11 @@
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-24T20:21Z",
-     "note": "Anzalone (ankle) did not participate in Thursday's practice."
+     "updated": "2026-12-25T22:53Z",
+     "note": "Anzalone (ankle) is listed as questionable for Sunday's game against Atlanta."
     }
    ],
-   "delta_since_last_pull": 0.04,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
