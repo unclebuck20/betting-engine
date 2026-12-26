@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 602,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-26T21:00:34.510068+00:00",
-  "previous_pull": "2026-12-26T20:49:07.587311+00:00",
-  "matched_absences": 60
+  "injury_pull": "2026-12-26T22:00:37.109594+00:00",
+  "previous_pull": "2026-12-26T21:00:34.510068+00:00",
+  "matched_absences": 59
  },
  "teams": {
   "ARI": {
@@ -103,10 +103,10 @@
     {
      "player": "Mike Green",
      "pos": "LB",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.25,
-     "updated": "2026-12-25T19:52Z",
-     "note": "Green (foot) has been ruled out for Sunday's game against the Browns."
+     "updated": "2026-12-26T21:18Z",
+     "note": "ir"
     },
     {
      "player": "Marlon Humphrey",
@@ -249,8 +249,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-26T17:17Z",
-     "note": "Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports."
+     "updated": "2026-12-26T20:52Z",
+     "note": "St. Brown (ribs) is listed as questionable for Monday's game against the Giants."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -489,43 +489,35 @@
    "new_absences": []
   },
   "NYG": {
-   "adj_points": 0.37,
+   "adj_points": 1.3,
    "qb_out": false,
    "absences": [
     {
-     "player": "Paulson Adebo",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-22T19:57Z",
-     "note": "Adebo sustained a shoulder injury in Sunday's win over the Browns, making his status for Week 16 uncertain, Dan Duggan of The Athletic reports."
-    },
-    {
      "player": "Deonte Banks",
      "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-20T18:50Z",
-     "note": "Banks is being evaluated for a potential concussion and is questionable to return to Sunday's game against the Browns, Evan Barnes of Newsday reports."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-26T21:09Z",
+     "note": "out"
+    },
+    {
+     "player": "Paulson Adebo",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-26T21:08Z",
+     "note": "out"
     },
     {
      "player": "Jon Runyan",
      "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-22T00:57Z",
-     "note": "Runyan (ankle) underwent testing Monday and is considered day-to-day, Jordan Raanan of ESPN.com reports."
-    },
-    {
-     "player": "Kayvon Thibodeaux",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-24T22:00Z",
-     "note": "questionable"
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-26T21:09Z",
+     "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.93,
    "new_absences": []
   },
   "NYJ": {
