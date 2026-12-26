@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 602,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-26T22:00:37.109594+00:00",
-  "previous_pull": "2026-12-26T21:00:34.510068+00:00",
-  "matched_absences": 59
+  "injury_pull": "2026-12-26T23:00:33.023817+00:00",
+  "previous_pull": "2026-12-26T22:00:37.109594+00:00",
+  "matched_absences": 60
  },
  "teams": {
   "ARI": {
@@ -297,7 +297,7 @@
    "new_absences": []
   },
   "IND": {
-   "adj_points": 1.05,
+   "adj_points": 1.15,
    "qb_out": false,
    "absences": [
     {
@@ -323,10 +323,27 @@
      "points": 0.25,
      "updated": "2026-12-22T19:32Z",
      "note": "The Colts placed Allen (hamstring) on injured reserve Tuesday."
+    },
+    {
+     "player": "Tanor Bortolini",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-26T22:43Z",
+     "note": "Bortolini is questionable to return to Saturday's matchup against Cincinnati due to an ankle injury."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.1,
+   "new_absences": [
+    {
+     "player": "Tanor Bortolini",
+     "pos": "C",
+     "status": "Questionable",
+     "points": 0.1,
+     "updated": "2026-12-26T22:43Z",
+     "note": "Bortolini is questionable to return to Saturday's matchup against Cincinnati due to an ankle injury."
+    }
+   ]
   },
   "JAX": {
    "adj_points": 0.56,
@@ -517,13 +534,21 @@
      "note": "out"
     }
    ],
-   "delta_since_last_pull": 0.93,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYJ": {
-   "adj_points": 0.21,
+   "adj_points": 0.42,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Dylan Parham",
+     "pos": "OL",
+     "status": "Doubtful",
+     "points": 0.3,
+     "updated": "2026-12-26T22:46Z",
+     "note": "doubtful"
+    },
     {
      "player": "David Bailey",
      "pos": "DE",
@@ -531,17 +556,9 @@
      "points": 0.12,
      "updated": "2026-12-25T23:13Z",
      "note": "Bailey (hamstring) is listed as questionable but is expected to play against the Patriots on Sunday, Rich Cimini of ESPN.com reports."
-    },
-    {
-     "player": "Dylan Parham",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-24T16:23Z",
-     "note": "Parham (knee) will be limited in practice Thursday, per head coach Aaron Glenn, Zack Rosenblatt of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.21,
    "new_absences": []
   },
   "PIT": {
