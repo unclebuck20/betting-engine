@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 602,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-26T19:00:33.267643+00:00",
-  "previous_pull": "2026-12-26T18:00:29.826157+00:00",
-  "matched_absences": 60
+  "injury_pull": "2026-12-26T19:30:34.357561+00:00",
+  "previous_pull": "2026-12-26T19:00:33.267643+00:00",
+  "matched_absences": 61
  },
  "teams": {
   "ARI": {
@@ -73,9 +73,17 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 1.36,
+   "adj_points": 1.74,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-26T19:25Z",
+     "note": "out"
+    },
     {
      "player": "Rashod Bateman",
      "pos": "WR",
@@ -85,12 +93,12 @@
      "note": "Bateman was indicted Friday by a Georgia grand jury in a domestic case stemming from a June incident, Jamison Hensley of ESPN.com reports."
     },
     {
-     "player": "Nate Wiggins",
-     "pos": "CB",
-     "status": "Doubtful",
-     "points": 0.42,
-     "updated": "2026-12-25T19:54Z",
-     "note": "Wiggins (concussion) is listed as doubtful for Sunday's game against Cleveland."
+     "player": "Jaylinn Hawkins",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-26T19:25Z",
+     "note": "out"
     },
     {
      "player": "Mike Green",
@@ -117,8 +125,17 @@
      "note": "Hamilton (groin) is listed as questionable for Sunday's game against Cleveland."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.38,
+   "new_absences": [
+    {
+     "player": "Jaylinn Hawkins",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-26T19:25Z",
+     "note": "out"
+    }
+   ]
   },
   "BUF": {
    "adj_points": 0.19,
@@ -193,8 +210,8 @@
      "pos": "HB",
      "status": "Questionable",
      "points": 0.05,
-     "updated": "2026-12-24T20:15Z",
-     "note": "Brown (ankle) is listed as questionable for Saturday's game against the Colts."
+     "updated": "2026-12-26T19:10Z",
+     "note": "Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -221,7 +238,7 @@
      "note": "Howard (knee) is considered day-to-day ahead of the Browns' Week 16 matchup with the Ravens, Daniel Oyefusi of ESPN.com reports."
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DEN": {
@@ -485,17 +502,8 @@
      "note": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Christian Gonzalez",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-26T18:17Z",
-     "note": "Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYG": {
    "adj_points": 0.37,
