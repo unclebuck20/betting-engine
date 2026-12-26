@@ -44465,7 +44465,7 @@
   "open_line": 2.5,
   "confidence": 53.8,
   "ev_pct": 5.06,
-  "units": 1.0,
+  "units": 0.5,
   "price_floor": 3.5,
   "floor_text": "Good to +3.5 at -110",
   "fair_source": "pinnacle",
@@ -44478,7 +44478,16 @@
   "flags": [
    "college injuries not checked yet"
   ],
-  "inj_check": null,
+  "inj_check": {
+   "at": "2026-12-26T15:49:33Z",
+   "text": "CMU QBs Glasser (portal) out, Flores (ankle, portal) not expected; Beamon starts. Pinnacle has moved about 3 pts on it. No key Marshall absence confirmed.",
+   "hold": false,
+   "opp_out": false,
+   "sources": [
+    "https://cmuchippewas.com/news/2026/12/24/football-preview-bowl-much-more-than-a-game-for-chippewas",
+    "https://www.wvgazettemail.com/sports/marshall_university/marshall-football-herd-chippewas-look-to-make-up-ground-in-68-ventures-bowl/article_d081a792-1b7a-4b4f-84a3-9d9b1175b7e9.html"
+   ]
+  },
   "held": false,
   "odds_pulled_at": "2026-12-22T14:58:53.991025+00:00",
   "published_at": "2026-12-22T14:58:57.686082+00:00",
@@ -44517,7 +44526,16 @@
    "ev_pct": 3.91,
    "confidence": 53.2
   },
-  "scout": null,
+  "scout": {
+   "verdict": "caution",
+   "reason": "CMU's top two QBs are gone; Beamon (19 career passes) makes first start. Ratings don't know. Pinnacle moved to 5.5, our +4.5 lags it.",
+   "at": "2026-12-26T15:49:33Z",
+   "sources": [
+    "https://cmuchippewas.com/news/2026/12/24/football-preview-bowl-much-more-than-a-game-for-chippewas",
+    "https://www.wvgazettemail.com/sports/marshall_university/marshall-football-herd-chippewas-look-to-make-up-ground-in-68-ventures-bowl/article_d081a792-1b7a-4b4f-84a3-9d9b1175b7e9.html",
+    "https://www.cbssports.com/college-football/news/marshall-central-michigan-set-for-ground-battle-in-68-ventures-bowl/"
+   ]
+  },
   "latest": {
    "tier": "play",
    "ev_pct": 3.91,
@@ -44526,9 +44544,7 @@
    "price": -105,
    "book": "fanduel",
    "why": "Pinnacle makes Central Michigan +5.5; FanDuel has +4.5 (-105). Our in-season power ratings have Central Michigan 7.6 pts better than the market. The line opened +2.5 and has moved toward Marshall.",
-   "flags": [
-    "college injuries not checked yet"
-   ]
+   "flags": []
   }
  },
  "6fd97de30fbff4a569670f4fd117c34f|San Diego State Aztecs": {
