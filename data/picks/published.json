@@ -44516,15 +44516,21 @@
     4.5,
     -105,
     "fanduel"
+   ],
+   [
+    "2026-12-26T19:01:28.242700+00:00",
+    6.5,
+    -102,
+    "draftkings"
    ]
   ],
   "current": {
-   "line": 4.5,
-   "price": -105,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631816093&selectionId=2205316",
-   "ev_pct": 2.49,
-   "confidence": 52.5
+   "line": 6.5,
+   "price": -102,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597367P650_1",
+   "ev_pct": 4.62,
+   "confidence": 52.8
   },
   "scout": {
    "verdict": "caution",
@@ -44537,14 +44543,16 @@
    ]
   },
   "latest": {
-   "tier": "lean",
-   "ev_pct": 2.49,
-   "confidence": 52.5,
-   "line": 4.5,
-   "price": -105,
-   "book": "fanduel",
-   "why": "Pinnacle makes Central Michigan +5.5; FanDuel has +4.5 (-105). Our in-season power ratings have Central Michigan 7.8 pts better than the market. The line opened +2.5 and has moved toward Marshall.",
-   "flags": []
+   "tier": "play",
+   "ev_pct": 4.62,
+   "confidence": 52.8,
+   "line": 6.5,
+   "price": -102,
+   "book": "draftkings",
+   "why": "Pinnacle makes Central Michigan +7; DraftKings has +6.5 (-102). Our in-season power ratings have Central Michigan 8.9 pts better than the market. The line opened +2.5 and has moved toward Marshall.",
+   "flags": [
+    "sharp line moved 1.1 pts against this side recently"
+   ]
   }
  },
  "6fd97de30fbff4a569670f4fd117c34f|San Diego State Aztecs": {
@@ -44844,6 +44852,82 @@
    "price": -108,
    "book": "fanduel",
    "why": "Pinnacle makes Northwestern PK; FanDuel has +1.5 (-108). Our in-season power ratings have Northwestern 4.2 pts better than the market. The line opened -1.5 and has moved toward Virginia.",
+   "flags": [
+    "college injuries not checked yet"
+   ]
+  }
+ },
+ "59f9bd5bf7d7825ad41dc7ac9d7a331d|Pittsburgh Panthers": {
+  "id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
+  "pick_key": "59f9bd5bf7d7825ad41dc7ac9d7a331d|Pittsburgh Panthers",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "sat",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "James Madison Dukes @ Pittsburgh Panthers",
+  "kickoff_utc": "2026-12-26T19:10:00Z",
+  "kickoff_pt": "Sat Dec 26, 11:10 AM PST",
+  "side": "Pittsburgh Panthers",
+  "opponent": "James Madison Dukes",
+  "side_is_home": true,
+  "line": 10.5,
+  "price": 100,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631810888&selectionId=35981654",
+  "fair_line": 13.0,
+  "open_line": 2.5,
+  "confidence": 51.1,
+  "ev_pct": 2.27,
+  "units": 0.5,
+  "price_floor": null,
+  "floor_text": "Only at +10.5 -105 or better",
+  "fair_source": "pinnacle",
+  "market_home_margin": -12.9,
+  "model_home_margin": -7.6,
+  "model_weight": 0.1,
+  "hours_to_kick": 0.1,
+  "signals": [],
+  "why": "Pinnacle makes Pittsburgh +13; FanDuel has +10.5 (+100). Our in-season power ratings have Pittsburgh 5.3 pts better than the market. The line opened +2.5 and has moved toward James Madison.",
+  "flags": [
+   "college injuries not checked yet"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-26T19:00:33.267643+00:00",
+  "published_at": "2026-12-26T19:01:28.242700+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-26T19:01:28.242700+00:00",
+    10.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "2026-12-26T19:01:28.242700+00:00",
+    11.5,
+    -108,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": 11.5,
+   "price": -108,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597365P1150_1",
+   "ev_pct": 2.27,
+   "confidence": 51.1
+  },
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 2.27,
+   "confidence": 51.1,
+   "line": 10.5,
+   "price": 100,
+   "book": "fanduel",
+   "why": "Pinnacle makes Pittsburgh +13; FanDuel has +10.5 (+100). Our in-season power ratings have Pittsburgh 5.3 pts better than the market. The line opened +2.5 and has moved toward James Madison.",
    "flags": [
     "college injuries not checked yet"
    ]

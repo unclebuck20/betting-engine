@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 602,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-26T18:00:29.826157+00:00",
-  "previous_pull": "2026-12-26T17:00:34.672099+00:00",
+  "injury_pull": "2026-12-26T19:00:33.267643+00:00",
+  "previous_pull": "2026-12-26T18:00:29.826157+00:00",
   "matched_absences": 60
  },
  "teams": {
@@ -201,7 +201,7 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 0.68,
+   "adj_points": 0.62,
    "qb_out": false,
    "absences": [
     {
@@ -219,17 +219,9 @@
      "points": 0.12,
      "updated": "2026-12-22T01:30Z",
      "note": "Howard (knee) is considered day-to-day ahead of the Browns' Week 16 matchup with the Ravens, Daniel Oyefusi of ESPN.com reports."
-    },
-    {
-     "player": "Quincy Williams",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-25T19:44Z",
-     "note": "Williams (concussion) is listed as questionable for Sunday's game against Baltimore, Chris Easterling of the Akron Beacon Journal reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.06,
    "new_absences": []
   },
   "DEN": {
@@ -465,7 +457,7 @@
    "new_absences": []
   },
   "NE": {
-   "adj_points": 1.07,
+   "adj_points": 1.19,
    "qb_out": false,
    "absences": [
     {
@@ -477,6 +469,14 @@
      "note": "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
     },
     {
+     "player": "Christian Gonzalez",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T18:17Z",
+     "note": "Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets."
+    },
+    {
      "player": "Rhamondre Stevenson",
      "pos": "RB",
      "status": "Questionable",
@@ -485,8 +485,17 @@
      "note": "Stevenson (knee) is listed as questionable for Sunday's contest against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Christian Gonzalez",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T18:17Z",
+     "note": "Gonzalez (illness) has been added to the injury report and is questionable for Sunday's game against the Jets."
+    }
+   ]
   },
   "NYG": {
    "adj_points": 0.37,
@@ -581,7 +590,7 @@
      "note": "The Steelers placed Benton (lower leg) on injured reserve Wednesday, Teresa Varley of the Steelers' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "SF": {
