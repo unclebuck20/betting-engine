@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 597,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-25T23:30:32.785818+00:00",
-  "previous_pull": "2026-12-25T22:00:37.426007+00:00",
-  "matched_absences": 62
+  "injury_pull": "2026-12-26T00:30:30.729156+00:00",
+  "previous_pull": "2026-12-25T23:30:32.785818+00:00",
+  "matched_absences": 60
  },
  "teams": {
   "ARI": {
@@ -208,22 +208,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "DAL": {
-   "adj_points": 0.12,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Cobie Durant",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-20T23:55Z",
-     "note": "Durant (concussion) has been ruled out for the remainder of Sunday's game against the Rams."
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "DEN": {
    "adj_points": 0.37,
    "qb_out": false,
@@ -245,17 +229,8 @@
      "note": "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Riley Moss",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-25T23:10Z",
-     "note": "Moss (migraine) is questionable to return to Friday's game against the Bills, Zac Stevens of TheDNVR.com reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "DET": {
    "adj_points": 0.12,
@@ -346,7 +321,7 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.63,
+   "adj_points": 0.56,
    "qb_out": false,
    "absences": [
     {
@@ -372,17 +347,9 @@
      "points": 0.09,
      "updated": "2026-12-20T20:46Z",
      "note": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
-    },
-    {
-     "player": "Antonio Johnson",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T21:18Z",
-     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.07,
    "new_absences": []
   },
   "KC": {
@@ -402,9 +369,25 @@
    "new_absences": []
   },
   "LV": {
-   "adj_points": 0.26,
+   "adj_points": 0.72,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-25T23:44Z",
+     "note": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
+    },
+    {
+     "player": "Jeremy Chinn",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-25T23:41Z",
+     "note": "out"
+    },
     {
      "player": "Maxx Crosby",
      "pos": "DE",
@@ -412,25 +395,9 @@
      "points": 0.12,
      "updated": "2026-12-24T22:17Z",
      "note": "Crosby (shoulder) did not participate in Thursday's practice, Ryan McFadden of ESPN.com reports."
-    },
-    {
-     "player": "Jeremy Chinn",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-24T22:21Z",
-     "note": "Chinn (back) didn't practice Thursday, Ryan McFadden of ESPN.com reports."
-    },
-    {
-     "player": "Michael Mayer",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-23T23:00Z",
-     "note": "Mayer didn't practice Wednesday due to a knee injury."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.46,
    "new_absences": []
   },
   "LA": {
@@ -614,6 +581,14 @@
      "note": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
     },
     {
+     "player": "Deommodore Lenoir",
+     "pos": "DB",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-25T23:20Z",
+     "note": "Lenoir (knee) has been ruled out for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
+    },
+    {
      "player": "Dominick Puni",
      "pos": "OL",
      "status": "Out",
@@ -622,33 +597,16 @@
      "note": "out"
     },
     {
-     "player": "Deommodore Lenoir",
-     "pos": "DB",
-     "status": "Out",
-     "points": 0.35,
-     "updated": "2026-12-25T21:57Z",
-     "note": "out"
-    },
-    {
      "player": "Dre Greenlaw",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-25T21:59Z",
-     "note": "questionable"
+     "updated": "2026-12-25T23:18Z",
+     "note": "Greenlaw (neck) is listed as questionable for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
     }
    ],
-   "delta_since_last_pull": 0.46,
-   "new_absences": [
-    {
-     "player": "Dre Greenlaw",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-25T21:59Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SEA": {
    "adj_points": 0.5,
@@ -659,8 +617,8 @@
      "pos": "CB",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-24T22:24Z",
-     "note": "Jobe (knee) has been ruled out for Friday's game against the Rams, John Boyle of the Seahawks' official site reports."
+     "updated": "2026-12-25T23:55Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -744,6 +702,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "DAL": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.12,
    "new_absences": []
   }
  }
