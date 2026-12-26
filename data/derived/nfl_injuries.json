@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 597,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-26T01:30:26.880455+00:00",
-  "previous_pull": "2026-12-26T00:30:30.729156+00:00",
-  "matched_absences": 60
+  "injury_pull": "2026-12-26T04:30:35.552688+00:00",
+  "previous_pull": "2026-12-26T01:30:26.880455+00:00",
+  "matched_absences": 62
  },
  "teams": {
   "ARI": {
@@ -119,6 +119,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "BUF": {
+   "adj_points": 0.12,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "DJ Moore",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T03:44Z",
+     "note": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack o"
+    }
+   ],
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "DJ Moore",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T03:44Z",
+     "note": "Moore said after Friday's 24-20 win at Denver that the Bills will \"get more detail\" on the left knee injury that he suffered during that contest, Terrin Waack o"
+    }
+   ]
   },
   "CAR": {
    "adj_points": 0.12,
@@ -373,6 +398,14 @@
    "qb_out": false,
    "absences": [
     {
+     "player": "Jeremy Chinn",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-26T02:57Z",
+     "note": "Chinn (back) is listed as out for Sunday's game versus the Titans."
+    },
+    {
      "player": "Michael Mayer",
      "pos": "TE",
      "status": "Out",
@@ -381,27 +414,19 @@
      "note": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
     },
     {
-     "player": "Jeremy Chinn",
-     "pos": "S",
-     "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-25T23:41Z",
-     "note": "out"
-    },
-    {
      "player": "Maxx Crosby",
      "pos": "DE",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-24T22:17Z",
-     "note": "Crosby (shoulder) did not participate in Thursday's practice, Ryan McFadden of ESPN.com reports."
+     "updated": "2026-12-26T01:20Z",
+     "note": "Crosby (shoulder) did not practice Friday and is listed as questionable for Sunday's game versus the Titans."
     }
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.35,
+   "adj_points": 0.47,
    "qb_out": false,
    "absences": [
     {
@@ -411,10 +436,27 @@
      "points": 0.35,
      "updated": "2026-12-17T01:58Z",
      "note": "The Rams placed McClendon (triceps) on injured reserve Wednesday."
+    },
+    {
+     "player": "Emmanuel Forbes Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T02:00Z",
+     "note": "Forbes (elbow) is questionable to return to Friday's game against the Seahawks."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Emmanuel Forbes Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-26T02:00Z",
+     "note": "Forbes (elbow) is questionable to return to Friday's game against the Seahawks."
+    }
+   ]
   },
   "MIA": {
    "adj_points": 0.3,
