@@ -42823,7 +42823,7 @@
   "flags": [],
   "odds_pulled_at": "2026-12-18T11:30:34.614516+00:00",
   "published_at": "2026-12-19T03:01:25.189887+00:00",
-  "status": "faded",
+  "status": "started",
   "history": [
    [
     "2026-12-19T03:01:25.189887+00:00",
@@ -44231,13 +44231,13 @@
    "price": -105,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695572P350_1",
-   "ev_pct": 0.24,
+   "ev_pct": 0.15,
    "confidence": 51.3
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 0.24,
+   "ev_pct": 0.15,
    "confidence": 51.3,
    "line": 3.5,
    "price": -105,
@@ -44309,18 +44309,18 @@
    "price": -115,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228781&selectionId=50208",
-   "ev_pct": 0.87,
+   "ev_pct": 0.82,
    "confidence": 54.0
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": 0.87,
+   "ev_pct": 0.82,
    "confidence": 54.0,
    "line": 3.0,
    "price": -115,
    "book": "fanduel",
-   "why": "Pinnacle makes Steelers +2.5; FanDuel has +3 (-115). Our NFL model makes Steelers -1.5, 3.6 pts better than the market.",
+   "why": "Pinnacle makes Steelers +2; FanDuel has +3 (-115). Our NFL model makes Steelers -1.5, 3.5 pts better than the market.",
    "flags": []
   }
  },
@@ -44644,6 +44644,78 @@
    "book": "fanduel",
    "why": "BetOnline/LowVig's fair total is 51; FanDuel has Under 51.5 (-115). Our model projects 46.9 points from both offenses' efficiency and pace.",
    "flags": []
+  }
+ },
+ "5baeead62b33b3045724e68cfa228992|Wake Forest Demon Deacons": {
+  "id": "5baeead62b33b3045724e68cfa228992",
+  "pick_key": "5baeead62b33b3045724e68cfa228992|Wake Forest Demon Deacons",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "fri",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "Texas Longhorns @ Wake Forest Demon Deacons",
+  "kickoff_utc": "2027-01-02T01:00:00Z",
+  "kickoff_pt": "Fri Jan 1, 5:00 PM PST",
+  "side": "Wake Forest Demon Deacons",
+  "opponent": "Texas Longhorns",
+  "side_is_home": true,
+  "line": 3.5,
+  "price": -115,
+  "book": "fanduel",
+  "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967198&selectionId=2147633",
+  "fair_line": 4.5,
+  "open_line": 3.5,
+  "confidence": 55.4,
+  "ev_pct": 3.63,
+  "units": 0.5,
+  "price_floor": 3.5,
+  "floor_text": "Good to +3.5 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": -4.3,
+  "model_home_margin": 14.5,
+  "model_weight": 0.1,
+  "hours_to_kick": 167.5,
+  "signals": [],
+  "why": "Pinnacle makes Wake Forest +4.5; FanDuel has +3.5 (-115). Our in-season power ratings have Wake Forest 18.8 pts better than the market.",
+  "flags": [
+   "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
+   "college injuries not checked yet"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2026-12-25T15:00:34.772302+00:00",
+  "published_at": "2026-12-26T01:30:32.284716+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2026-12-26T01:30:32.284716+00:00",
+    3.5,
+    -115,
+    "fanduel"
+   ]
+  ],
+  "current": {
+   "line": 3.5,
+   "price": -115,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631967198&selectionId=2147633",
+   "ev_pct": 3.63,
+   "confidence": 55.4
+  },
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 3.63,
+   "confidence": 55.4,
+   "line": 3.5,
+   "price": -115,
+   "book": "fanduel",
+   "why": "Pinnacle makes Wake Forest +4.5; FanDuel has +3.5 (-115). Our in-season power ratings have Wake Forest 18.8 pts better than the market.",
+   "flags": [
+    "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
+    "college injuries not checked yet"
+   ]
   }
  }
 }
