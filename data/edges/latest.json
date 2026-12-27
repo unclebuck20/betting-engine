@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-12-26T23:01:33.025505+00:00",
+  "built_at": "2026-12-27T00:02:03.557818+00:00",
   "nfl_history_games": 5659,
   "cfb_history_games": 3730,
   "games": 53
@@ -15,13 +15,6 @@
    "fair_home_margin": 7.5,
    "best": [
     {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": -7.0,
-     "price": 101,
-     "ev": 0.0081
-    },
-    {
      "book": "pinnacle",
      "side": "home",
      "home_line": -7.5,
@@ -29,7 +22,14 @@
      "ev": -0.0187
     },
     {
-     "book": "espnbet",
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -7.0,
+     "price": -105,
+     "ev": -0.0189
+    },
+    {
+     "book": "lowvig",
      "side": "home",
      "home_line": -7.0,
      "price": -105,
@@ -153,7 +153,7 @@
      "ev": -0.0183
     },
     {
-     "book": "betonlineag",
+     "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
      "price": -115,
@@ -173,8 +173,8 @@
      "book": "lowvig",
      "side": "away",
      "home_line": 4.0,
-     "price": -107,
-     "ev": -0.0051
+     "price": -108,
+     "ev": -0.0094
     },
     {
      "book": "pinnacle",
@@ -201,13 +201,6 @@
    "fair_home_margin": 2.3,
    "best": [
     {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": -2.5,
-     "price": 101,
-     "ev": -0.0012
-    },
-    {
      "book": "fanduel",
      "side": "away",
      "home_line": -2.5,
@@ -220,6 +213,13 @@
      "home_line": -2.5,
      "price": 100,
      "ev": -0.0061
+    },
+    {
+     "book": "lowvig",
+     "side": "away",
+     "home_line": -2.5,
+     "price": -102,
+     "ev": -0.0159
     }
    ]
   },
@@ -233,17 +233,10 @@
    "best": [
     {
      "book": "lowvig",
-     "side": "home",
-     "home_line": -2.5,
-     "price": -122,
-     "ev": -0.0226
-    },
-    {
-     "book": "lowvig",
      "side": "away",
-     "home_line": -2.5,
-     "price": 111,
-     "ev": -0.0234
+     "home_line": -3.0,
+     "price": -109,
+     "ev": -0.0189
     },
     {
      "book": "pinnacle",
@@ -251,6 +244,13 @@
      "home_line": -2.5,
      "price": 111,
      "ev": -0.0234
+    },
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -3.0,
+     "price": -101,
+     "ev": -0.0237
     }
    ]
   },
@@ -291,28 +291,28 @@
    "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
    "kickoff_pt": "Sun Dec 27 5:20 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": -4.3,
+   "fair_home_margin": -4.2,
    "best": [
     {
      "book": "betrivers",
      "side": "home",
      "home_line": 4.5,
      "price": -112,
-     "ev": 0.0029
+     "ev": 0.0102
     },
     {
      "book": "lowvig",
-     "side": "away",
-     "home_line": 4.0,
-     "price": 102,
-     "ev": -0.0112
-    },
-    {
-     "book": "pinnacle",
      "side": "home",
      "home_line": 3.5,
      "price": -101,
-     "ev": -0.0233
+     "ev": -0.0151
+    },
+    {
+     "book": "espnbet",
+     "side": "home",
+     "home_line": 4.0,
+     "price": -110,
+     "ev": -0.0164
     }
    ]
   },
@@ -328,8 +328,8 @@
      "book": "lowvig",
      "side": "home",
      "home_line": -6.0,
-     "price": -101,
-     "ev": -0.0062
+     "price": -102,
+     "ev": -0.0108
     },
     {
      "book": "pinnacle",
@@ -787,28 +787,28 @@
    "matchup": "Minnesota Golden Gophers @ UCF Knights",
    "kickoff_pt": "Sat Dec 26 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 3.7,
+   "fair_home_margin": 4.3,
    "best": [
     {
      "book": "betrivers",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -115,
-     "ev": -0.0009
-    },
-    {
-     "book": "hardrockbet",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -115,
-     "ev": -0.0009
-    },
-    {
-     "book": "lowvig",
-     "side": "away",
+     "side": "home",
      "home_line": -3.0,
-     "price": 100,
-     "ev": -0.0164
+     "price": -114,
+     "ev": -0.0011
+    },
+    {
+     "book": "betonlineag",
+     "side": "home",
+     "home_line": -3.0,
+     "price": -118,
+     "ev": -0.0156
+    },
+    {
+     "book": "draftkings",
+     "side": "home",
+     "home_line": -3.0,
+     "price": -118,
+     "ev": -0.0156
     }
    ]
   },
@@ -835,11 +835,11 @@
      "ev": -0.0166
     },
     {
-     "book": "espnbet",
+     "book": "betonlineag",
      "side": "away",
      "home_line": -1.5,
-     "price": -105,
-     "ev": -0.0166
+     "price": -107,
+     "ev": -0.0256
     }
    ]
   },
@@ -942,28 +942,28 @@
    "matchup": "Houston Cougars @ Oregon Ducks",
    "kickoff_pt": "Tue Dec 29 6:00 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 3.8,
+   "fair_home_margin": 3.9,
    "best": [
+    {
+     "book": "espnbet",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -115,
+     "ev": -0.0117
+    },
     {
      "book": "lowvig",
      "side": "home",
      "home_line": -3.0,
      "price": -111,
-     "ev": -0.0238
+     "ev": -0.0176
     },
     {
-     "book": "fanduel",
+     "book": "bovada",
      "side": "away",
      "home_line": -3.5,
-     "price": -120,
-     "ev": -0.0254
-    },
-    {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -3.5,
-     "price": -120,
-     "ev": -0.0254
+     "price": -117,
+     "ev": -0.0195
     }
    ]
   },
