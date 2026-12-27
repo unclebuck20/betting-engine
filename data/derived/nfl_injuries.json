@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 600,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-27T19:30:30.160913+00:00",
-  "previous_pull": "2026-12-27T17:00:32.262868+00:00",
-  "matched_absences": 50
+  "injury_pull": "2026-12-27T20:30:33.316957+00:00",
+  "previous_pull": "2026-12-27T19:30:30.160913+00:00",
+  "matched_absences": 53
  },
  "teams": {
   "ARI": {
@@ -73,7 +73,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 1.55,
+   "adj_points": 1.74,
    "qb_out": false,
    "absences": [
     {
@@ -107,10 +107,43 @@
      "points": 0.25,
      "updated": "2026-12-27T01:12Z",
      "note": "The Ravens placed Green (foot) on injured reserve Saturday."
+    },
+    {
+     "player": "Ronnie Stanley",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T19:54Z",
+     "note": "Stanley (ankle) is questionable to return to Sunday's game against Cleveland."
+    },
+    {
+     "player": "Kyle Hamilton",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T16:40Z",
+     "note": "Hamilton (groin) is active for Sunday's game against the Browns."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.19,
+   "new_absences": [
+    {
+     "player": "Ronnie Stanley",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T19:54Z",
+     "note": "Stanley (ankle) is questionable to return to Sunday's game against Cleveland."
+    },
+    {
+     "player": "Kyle Hamilton",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T16:40Z",
+     "note": "Hamilton (groin) is active for Sunday's game against the Browns."
+    }
+   ]
   },
   "BUF": {
    "adj_points": 0.19,
@@ -145,21 +178,12 @@
      "pos": "G",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-27T19:14Z",
-     "note": "Lewis (knee) is questionable to return to Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports."
+     "updated": "2026-12-27T19:47Z",
+     "note": "Lewis (knee) has been ruled out for the rest of Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports."
     }
    ],
-   "delta_since_last_pull": 0.07,
-   "new_absences": [
-    {
-     "player": "Damien Lewis",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-27T19:14Z",
-     "note": "Lewis (knee) is questionable to return to Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "CHI": {
    "adj_points": 0.09,
@@ -329,52 +353,36 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "KC": {
-   "adj_points": 0.1,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Creed Humphrey",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-23T18:03Z",
-     "note": "questionable"
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "LV": {
-   "adj_points": 0.72,
+   "adj_points": 1.1,
    "qb_out": false,
    "absences": [
     {
-     "player": "Jeremy Chinn",
-     "pos": "S",
+     "player": "Maxx Crosby",
+     "pos": "DE",
      "status": "Out",
-     "points": 0.3,
-     "updated": "2026-12-26T02:57Z",
-     "note": "Chinn (back) is listed as out for Sunday's game versus the Titans."
+     "points": 0.5,
+     "updated": "2026-12-27T19:39Z",
+     "note": "Crosby (shoulder) is inactive for Sunday's game against the Titans."
     },
     {
      "player": "Michael Mayer",
      "pos": "TE",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-25T23:44Z",
-     "note": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports."
+     "updated": "2026-12-27T19:38Z",
+     "note": "inactive"
     },
     {
-     "player": "Maxx Crosby",
-     "pos": "DE",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-26T01:20Z",
-     "note": "Crosby (shoulder) did not practice Friday and is listed as questionable for Sunday's game versus the Titans."
+     "player": "Jeremy Chinn",
+     "pos": "S",
+     "status": "Out",
+     "points": 0.3,
+     "updated": "2026-12-27T19:38Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.38,
    "new_absences": []
   },
   "LA": {
@@ -394,7 +402,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.48,
+   "adj_points": 0.36,
    "qb_out": false,
    "absences": [
     {
@@ -406,14 +414,6 @@
      "note": "inactive"
     },
     {
-     "player": "Jason Marshall Jr.",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-27T19:20Z",
-     "note": "Marshall (shoulder) is questionable to return to Sunday's game against the Chargers."
-    },
-    {
      "player": "Jacob Rodriguez",
      "pos": "LB",
      "status": "Questionable",
@@ -422,23 +422,31 @@
      "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": 0.18,
-   "new_absences": [
+   "delta_since_last_pull": -0.12,
+   "new_absences": []
+  },
+  "NE": {
+   "adj_points": 0.06,
+   "qb_out": false,
+   "absences": [
     {
-     "player": "Jason Marshall Jr.",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-27T19:20Z",
-     "note": "Marshall (shoulder) is questionable to return to Sunday's game against the Chargers."
-    },
-    {
-     "player": "Jacob Rodriguez",
+     "player": "Christian Elliss",
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-27T19:19Z",
-     "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
+     "updated": "2026-12-27T20:10Z",
+     "note": "Elliss (head) is questionable to return to Sunday's game against the Jets."
+    }
+   ],
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Christian Elliss",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T20:10Z",
+     "note": "Elliss (head) is questionable to return to Sunday's game against the Jets."
     }
    ]
   },
@@ -483,8 +491,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-27T18:45Z",
-     "note": "Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury."
+     "updated": "2026-12-27T19:51Z",
+     "note": "Smith (knee) won't return to Sunday's game against the Patriots."
     },
     {
      "player": "Dylan Parham",
@@ -495,20 +503,11 @@
      "note": "Parham (knee) is listed as inactive for Sunday's game versus the Patriots."
     }
    ],
-   "delta_since_last_pull": 1.0,
-   "new_absences": [
-    {
-     "player": "Geno Smith",
-     "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-27T18:45Z",
-     "note": "Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "PIT": {
-   "adj_points": 4.6,
+   "adj_points": 4.72,
    "qb_out": true,
    "absences": [
     {
@@ -534,13 +533,30 @@
      "points": 0.3,
      "updated": "2026-12-23T21:01Z",
      "note": "The Steelers placed Benton (lower leg) on injured reserve Wednesday, Teresa Varley of the Steelers' official site reports."
+    },
+    {
+     "player": "Jamel Dean",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T20:05Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Jamel Dean",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T20:05Z",
+     "note": "questionable"
+    }
+   ]
   },
   "SF": {
-   "adj_points": 1.26,
+   "adj_points": 1.2,
    "qb_out": false,
    "absences": [
     {
@@ -548,39 +564,31 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-25T21:15Z",
-     "note": "Evans (Achilles) has been ruled out for Sunday's game at Kansas City, Matt Maiocco of NBC Sports Bay Area reports."
+     "updated": "2026-12-27T20:02Z",
+     "note": "inactive"
     },
     {
      "player": "Dominick Puni",
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-26T04:46Z",
-     "note": "Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports."
+     "updated": "2026-12-27T20:02Z",
+     "note": "inactive"
     },
     {
      "player": "Deommodore Lenoir",
      "pos": "DB",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-25T23:20Z",
-     "note": "Lenoir (knee) has been ruled out for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
-    },
-    {
-     "player": "Dre Greenlaw",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-25T23:18Z",
-     "note": "Greenlaw (neck) is listed as questionable for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports."
+     "updated": "2026-12-27T20:02Z",
+     "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": -0.06,
    "new_absences": []
   },
   "TB": {
-   "adj_points": 1.05,
+   "adj_points": 1.23,
    "qb_out": false,
    "absences": [
     {
@@ -606,10 +614,43 @@
      "points": 0.25,
      "updated": "2026-12-23T16:54Z",
      "note": "Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports."
+    },
+    {
+     "player": "Jacob Parrish",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T20:09Z",
+     "note": "Parrish (concussion) has been ruled out for the rest of Sunday's game against the Falcons."
+    },
+    {
+     "player": "Josiah Trotter",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T19:58Z",
+     "note": "Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.18,
+   "new_absences": [
+    {
+     "player": "Jacob Parrish",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T20:09Z",
+     "note": "Parrish (concussion) has been ruled out for the rest of Sunday's game against the Falcons."
+    },
+    {
+     "player": "Josiah Trotter",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T19:58Z",
+     "note": "Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons."
+    }
+   ]
   },
   "TEN": {
    "adj_points": 0.5,
@@ -620,8 +661,8 @@
      "pos": "WR",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-25T20:04Z",
-     "note": "Tate (ankle) has been ruled out for Sunday's game against the Raiders, Jim Wyatt of the Titans' official site reports."
+     "updated": "2026-12-27T19:40Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -641,6 +682,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "KC": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.1,
    "new_absences": []
   }
  }
