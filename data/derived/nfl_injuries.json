@@ -3,13 +3,13 @@
   "season": 2026,
   "starters_identified": 600,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-27T20:30:33.316957+00:00",
-  "previous_pull": "2026-12-27T19:30:30.160913+00:00",
-  "matched_absences": 53
+  "injury_pull": "2026-12-27T22:00:31.771903+00:00",
+  "previous_pull": "2026-12-27T20:30:33.316957+00:00",
+  "matched_absences": 57
  },
  "teams": {
   "ARI": {
-   "adj_points": 1.0,
+   "adj_points": 1.06,
    "qb_out": false,
    "absences": [
     {
@@ -35,10 +35,27 @@
      "points": 0.3,
      "updated": "2026-12-27T17:01Z",
      "note": "Williams (knee) is inactive for Sunday's game against the Saints."
+    },
+    {
+     "player": "Josh Sweat",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T21:08Z",
+     "note": "Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.06,
+   "new_absences": [
+    {
+     "player": "Josh Sweat",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T21:08Z",
+     "note": "Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints."
+    }
+   ]
   },
   "ATL": {
    "adj_points": 1.3,
@@ -121,29 +138,12 @@
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-27T16:40Z",
-     "note": "Hamilton (groin) is active for Sunday's game against the Browns."
+     "updated": "2026-12-27T20:22Z",
+     "note": "Hamilton (groin) has been ruled out for the rest of Sunday's game against the Browns, Sam Cohn of The Baltimore Sun reports."
     }
    ],
-   "delta_since_last_pull": 0.19,
-   "new_absences": [
-    {
-     "player": "Ronnie Stanley",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-27T19:54Z",
-     "note": "Stanley (ankle) is questionable to return to Sunday's game against Cleveland."
-    },
-    {
-     "player": "Kyle Hamilton",
-     "pos": "S",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-27T16:40Z",
-     "note": "Hamilton (groin) is active for Sunday's game against the Browns."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "BUF": {
    "adj_points": 0.19,
@@ -218,7 +218,7 @@
    "new_absences": []
   },
   "CLE": {
-   "adj_points": 0.5,
+   "adj_points": 0.57,
    "qb_out": false,
    "absences": [
     {
@@ -228,10 +228,27 @@
      "points": 0.5,
      "updated": "2026-12-27T16:36Z",
      "note": "inactive"
+    },
+    {
+     "player": "Maliek Collins",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T21:27Z",
+     "note": "Collins (ankle) is questionable to return to Sunday's game against the Ravens, Kelsey Russo of the Browns' official site reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Maliek Collins",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T21:27Z",
+     "note": "Collins (ankle) is questionable to return to Sunday's game against the Ravens, Kelsey Russo of the Browns' official site reports."
+    }
+   ]
   },
   "DEN": {
    "adj_points": 0.12,
@@ -354,7 +371,7 @@
    "new_absences": []
   },
   "LV": {
-   "adj_points": 1.1,
+   "adj_points": 1.22,
    "qb_out": false,
    "absences": [
     {
@@ -380,10 +397,27 @@
      "points": 0.3,
      "updated": "2026-12-27T19:38Z",
      "note": "inactive"
+    },
+    {
+     "player": "Taron Johnson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T21:44Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.38,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Taron Johnson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T21:44Z",
+     "note": "questionable"
+    }
+   ]
   },
   "LA": {
    "adj_points": 0.12,
@@ -422,7 +456,7 @@
      "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
@@ -434,21 +468,12 @@
      "pos": "LB",
      "status": "Questionable",
      "points": 0.06,
-     "updated": "2026-12-27T20:10Z",
-     "note": "Elliss (head) is questionable to return to Sunday's game against the Jets."
+     "updated": "2026-12-27T20:29Z",
+     "note": "Elliss (head) has been ruled out for the rest of Sunday's game against the Jets."
     }
    ],
-   "delta_since_last_pull": 0.06,
-   "new_absences": [
-    {
-     "player": "Christian Elliss",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-27T20:10Z",
-     "note": "Elliss (head) is questionable to return to Sunday's game against the Jets."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "NYG": {
    "adj_points": 1.3,
@@ -491,8 +516,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-27T19:51Z",
-     "note": "Smith (knee) won't return to Sunday's game against the Patriots."
+     "updated": "2026-12-27T21:25Z",
+     "note": "Jets head coach Aaron Glenn said after Sunday's 34-0 win over the Patriots that Smith (knee) is likely dealing with an MCL injury, but the quarterback will unde"
     },
     {
      "player": "Dylan Parham",
@@ -539,21 +564,12 @@
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-27T20:05Z",
-     "note": "questionable"
+     "updated": "2026-12-27T20:56Z",
+     "note": "Dean (quadriceps) has been ruled out for the remainder of Sunday's game against the Panthers, Alan Saunders of SteelersNow.com reports."
     }
    ],
-   "delta_since_last_pull": 0.12,
-   "new_absences": [
-    {
-     "player": "Jamel Dean",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-27T20:05Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "SF": {
    "adj_points": 1.2,
@@ -584,7 +600,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TB": {
@@ -632,28 +648,11 @@
      "note": "Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons."
     }
    ],
-   "delta_since_last_pull": 0.18,
-   "new_absences": [
-    {
-     "player": "Jacob Parrish",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-27T20:09Z",
-     "note": "Parrish (concussion) has been ruled out for the rest of Sunday's game against the Falcons."
-    },
-    {
-     "player": "Josiah Trotter",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-27T19:58Z",
-     "note": "Trotter (knee) has been ruled out for the remainder of Sunday's game against the Falcons."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "TEN": {
-   "adj_points": 0.5,
+   "adj_points": 0.62,
    "qb_out": false,
    "absences": [
     {
@@ -663,10 +662,27 @@
      "points": 0.5,
      "updated": "2026-12-27T19:40Z",
      "note": "inactive"
+    },
+    {
+     "player": "Cor'Dale Flott",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T21:39Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Cor'Dale Flott",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T21:39Z",
+     "note": "questionable"
+    }
+   ]
   },
   "WAS": {
    "adj_points": 0.5,
@@ -682,13 +698,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "KC": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.1,
    "new_absences": []
   }
  }
