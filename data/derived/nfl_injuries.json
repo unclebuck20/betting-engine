@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 600,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-27T17:00:32.262868+00:00",
-  "previous_pull": "2026-12-27T16:00:32.731170+00:00",
-  "matched_absences": 46
+  "injury_pull": "2026-12-27T19:30:30.160913+00:00",
+  "previous_pull": "2026-12-27T17:00:32.262868+00:00",
+  "matched_absences": 50
  },
  "teams": {
   "ARI": {
@@ -33,11 +33,11 @@
      "pos": "S",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-27T16:33Z",
-     "note": "inactive"
+     "updated": "2026-12-27T17:01Z",
+     "note": "Williams (knee) is inactive for Sunday's game against the Saints."
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "ATL": {
@@ -45,16 +45,16 @@
    "qb_out": false,
    "absences": [
     {
-     "player": "Drake London",
-     "pos": "WR",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-27T16:43Z",
-     "note": "inactive"
-    },
-    {
      "player": "C.J. Henderson",
      "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-27T17:19Z",
+     "note": "Henderson (ankle) is inactive for Sunday's game against the Buccaneers."
+    },
+    {
+     "player": "Drake London",
+     "pos": "WR",
      "status": "Out",
      "points": 0.5,
      "updated": "2026-12-27T16:43Z",
@@ -69,7 +69,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": 0.38,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BAL": {
@@ -97,8 +97,8 @@
      "pos": "S",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-27T16:33Z",
-     "note": "inactive"
+     "updated": "2026-12-26T23:07Z",
+     "note": "Hawkins (back) has been ruled out for Sunday's clash against Cleveland."
     },
     {
      "player": "Mike Green",
@@ -109,7 +109,7 @@
      "note": "The Ravens placed Green (foot) on injured reserve Saturday."
     }
    ],
-   "delta_since_last_pull": -0.19,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BUF": {
@@ -135,6 +135,31 @@
    ],
    "delta_since_last_pull": 0.0,
    "new_absences": []
+  },
+  "CAR": {
+   "adj_points": 0.07,
+   "qb_out": false,
+   "absences": [
+    {
+     "player": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T19:14Z",
+     "note": "Lewis (knee) is questionable to return to Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports."
+    }
+   ],
+   "delta_since_last_pull": 0.07,
+   "new_absences": [
+    {
+     "player": "Damien Lewis",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-27T19:14Z",
+     "note": "Lewis (knee) is questionable to return to Sunday's game against the Steelers, Alex Zietlow of The Charlotte Observer reports."
+    }
+   ]
   },
   "CHI": {
    "adj_points": 0.09,
@@ -181,7 +206,7 @@
      "note": "inactive"
     }
    ],
-   "delta_since_last_pull": -0.12,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DEN": {
@@ -210,7 +235,7 @@
      "status": "Questionable",
      "points": 0.12,
      "updated": "2026-12-27T16:33Z",
-     "note": "St. Brown (ribs) believes he can play in Monday night's game against the Giants, per Adam Schefter of ESPN, but the Lions still aren't sure the star wideout wil"
+     "note": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wid"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -369,7 +394,7 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.3,
+   "adj_points": 0.48,
    "qb_out": false,
    "absences": [
     {
@@ -379,10 +404,43 @@
      "points": 0.3,
      "updated": "2026-12-27T16:35Z",
      "note": "inactive"
+    },
+    {
+     "player": "Jason Marshall Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T19:20Z",
+     "note": "Marshall (shoulder) is questionable to return to Sunday's game against the Chargers."
+    },
+    {
+     "player": "Jacob Rodriguez",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T19:19Z",
+     "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.18,
+   "new_absences": [
+    {
+     "player": "Jason Marshall Jr.",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-27T19:20Z",
+     "note": "Marshall (shoulder) is questionable to return to Sunday's game against the Chargers."
+    },
+    {
+     "player": "Jacob Rodriguez",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-27T19:19Z",
+     "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
+    }
+   ]
   },
   "NYG": {
    "adj_points": 1.3,
@@ -417,20 +475,37 @@
    "new_absences": []
   },
   "NYJ": {
-   "adj_points": 0.35,
+   "adj_points": 1.35,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Geno Smith",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-27T18:45Z",
+     "note": "Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury."
+    },
     {
      "player": "Dylan Parham",
      "pos": "OL",
      "status": "Out",
      "points": 0.35,
-     "updated": "2026-12-27T02:13Z",
-     "note": "Parham (knee) has been downgraded from questionable to doubtful for Sunday's game against the Patriots."
+     "updated": "2026-12-27T17:30Z",
+     "note": "Parham (knee) is listed as inactive for Sunday's game versus the Patriots."
     }
    ],
-   "delta_since_last_pull": -0.07,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Geno Smith",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-27T18:45Z",
+     "note": "Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury."
+    }
+   ]
   },
   "PIT": {
    "adj_points": 4.6,
@@ -533,7 +608,7 @@
      "note": "Head coach Todd Bowles said that Vea was placed on injured reserve Wednesday due to a knee injury, Brianna Dix of the Buccaneers' official site reports."
     }
    ],
-   "delta_since_last_pull": -0.06,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "TEN": {
@@ -566,20 +641,6 @@
     }
    ],
    "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
-  "CAR": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -0.12,
-   "new_absences": []
-  },
-  "NE": {
-   "adj_points": 0.0,
-   "qb_out": false,
-   "absences": [],
-   "delta_since_last_pull": -1.19,
    "new_absences": []
   }
  }
