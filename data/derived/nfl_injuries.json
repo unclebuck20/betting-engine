@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 588,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-28T21:00:38.470700+00:00",
-  "previous_pull": "2026-12-28T20:00:33.969364+00:00",
-  "matched_absences": 44
+  "injury_pull": "2026-12-28T23:30:51.138642+00:00",
+  "previous_pull": "2026-12-28T21:00:38.470700+00:00",
+  "matched_absences": 46
  },
  "teams": {
   "ATL": {
@@ -185,8 +185,8 @@
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-27T16:33Z",
-     "note": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wid"
+     "updated": "2026-12-28T22:32Z",
+     "note": "According to Tom Pelissero of Netflix, St. Brown (ribs) has a \"good chance\" to play Monday night against the Giants."
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -325,11 +325,11 @@
      "note": "Johnson (concussion) has been ruled out for the remainder of Sunday's game against the Titans, Sam Warren of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.3,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
-   "adj_points": 0.12,
+   "adj_points": 0.28,
    "qb_out": false,
    "absences": [
     {
@@ -337,24 +337,57 @@
      "pos": "CB",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-26T02:00Z",
-     "note": "Forbes (elbow) is questionable to return to Friday's game against the Seahawks."
+     "updated": "2026-12-28T22:38Z",
+     "note": "Forbes sustained a dislocated elbow in Friday's 20-13 loss to the Seahawks, Cameron DaSilva of Rams Wire reports."
+    },
+    {
+     "player": "David Quessenberry",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-28T21:42Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Colby Parkinson",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-28T23:06Z",
+     "note": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today repo"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.16,
+   "new_absences": [
+    {
+     "player": "David Quessenberry",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-28T21:42Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Colby Parkinson",
+     "pos": "TE",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-28T23:06Z",
+     "note": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today repo"
+    }
+   ]
   },
   "MIA": {
-   "adj_points": 1.06,
-   "qb_out": false,
+   "adj_points": 4.06,
+   "qb_out": true,
    "absences": [
     {
      "player": "Malik Willis",
      "pos": "QB",
-     "status": "Questionable",
-     "points": 1.0,
-     "updated": "2026-12-28T17:50Z",
-     "note": "Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis -- who previously dealt with a groin injury -- is \"sore,\" adding that "
+     "status": "Out",
+     "points": 4.0,
+     "updated": "2026-12-28T22:05Z",
+     "note": "Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports."
     },
     {
      "player": "Jacob Rodriguez",
@@ -365,7 +398,7 @@
      "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 3.0,
    "new_absences": []
   },
   "NE": {
@@ -441,8 +474,8 @@
      "pos": "QB",
      "status": "Out",
      "points": 4.0,
-     "updated": "2026-12-28T18:41Z",
-     "note": "out"
+     "updated": "2026-12-28T21:58Z",
+     "note": "Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports."
     },
     {
      "player": "Pat Freiermuth",
