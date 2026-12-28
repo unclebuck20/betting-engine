@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2026-12-28T00:30:36.860686+00:00",
+  "built_at": "2026-12-28T04:01:06.088145+00:00",
   "odds_pulled_at": {
    "nfl": "2026-12-28T00:30:30.831408+00:00",
    "cfb": "2026-12-27T15:00:35.698149+00:00"
@@ -28,230 +28,6 @@
   "cfb_week": 15
  },
  "board": {
-  "snf": {
-   "games": 2,
-   "passed": 2,
-   "best_pass": {
-    "id": "b1c4ec04c3398a9efa25492000858384",
-    "pick_key": "b1c4ec04c3398a9efa25492000858384|Under",
-    "market": "total",
-    "league": "nfl",
-    "slot": "snf",
-    "tier": "pass",
-    "edges": [
-     "JAX passing vs DAL pass D: +0.06 EPA/play vs average"
-    ],
-    "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-    "kickoff_utc": "2026-12-28T01:20:00Z",
-    "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
-    "side": "Under",
-    "opponent": "",
-    "side_is_home": false,
-    "line": 56.5,
-    "price": -105,
-    "book": "draftkings",
-    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695572U5650_3",
-    "fair_line": 57.5,
-    "open_line": null,
-    "confidence": 54.5,
-    "ev_pct": 6.49,
-    "units": 0.0,
-    "price_floor": 56.0,
-    "floor_text": "Good to under 56 at -110",
-    "fair_source": "pinnacle",
-    "market_home_margin": 57.4,
-    "model_home_margin": 47.4,
-    "model_weight": 0.175,
-    "hours_to_kick": 0.8,
-    "signals": [],
-    "why": "Pinnacle's fair total is 57.5; DraftKings has Under 56.5 (-105). Our model projects 47.4 points from both offenses' efficiency and pace.",
-    "flags": [
-     "model total is 10.0 pts off the market; usually missing weather or injury news",
-     "totals backtest: 6+ pt disagreements went 45-54"
-    ],
-    "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
-   },
-   "cap_applied_from": null,
-   "picks": [
-    {
-     "id": "b1c4ec04c3398a9efa25492000858384",
-     "pick_key": "b1c4ec04c3398a9efa25492000858384|Jacksonville Jaguars",
-     "market": "spread",
-     "league": "nfl",
-     "slot": "snf",
-     "tier": "lean",
-     "edges": [
-      "JAX passing vs DAL pass D: +0.06 EPA/play vs average"
-     ],
-     "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-     "kickoff_utc": "2026-12-28T01:20:00Z",
-     "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
-     "side": "Jacksonville Jaguars",
-     "opponent": "Dallas Cowboys",
-     "side_is_home": false,
-     "line": -3.5,
-     "price": -110,
-     "book": "fanduel",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228821&selectionId=50207",
-     "fair_line": -4.5,
-     "open_line": null,
-     "confidence": 56.0,
-     "ev_pct": 6.91,
-     "units": 0.5,
-     "price_floor": -4.0,
-     "floor_text": "Good to -4 at -110",
-     "fair_source": "pinnacle",
-     "market_home_margin": -4.3,
-     "model_home_margin": -1.2,
-     "model_weight": 0.174,
-     "hours_to_kick": 132.8,
-     "signals": [
-      "injury_news"
-     ],
-     "why": "Pinnacle makes Jaguars -4.5; FanDuel has -3.5 (-110). Our NFL model makes Jaguars -1, 3.1 pts worse than the market. JAX: new injury news since our last check is worth ~1.5 pts the sharp line hasn't absorbed yet.",
-     "flags": [
-      "our NFL model leans the other way by 3.1 pts"
-     ],
-     "inj_check": null,
-     "held": false,
-     "odds_pulled_at": "2026-12-22T00:30:33.759034+00:00",
-     "published_at": "2026-12-22T12:30:34.867247+00:00",
-     "status": "faded",
-     "history": [
-      [
-       "2026-12-22T12:30:34.867247+00:00",
-       -3.5,
-       -110,
-       "fanduel"
-      ],
-      [
-       "2026-12-22T14:58:57.686082+00:00",
-       -3.5,
-       -112,
-       "fanduel"
-      ],
-      [
-       "2026-12-23T11:01:38.555028+00:00",
-       -3.5,
-       -114,
-       "draftkings"
-      ],
-      [
-       "2026-12-27T15:01:41.572305+00:00",
-       -3.0,
-       -118,
-       "draftkings"
-      ],
-      [
-       "2026-12-28T00:30:36.860686+00:00",
-       -3.0,
-       -116,
-       "draftkings"
-      ]
-     ],
-     "current": {
-      "line": -3.0,
-      "price": -116,
-      "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695572N300_3",
-      "ev_pct": null,
-      "confidence": null
-     },
-     "scout": null,
-     "latest": {
-      "tier": "lean",
-      "ev_pct": 6.91,
-      "confidence": 56.0,
-      "line": -3.5,
-      "price": -110,
-      "book": "fanduel",
-      "why": "Pinnacle makes Jaguars -4.5; FanDuel has -3.5 (-110). Our NFL model makes Jaguars -1, 3.1 pts worse than the market. JAX: new injury news since our last check is worth ~1.5 pts the sharp line hasn't absorbed yet.",
-      "flags": [
-       "our NFL model leans the other way by 3.1 pts"
-      ]
-     }
-    },
-    {
-     "id": "b1c4ec04c3398a9efa25492000858384",
-     "pick_key": "b1c4ec04c3398a9efa25492000858384|Dallas Cowboys",
-     "market": "spread",
-     "league": "nfl",
-     "slot": "snf",
-     "tier": "play",
-     "edges": [],
-     "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-     "kickoff_utc": "2026-12-28T01:20:00Z",
-     "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
-     "side": "Dallas Cowboys",
-     "opponent": "Jacksonville Jaguars",
-     "side_is_home": true,
-     "line": 4.5,
-     "price": -114,
-     "book": "draftkings",
-     "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695572P450_1",
-     "fair_line": 4.5,
-     "open_line": null,
-     "confidence": 55.5,
-     "ev_pct": 4.24,
-     "units": 1.0,
-     "price_floor": 4.0,
-     "floor_text": "Good to +4 at -110",
-     "fair_source": "pinnacle",
-     "market_home_margin": -4.5,
-     "model_home_margin": -0.6,
-     "model_weight": 0.245,
-     "hours_to_kick": 157.8,
-     "signals": [],
-     "why": "Pinnacle makes Cowboys +4.5; DraftKings has +4.5 (-114). Our NFL model makes Cowboys +0.5, 3.9 pts better than the market.",
-     "flags": [],
-     "inj_check": null,
-     "held": false,
-     "odds_pulled_at": "2026-12-21T11:30:37.340837+00:00",
-     "published_at": "2026-12-21T11:30:54.533663+00:00",
-     "status": "moved",
-     "history": [
-      [
-       "2026-12-21T11:30:54.533663+00:00",
-       4.5,
-       -114,
-       "draftkings"
-      ],
-      [
-       "2026-12-21T23:30:40.627242+00:00",
-       3.5,
-       -105,
-       "draftkings"
-      ],
-      [
-       "2026-12-27T15:01:41.572305+00:00",
-       3.5,
-       -120,
-       "fanduel"
-      ]
-     ],
-     "current": {
-      "line": 3.5,
-      "price": -120,
-      "book": "fanduel",
-      "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228821&selectionId=50189",
-      "ev_pct": -0.25,
-      "confidence": 54.4
-     },
-     "scout": null,
-     "latest": {
-      "tier": "pass",
-      "ev_pct": -0.25,
-      "confidence": 54.4,
-      "line": 3.5,
-      "price": -120,
-      "book": "fanduel",
-      "why": "Pinnacle makes Cowboys +2.5; FanDuel has +3.5 (-120). Our NFL model makes Cowboys +1, 1.9 pts better than the market. JAX is without Travis Hunter (WR, out); injuries are worth ~0.6 pts to them by our injury model.",
-      "flags": []
-     }
-    }
-   ],
-   "units_live": 0
-  },
   "mnf": {
    "games": 2,
    "passed": 2,
@@ -287,7 +63,7 @@
     "market_home_margin": 6.5,
     "model_home_margin": 9.4,
     "model_weight": 0.161,
-    "hours_to_kick": 24.7,
+    "hours_to_kick": 21.2,
     "signals": [],
     "why": "Pinnacle makes Lions -6.5; DraftKings has -6 (-111). Our NFL model makes Lions -9.5, 2.9 pts better than the market. NYG is without Deonte Banks (CB, out); injuries are worth ~0.7 pts to them by our injury model.",
     "flags": [],
@@ -534,7 +310,7 @@
       "line": -7.0,
       "price": -115,
       "book": "fanduel",
-      "why": "BetOnline/LowVig makes Bengals -8; FanDuel has -7 (-115). Our NFL model makes Bengals -9.5, 1.6 pts better than the market. BAL is without Nate Wiggins (CB, out); injuries are worth ~0.6 pts to them by our injury model.",
+      "why": "BetOnline/LowVig makes Bengals -8; FanDuel has -7 (-115). Our NFL model makes Bengals -9.5, 1.7 pts better than the market. BAL is without Nate Wiggins (CB, out); injuries are worth ~0.6 pts to them by our injury model.",
       "flags": []
      }
     }
@@ -573,7 +349,7 @@
     "market_home_margin": 6.4,
     "model_home_margin": 14.0,
     "model_weight": 0.1,
-    "hours_to_kick": 144.0,
+    "hours_to_kick": 140.5,
     "signals": [],
     "why": "Pinnacle makes LSU -6.5; FanDuel has -6.5 (-124). Our in-season power ratings have LSU 7.6 pts better than the market. SP+ agrees with our ratings on the direction.",
     "flags": [
@@ -659,7 +435,82 @@
       "line": 5.5,
       "price": -110,
       "book": "fanduel",
-      "why": "BetOnline/LowVig makes Cardinals +5.5; FanDuel has +5.5 (-110). Our NFL model makes Cardinals -1, 6.6 pts better than the market. LV is without Maxx Crosby (DE, out); injuries are worth ~0.7 pts to them by our injury model.",
+      "why": "BetOnline/LowVig makes Cardinals +5.5; FanDuel has +5.5 (-110). Our NFL model makes Cardinals PK, 5.2 pts better than the market. LV is without Maxx Crosby (DE, out); injuries are worth ~0.7 pts to them by our injury model.",
+      "flags": []
+     }
+    },
+    {
+     "id": "08abdb683fcb6d77f66baed136f47283",
+     "pick_key": "08abdb683fcb6d77f66baed136f47283|Under",
+     "market": "total",
+     "league": "nfl",
+     "slot": "sun",
+     "tier": "lean",
+     "edges": [
+      "ARI passing vs LV pass D: -0.07 EPA/play vs average"
+     ],
+     "matchup": "Las Vegas Raiders @ Arizona Cardinals",
+     "kickoff_utc": "2027-01-03T21:05:00Z",
+     "kickoff_pt": "Sun Jan 3, 1:05 PM PST",
+     "side": "Under",
+     "opponent": "",
+     "side_is_home": false,
+     "line": 45.5,
+     "price": 100,
+     "book": "fanduel",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180327&selectionId=7017917",
+     "fair_line": 46.5,
+     "open_line": null,
+     "confidence": 51.8,
+     "ev_pct": 3.66,
+     "units": 1.0,
+     "price_floor": null,
+     "floor_text": "Only at 45.5 -108 or better",
+     "fair_source": "consensus",
+     "market_home_margin": 46.4,
+     "model_home_margin": 42.3,
+     "model_weight": 0.26,
+     "hours_to_kick": 165.6,
+     "signals": [],
+     "why": "The market average's fair total is 46.5; FanDuel has Under 45.5 (+100). Our model projects 42.3 points from both offenses' efficiency and pace.",
+     "flags": [
+      "no sharp book has this total, so the fair number is a market average"
+     ],
+     "odds_pulled_at": "2026-12-27T23:30:32.810688+00:00",
+     "published_at": "2026-12-27T23:30:39.477902+00:00",
+     "status": "live",
+     "history": [
+      [
+       "2026-12-27T23:30:39.477902+00:00",
+       45.5,
+       100,
+       "fanduel"
+      ],
+      [
+       "2026-12-27T23:30:39.477902+00:00",
+       46.5,
+       -110,
+       "draftkings"
+      ]
+     ],
+     "current": {
+      "line": 46.5,
+      "price": -110,
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695559U4650_3",
+      "ev_pct": 3.0,
+      "confidence": 54.0
+     },
+     "inj_check": null,
+     "scout": null,
+     "latest": {
+      "tier": "play",
+      "ev_pct": 3.0,
+      "confidence": 54.0,
+      "line": 46.5,
+      "price": -110,
+      "book": "draftkings",
+      "why": "BetOnline/LowVig's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.1 points from both offenses' efficiency and pace.",
       "flags": []
      }
     },
@@ -726,18 +577,18 @@
       "price": -110,
       "book": "draftkings",
       "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695531P600_3",
-      "ev_pct": 6.91,
-      "confidence": 53.5
+      "ev_pct": 5.96,
+      "confidence": 53.0
      },
      "scout": null,
      "latest": {
       "tier": "lean",
-      "ev_pct": 6.91,
-      "confidence": 53.5,
+      "ev_pct": 5.96,
+      "confidence": 53.0,
       "line": 5.5,
       "price": 100,
       "book": "fanduel",
-      "why": "The market average makes Colts +6.5; FanDuel has +5.5 (+100). Our NFL model makes Colts +2, 4.3 pts better than the market. CLE is without Tyson Campbell (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
+      "why": "The market average makes Colts +6.5; FanDuel has +5.5 (+100). Our NFL model makes Colts +2, 4.2 pts better than the market. CLE is without Tyson Campbell (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
       "flags": [
        "no sharp book has this game, so the fair line is a market average"
       ]
@@ -884,85 +735,10 @@
       "line": 5.5,
       "price": -115,
       "book": "fanduel",
-      "why": "The market average makes Jets +5; FanDuel has +5.5 (-115). Our NFL model makes Jets +1, 4.1 pts better than the market.",
+      "why": "The market average makes Jets +5; FanDuel has +5.5 (-115). Our NFL model makes Jets +1, 4.3 pts better than the market.",
       "flags": [
        "no sharp book has this game, so the fair line is a market average"
       ]
-     }
-    },
-    {
-     "id": "08abdb683fcb6d77f66baed136f47283",
-     "pick_key": "08abdb683fcb6d77f66baed136f47283|Under",
-     "market": "total",
-     "league": "nfl",
-     "slot": "sun",
-     "tier": "lean",
-     "edges": [
-      "ARI passing vs LV pass D: -0.07 EPA/play vs average"
-     ],
-     "matchup": "Las Vegas Raiders @ Arizona Cardinals",
-     "kickoff_utc": "2027-01-03T21:05:00Z",
-     "kickoff_pt": "Sun Jan 3, 1:05 PM PST",
-     "side": "Under",
-     "opponent": "",
-     "side_is_home": false,
-     "line": 45.5,
-     "price": 100,
-     "book": "fanduel",
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180327&selectionId=7017917",
-     "fair_line": 46.5,
-     "open_line": null,
-     "confidence": 51.8,
-     "ev_pct": 3.66,
-     "units": 0.5,
-     "price_floor": null,
-     "floor_text": "Only at 45.5 -108 or better",
-     "fair_source": "consensus",
-     "market_home_margin": 46.4,
-     "model_home_margin": 42.3,
-     "model_weight": 0.26,
-     "hours_to_kick": 165.6,
-     "signals": [],
-     "why": "The market average's fair total is 46.5; FanDuel has Under 45.5 (+100). Our model projects 42.3 points from both offenses' efficiency and pace.",
-     "flags": [
-      "no sharp book has this total, so the fair number is a market average"
-     ],
-     "odds_pulled_at": "2026-12-27T23:30:32.810688+00:00",
-     "published_at": "2026-12-27T23:30:39.477902+00:00",
-     "status": "live",
-     "history": [
-      [
-       "2026-12-27T23:30:39.477902+00:00",
-       45.5,
-       100,
-       "fanduel"
-      ],
-      [
-       "2026-12-27T23:30:39.477902+00:00",
-       46.5,
-       -110,
-       "draftkings"
-      ]
-     ],
-     "current": {
-      "line": 46.5,
-      "price": -110,
-      "book": "draftkings",
-      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695559U4650_3",
-      "ev_pct": 2.34,
-      "confidence": 53.6
-     },
-     "inj_check": null,
-     "scout": null,
-     "latest": {
-      "tier": "lean",
-      "ev_pct": 2.34,
-      "confidence": 53.6,
-      "line": 46.5,
-      "price": -110,
-      "book": "draftkings",
-      "why": "BetOnline/LowVig's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.2 points from both offenses' efficiency and pace.",
-      "flags": []
      }
     },
     {
@@ -1020,15 +796,15 @@
       "price": -105,
       "book": "fanduel",
       "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180146&selectionId=7017916",
-      "ev_pct": 2.82,
-      "confidence": 52.7
+      "ev_pct": 2.18,
+      "confidence": 52.3
      },
      "inj_check": null,
      "scout": null,
      "latest": {
       "tier": "lean",
-      "ev_pct": 2.82,
-      "confidence": 52.7,
+      "ev_pct": 2.18,
+      "confidence": 52.3,
       "line": 38.5,
       "price": -105,
       "book": "fanduel",
@@ -1180,7 +956,90 @@
      }
     }
    ],
-   "units_live": 5.5
+   "units_live": 6.0
+  },
+  "snf": {
+   "games": 2,
+   "passed": 1,
+   "best_pass": null,
+   "cap_applied_from": null,
+   "picks": [
+    {
+     "id": "f62dba1e231083f489c391271a1f171c",
+     "pick_key": "f62dba1e231083f489c391271a1f171c|Over",
+     "market": "total",
+     "league": "nfl",
+     "slot": "snf",
+     "tier": "play",
+     "edges": [
+      "NE passing vs DEN pass D: -0.12 EPA/play vs average",
+      "NE QB faces pressure on ~18% of dropbacks"
+     ],
+     "matchup": "Denver Broncos @ New England Patriots",
+     "kickoff_utc": "2027-01-04T01:20:00Z",
+     "kickoff_pt": "Sun Jan 3, 5:20 PM PST",
+     "side": "Over",
+     "opponent": "",
+     "side_is_home": true,
+     "line": 39.5,
+     "price": 100,
+     "book": "fanduel",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180136&selectionId=7017916",
+     "fair_line": 37.5,
+     "open_line": null,
+     "confidence": 52.8,
+     "ev_pct": 5.63,
+     "units": 1.5,
+     "price_floor": 39.5,
+     "floor_text": "Good to over 39.5 at -110",
+     "fair_source": "sharp",
+     "market_home_margin": 37.5,
+     "model_home_margin": 42.5,
+     "model_weight": 0.302,
+     "hours_to_kick": 165.3,
+     "signals": [],
+     "why": "BetOnline/LowVig's fair total is 37.5; FanDuel has Over 39.5 (+100). Our model projects 42.5 points from both offenses' efficiency and pace.",
+     "flags": [],
+     "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00",
+     "published_at": "2026-12-28T04:01:06.088145+00:00",
+     "status": "live",
+     "history": [
+      [
+       "2026-12-28T04:01:06.088145+00:00",
+       39.5,
+       100,
+       "fanduel"
+      ],
+      [
+       "2026-12-28T04:01:06.088145+00:00",
+       38.5,
+       -110,
+       "draftkings"
+      ]
+     ],
+     "current": {
+      "line": 38.5,
+      "price": -110,
+      "book": "draftkings",
+      "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695651O3850_1",
+      "ev_pct": 5.63,
+      "confidence": 52.8
+     },
+     "inj_check": null,
+     "scout": null,
+     "latest": {
+      "tier": "play",
+      "ev_pct": 5.63,
+      "confidence": 52.8,
+      "line": 39.5,
+      "price": 100,
+      "book": "fanduel",
+      "why": "BetOnline/LowVig's fair total is 37.5; FanDuel has Over 39.5 (+100). Our model projects 42.5 points from both offenses' efficiency and pace.",
+      "flags": []
+     }
+    }
+   ],
+   "units_live": 1.5
   },
   "fri": {
    "games": 3,
@@ -1266,85 +1125,6 @@
  },
  "all": [
   {
-   "id": "b1c4ec04c3398a9efa25492000858384",
-   "pick_key": "b1c4ec04c3398a9efa25492000858384|Dallas Cowboys",
-   "market": "spread",
-   "league": "nfl",
-   "slot": "snf",
-   "tier": "pass",
-   "edges": [
-    "JAX passing vs DAL pass D: +0.06 EPA/play vs average"
-   ],
-   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-   "kickoff_utc": "2026-12-28T01:20:00Z",
-   "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
-   "side": "Dallas Cowboys",
-   "opponent": "Jacksonville Jaguars",
-   "side_is_home": true,
-   "line": 3.5,
-   "price": -120,
-   "book": "fanduel",
-   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634228821&selectionId=50189",
-   "fair_line": 2.5,
-   "open_line": null,
-   "confidence": 54.4,
-   "ev_pct": -0.25,
-   "units": 0.0,
-   "price_floor": 3.5,
-   "floor_text": "Good to +3.5 at -110",
-   "fair_source": "pinnacle",
-   "market_home_margin": -2.7,
-   "model_home_margin": -0.8,
-   "model_weight": 0.0,
-   "hours_to_kick": 0.8,
-   "signals": [],
-   "why": "Pinnacle makes Cowboys +2.5; FanDuel has +3.5 (-120). Our NFL model makes Cowboys +1, 1.9 pts better than the market. JAX is without Travis Hunter (WR, out); injuries are worth ~0.6 pts to them by our injury model.",
-   "flags": [],
-   "inj_check": null,
-   "held": false,
-   "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
-  },
-  {
-   "id": "b1c4ec04c3398a9efa25492000858384",
-   "pick_key": "b1c4ec04c3398a9efa25492000858384|Under",
-   "market": "total",
-   "league": "nfl",
-   "slot": "snf",
-   "tier": "pass",
-   "edges": [
-    "JAX passing vs DAL pass D: +0.06 EPA/play vs average"
-   ],
-   "matchup": "Jacksonville Jaguars @ Dallas Cowboys",
-   "kickoff_utc": "2026-12-28T01:20:00Z",
-   "kickoff_pt": "Sun Dec 27, 5:20 PM PST",
-   "side": "Under",
-   "opponent": "",
-   "side_is_home": false,
-   "line": 56.5,
-   "price": -105,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695572U5650_3",
-   "fair_line": 57.5,
-   "open_line": null,
-   "confidence": 54.5,
-   "ev_pct": 6.49,
-   "units": 0.0,
-   "price_floor": 56.0,
-   "floor_text": "Good to under 56 at -110",
-   "fair_source": "pinnacle",
-   "market_home_margin": 57.4,
-   "model_home_margin": 47.4,
-   "model_weight": 0.175,
-   "hours_to_kick": 0.8,
-   "signals": [],
-   "why": "Pinnacle's fair total is 57.5; DraftKings has Under 56.5 (-105). Our model projects 47.4 points from both offenses' efficiency and pace.",
-   "flags": [
-    "model total is 10.0 pts off the market; usually missing weather or injury news",
-    "totals backtest: 6+ pt disagreements went 45-54"
-   ],
-   "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
-  },
-  {
    "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
    "pick_key": "ca92c191ebf7361ea56f9bbc09a5f51b|Detroit Lions",
    "market": "spread",
@@ -1376,7 +1156,7 @@
    "market_home_margin": 6.5,
    "model_home_margin": 9.4,
    "model_weight": 0.161,
-   "hours_to_kick": 24.7,
+   "hours_to_kick": 21.2,
    "signals": [],
    "why": "Pinnacle makes Lions -6.5; DraftKings has -6 (-111). Our NFL model makes Lions -9.5, 2.9 pts better than the market. NYG is without Deonte Banks (CB, out); injuries are worth ~0.7 pts to them by our injury model.",
    "flags": [],
@@ -1416,7 +1196,7 @@
    "market_home_margin": 50.8,
    "model_home_margin": 49.4,
    "model_weight": -0.0,
-   "hours_to_kick": 24.7,
+   "hours_to_kick": 21.2,
    "signals": [],
    "why": "Pinnacle's fair total is 51; FanDuel has Over 50.5 (-105). Our model projects 49.4 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [],
@@ -1430,7 +1210,7 @@
    "slot": "thu",
    "tier": "pass",
    "edges": [
-    "CIN passing vs BAL pass D: +0.06 EPA/play vs average",
+    "CIN passing vs BAL pass D: +0.07 EPA/play vs average",
     "CIN QB faces pressure on ~18% of dropbacks"
    ],
    "matchup": "Baltimore Ravens @ Cincinnati Bengals",
@@ -1452,11 +1232,11 @@
    "floor_text": "Only at -7 -109 or better",
    "fair_source": "sharp",
    "market_home_margin": 8.0,
-   "model_home_margin": 9.5,
+   "model_home_margin": 9.6,
    "model_weight": 0.0,
-   "hours_to_kick": 96.7,
+   "hours_to_kick": 93.2,
    "signals": [],
-   "why": "BetOnline/LowVig makes Bengals -8; FanDuel has -7 (-115). Our NFL model makes Bengals -9.5, 1.6 pts better than the market. BAL is without Nate Wiggins (CB, out); injuries are worth ~0.6 pts to them by our injury model.",
+   "why": "BetOnline/LowVig makes Bengals -8; FanDuel has -7 (-115). Our NFL model makes Bengals -9.5, 1.7 pts better than the market. BAL is without Nate Wiggins (CB, out); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
@@ -1470,7 +1250,7 @@
    "slot": "thu",
    "tier": "play",
    "edges": [
-    "CIN passing vs BAL pass D: +0.06 EPA/play vs average",
+    "CIN passing vs BAL pass D: +0.07 EPA/play vs average",
     "CIN QB faces pressure on ~18% of dropbacks"
    ],
    "matchup": "Baltimore Ravens @ Cincinnati Bengals",
@@ -1494,7 +1274,7 @@
    "market_home_margin": 50.9,
    "model_home_margin": 46.9,
    "model_weight": 0.251,
-   "hours_to_kick": 96.7,
+   "hours_to_kick": 93.2,
    "signals": [],
    "why": "BetOnline/LowVig's fair total is 51; FanDuel has Under 50.5 (-105). Our model projects 46.9 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -1528,10 +1308,10 @@
    "fair_source": "consensus",
    "market_home_margin": 8.1,
    "model_home_margin": 5.5,
-   "model_weight": 0.113,
-   "hours_to_kick": 141.0,
+   "model_weight": 0.114,
+   "hours_to_kick": 137.5,
    "signals": [],
-   "why": "The market average makes Commanders +8; DraftKings has +7.5 (-115). Our NFL model makes Commanders +5.5, 2.6 pts better than the market. JAX is without Travis Hunter (WR, out); injuries are worth ~0.6 pts to them by our injury model.",
+   "why": "The market average makes Commanders +8; DraftKings has +7.5 (-115). Our NFL model makes Commanders +5.5, 2.6 pts better than the market. JAX is without Travis Hunter (WR, out); injuries are worth ~0.7 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -1567,8 +1347,8 @@
    "fair_source": "consensus",
    "market_home_margin": 46.5,
    "model_home_margin": 43.7,
-   "model_weight": 0.146,
-   "hours_to_kick": 141.0,
+   "model_weight": 0.145,
+   "hours_to_kick": 137.5,
    "signals": [],
    "why": "The market average's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 43.7 points from both offenses' efficiency and pace.",
    "flags": [
@@ -1584,8 +1364,8 @@
    "slot": "sat",
    "tier": "pass",
    "edges": [
-    "KC passing vs LAC pass D: +0.08 EPA/play vs average",
-    "LAC passing vs KC pass D: -0.07 EPA/play vs average"
+    "LAC passing vs KC pass D: -0.08 EPA/play vs average",
+    "KC passing vs LAC pass D: +0.08 EPA/play vs average"
    ],
    "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
    "kickoff_utc": "2027-01-03T01:00:00Z",
@@ -1599,18 +1379,18 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180114&selectionId=12481798",
    "fair_line": 10.0,
    "open_line": null,
-   "confidence": 49.5,
-   "ev_pct": -0.93,
+   "confidence": 49.1,
+   "ev_pct": -1.84,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at +7.5 +102 or better",
+   "floor_text": "Only at +7.5 +104 or better",
    "fair_source": "consensus",
    "market_home_margin": -10.0,
-   "model_home_margin": -6.7,
-   "model_weight": 0.196,
-   "hours_to_kick": 144.5,
+   "model_home_margin": -7.3,
+   "model_weight": 0.134,
+   "hours_to_kick": 141.0,
    "signals": [],
-   "why": "The market average makes Chargers +10; FanDuel has +7.5 (+100). Our NFL model makes Chargers +6.5, 3.3 pts better than the market.",
+   "why": "The market average makes Chargers +10; FanDuel has +7.5 (+100). Our NFL model makes Chargers +7.5, 2.7 pts better than the market.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -1626,8 +1406,8 @@
    "slot": "sat",
    "tier": "pass",
    "edges": [
-    "KC passing vs LAC pass D: +0.08 EPA/play vs average",
-    "LAC passing vs KC pass D: -0.07 EPA/play vs average"
+    "LAC passing vs KC pass D: -0.08 EPA/play vs average",
+    "KC passing vs LAC pass D: +0.08 EPA/play vs average"
    ],
    "matchup": "Kansas City Chiefs @ Los Angeles Chargers",
    "kickoff_utc": "2027-01-03T01:00:00Z",
@@ -1648,11 +1428,11 @@
    "floor_text": "Only at 45.5 -105 or better",
    "fair_source": "consensus",
    "market_home_margin": 46.3,
-   "model_home_margin": 48.2,
+   "model_home_margin": 47.8,
    "model_weight": 0.0,
-   "hours_to_kick": 144.5,
+   "hours_to_kick": 141.0,
    "signals": [],
-   "why": "The market average's fair total is 46.5; DraftKings has Over 45.5 (-110). Our model projects 48.2 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
+   "why": "The market average's fair total is 46.5; DraftKings has Over 45.5 (-110). Our model projects 47.8 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [
     "no sharp book has this total, so the fair number is a market average"
    ],
@@ -1666,7 +1446,7 @@
    "slot": "sun",
    "tier": "pass",
    "edges": [
-    "ATL passing vs NO pass D: -0.13 EPA/play vs average"
+    "ATL passing vs NO pass D: -0.12 EPA/play vs average"
    ],
    "matchup": "New Orleans Saints @ Atlanta Falcons",
    "kickoff_utc": "2027-01-03T18:00:00Z",
@@ -1689,7 +1469,7 @@
    "market_home_margin": -1.8,
    "model_home_margin": -1.9,
    "model_weight": -0.0,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average makes Saints -2; DraftKings has -2.5 (-110). ATL is without C.J. Henderson (CB, out); injuries are worth ~0.7 pts to them by our injury model.",
    "flags": [
@@ -1707,7 +1487,7 @@
    "slot": "sun",
    "tier": "pass",
    "edges": [
-    "ATL passing vs NO pass D: -0.13 EPA/play vs average"
+    "ATL passing vs NO pass D: -0.12 EPA/play vs average"
    ],
    "matchup": "New Orleans Saints @ Atlanta Falcons",
    "kickoff_utc": "2027-01-03T18:00:00Z",
@@ -1729,8 +1509,8 @@
    "fair_source": "consensus",
    "market_home_margin": 45.3,
    "model_home_margin": 42.2,
-   "model_weight": 0.181,
-   "hours_to_kick": 161.5,
+   "model_weight": 0.179,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 45.5; FanDuel has Under 44.5 (-105). Our model projects 42.2 points from both offenses' efficiency and pace.",
    "flags": [
@@ -1747,7 +1527,7 @@
    "tier": "lean",
    "edges": [
     "MIA passing vs BUF pass D: -0.16 EPA/play vs average",
-    "BUF passing vs MIA pass D: +0.12 EPA/play vs average"
+    "BUF passing vs MIA pass D: +0.13 EPA/play vs average"
    ],
    "matchup": "Buffalo Bills @ Miami Dolphins",
    "kickoff_utc": "2027-01-03T18:00:00Z",
@@ -1769,8 +1549,8 @@
    "fair_source": "consensus",
    "market_home_margin": -17.4,
    "model_home_margin": -12.8,
-   "model_weight": 0.28,
-   "hours_to_kick": 161.5,
+   "model_weight": 0.279,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average makes Dolphins +17.5; FanDuel has +16.5 (-105). Our NFL model makes Dolphins +13, 4.5 pts better than the market.",
    "flags": [
@@ -1789,7 +1569,7 @@
    "tier": "pass",
    "edges": [
     "MIA passing vs BUF pass D: -0.16 EPA/play vs average",
-    "BUF passing vs MIA pass D: +0.12 EPA/play vs average"
+    "BUF passing vs MIA pass D: +0.13 EPA/play vs average"
    ],
    "matchup": "Buffalo Bills @ Miami Dolphins",
    "kickoff_utc": "2027-01-03T18:00:00Z",
@@ -1812,7 +1592,7 @@
    "market_home_margin": 47.1,
    "model_home_margin": 45.0,
    "model_weight": 0.019,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 47; DraftKings has Over 46.5 (-110). Our model projects 45.0 points from both offenses' efficiency and pace.",
    "flags": [
@@ -1850,9 +1630,9 @@
    "floor_text": "Only at +3.5 +102 or better",
    "fair_source": "consensus",
    "market_home_margin": -4.2,
-   "model_home_margin": -5.0,
+   "model_home_margin": -4.9,
    "model_weight": -0.0,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average makes Panthers +4; FanDuel has +3.5 (-105).",
    "flags": [
@@ -1893,8 +1673,8 @@
    "fair_source": "consensus",
    "market_home_margin": 45.9,
    "model_home_margin": 43.5,
-   "model_weight": 0.097,
-   "hours_to_kick": 161.5,
+   "model_weight": 0.095,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 46; DraftKings has Under 46.5 (-115). Our model projects 43.5 points from both offenses' efficiency and pace.",
    "flags": [
@@ -1910,7 +1690,7 @@
    "slot": "sun",
    "tier": "lean",
    "edges": [
-    "CLE passing vs IND pass D: -0.12 EPA/play vs average",
+    "CLE passing vs IND pass D: -0.11 EPA/play vs average",
     "IND passing vs CLE pass D: -0.11 EPA/play vs average",
     "IND QB faces pressure on ~18% of dropbacks"
    ],
@@ -1926,18 +1706,18 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180084&selectionId=50200",
    "fair_line": 6.5,
    "open_line": null,
-   "confidence": 53.5,
-   "ev_pct": 6.91,
+   "confidence": 53.0,
+   "ev_pct": 5.96,
    "units": 0.5,
    "price_floor": 5.5,
    "floor_text": "Good to +5.5 at -110",
    "fair_source": "consensus",
    "market_home_margin": 6.4,
-   "model_home_margin": 2.1,
-   "model_weight": 0.268,
-   "hours_to_kick": 161.5,
+   "model_home_margin": 2.2,
+   "model_weight": 0.26,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average makes Colts +6.5; FanDuel has +5.5 (+100). Our NFL model makes Colts +2, 4.3 pts better than the market. CLE is without Tyson Campbell (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
+   "why": "The market average makes Colts +6.5; FanDuel has +5.5 (+100). Our NFL model makes Colts +2, 4.2 pts better than the market. CLE is without Tyson Campbell (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -1953,7 +1733,7 @@
    "slot": "sun",
    "tier": "pass",
    "edges": [
-    "CLE passing vs IND pass D: -0.12 EPA/play vs average",
+    "CLE passing vs IND pass D: -0.11 EPA/play vs average",
     "IND passing vs CLE pass D: -0.11 EPA/play vs average",
     "IND QB faces pressure on ~18% of dropbacks"
    ],
@@ -1976,9 +1756,9 @@
    "floor_text": "Only at 40.5 -104 or better",
    "fair_source": "consensus",
    "market_home_margin": 39.7,
-   "model_home_margin": 40.6,
+   "model_home_margin": 40.5,
    "model_weight": 0.0,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 39.5; DraftKings has Over 40.5 (-104).",
    "flags": [
@@ -2009,18 +1789,18 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180094&selectionId=50189",
    "fair_line": -2.0,
    "open_line": null,
-   "confidence": 51.6,
-   "ev_pct": 1.23,
+   "confidence": 51.9,
+   "ev_pct": 1.82,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at -2.5 -107 or better",
+   "floor_text": "Only at -2.5 -108 or better",
    "fair_source": "consensus",
    "market_home_margin": 2.1,
-   "model_home_margin": 5.3,
-   "model_weight": 0.185,
-   "hours_to_kick": 161.5,
+   "model_home_margin": 5.4,
+   "model_weight": 0.196,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average makes Cowboys -2; FanDuel has -2.5 (-104). Our NFL model makes Cowboys -5.5, 3.2 pts better than the market. NYG is without Deonte Banks (CB, out); injuries are worth ~0.7 pts to them by our injury model.",
+   "why": "The market average makes Cowboys -2; FanDuel has -2.5 (-104). Our NFL model makes Cowboys -5.5, 3.3 pts better than the market. NYG is without Deonte Banks (CB, out); injuries are worth ~0.7 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -2060,7 +1840,7 @@
    "market_home_margin": 52.6,
    "model_home_margin": 48.6,
    "model_weight": 0.25,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 52.5; DraftKings has Under 52.5 (-110). Our model projects 48.6 points from both offenses' efficiency and pace.",
    "flags": [
@@ -2097,9 +1877,9 @@
    "market_home_margin": -4.4,
    "model_home_margin": -2.6,
    "model_weight": 0.0,
-   "hours_to_kick": 161.5,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average makes Rams -4.5; DraftKings has -3.5 (-110). Our NFL model makes Rams -2.5, 1.7 pts worse than the market. TB is without Tristan Wirfs (T, injured reserve); injuries are worth ~0.6 pts to them by our injury model.",
+   "why": "The market average makes Rams -4.5; DraftKings has -3.5 (-110). Our NFL model makes Rams -2.5, 1.8 pts worse than the market. TB is without Tristan Wirfs (T, injured reserve); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -2135,8 +1915,8 @@
    "fair_source": "consensus",
    "market_home_margin": 39.5,
    "model_home_margin": 44.4,
-   "model_weight": 0.295,
-   "hours_to_kick": 161.5,
+   "model_weight": 0.296,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 39.5; DraftKings has Over 40.5 (-110). Our model projects 44.4 points from both offenses' efficiency and pace.",
    "flags": [
@@ -2171,15 +1951,15 @@
    "confidence": 56.0,
    "ev_pct": 4.7,
    "units": 0.5,
-   "price_floor": 4.5,
-   "floor_text": "Good to +4.5 at -110",
+   "price_floor": 4.0,
+   "floor_text": "Good to +4 at -110",
    "fair_source": "consensus",
    "market_home_margin": -5.1,
-   "model_home_margin": -1.0,
-   "model_weight": 0.257,
-   "hours_to_kick": 161.5,
+   "model_home_margin": -0.8,
+   "model_weight": 0.266,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average makes Jets +5; FanDuel has +5.5 (-115). Our NFL model makes Jets +1, 4.1 pts better than the market.",
+   "why": "The market average makes Jets +5; FanDuel has +5.5 (-115). Our NFL model makes Jets +1, 4.3 pts better than the market.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -2211,16 +1991,16 @@
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180146&selectionId=7017916",
    "fair_line": 37.5,
    "open_line": null,
-   "confidence": 52.7,
-   "ev_pct": 2.82,
+   "confidence": 52.3,
+   "ev_pct": 2.18,
    "units": 0.5,
-   "price_floor": 38.5,
-   "floor_text": "Good to over 38.5 at -110",
+   "price_floor": null,
+   "floor_text": "Only at 38.5 -110 or better",
    "fair_source": "consensus",
    "market_home_margin": 37.7,
    "model_home_margin": 40.8,
-   "model_weight": 0.179,
-   "hours_to_kick": 161.5,
+   "model_weight": 0.173,
+   "hours_to_kick": 158.0,
    "signals": [],
    "why": "The market average's fair total is 37.5; FanDuel has Over 38.5 (-105). Our model projects 40.8 points from both offenses' efficiency and pace.",
    "flags": [
@@ -2258,11 +2038,11 @@
    "floor_text": "Only at -1.5 -105 or better",
    "fair_source": "consensus",
    "market_home_margin": -0.3,
-   "model_home_margin": 0.8,
-   "model_weight": 0.0,
-   "hours_to_kick": 161.5,
+   "model_home_margin": -0.6,
+   "model_weight": -0.0,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average makes Steelers -0.5; FanDuel has -1.5 (-108). Our NFL model makes Steelers +1, 1.1 pts worse than the market. TEN is without Carnell Tate (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
+   "why": "The market average makes Steelers -0.5; FanDuel has -1.5 (-108). TEN is without Carnell Tate (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -2293,18 +2073,18 @@
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695678O3850_1",
    "fair_line": 38.0,
    "open_line": null,
-   "confidence": 52.0,
-   "ev_pct": -0.71,
+   "confidence": 51.7,
+   "ev_pct": -1.32,
    "units": 0.0,
    "price_floor": null,
-   "floor_text": "Only at 38.5 -108 or better",
+   "floor_text": "Only at 38.5 -107 or better",
    "fair_source": "consensus",
    "market_home_margin": 37.9,
-   "model_home_margin": 40.3,
-   "model_weight": 0.097,
-   "hours_to_kick": 161.5,
+   "model_home_margin": 40.2,
+   "model_weight": 0.073,
+   "hours_to_kick": 158.0,
    "signals": [],
-   "why": "The market average's fair total is 38; DraftKings has Over 38.5 (-110). Our model projects 40.3 points from both offenses' efficiency and pace.",
+   "why": "The market average's fair total is 38; DraftKings has Over 38.5 (-110). Our model projects 40.2 points from both offenses' efficiency and pace.",
    "flags": [
     "no sharp book has this total, so the fair number is a market average"
    ],
@@ -2318,7 +2098,8 @@
    "slot": "sun",
    "tier": "play",
    "edges": [
-    "ARI passing vs LV pass D: -0.07 EPA/play vs average"
+    "ARI passing vs LV pass D: -0.07 EPA/play vs average",
+    "ARI QB faces pressure on ~17% of dropbacks"
    ],
    "matchup": "Las Vegas Raiders @ Arizona Cardinals",
    "kickoff_utc": "2027-01-03T21:05:00Z",
@@ -2339,11 +2120,11 @@
    "floor_text": "Good to +4 at -110",
    "fair_source": "sharp",
    "market_home_margin": -5.4,
-   "model_home_margin": 1.2,
-   "model_weight": 0.267,
-   "hours_to_kick": 164.6,
+   "model_home_margin": -0.2,
+   "model_weight": 0.308,
+   "hours_to_kick": 161.1,
    "signals": [],
-   "why": "BetOnline/LowVig makes Cardinals +5.5; FanDuel has +5.5 (-110). Our NFL model makes Cardinals -1, 6.6 pts better than the market. LV is without Maxx Crosby (DE, out); injuries are worth ~0.7 pts to them by our injury model.",
+   "why": "BetOnline/LowVig makes Cardinals +5.5; FanDuel has +5.5 (-110). Our NFL model makes Cardinals PK, 5.2 pts better than the market. LV is without Maxx Crosby (DE, out); injuries are worth ~0.7 pts to them by our injury model.",
    "flags": [],
    "inj_check": null,
    "held": false,
@@ -2355,9 +2136,10 @@
    "market": "total",
    "league": "nfl",
    "slot": "sun",
-   "tier": "lean",
+   "tier": "play",
    "edges": [
-    "ARI passing vs LV pass D: -0.07 EPA/play vs average"
+    "ARI passing vs LV pass D: -0.07 EPA/play vs average",
+    "ARI QB faces pressure on ~17% of dropbacks"
    ],
    "matchup": "Las Vegas Raiders @ Arizona Cardinals",
    "kickoff_utc": "2027-01-03T21:05:00Z",
@@ -2371,18 +2153,18 @@
    "link": "https://sportsbook.draftkings.com/?outcomes=0OU84695559U4650_3",
    "fair_line": 46.5,
    "open_line": null,
-   "confidence": 53.6,
-   "ev_pct": 2.34,
-   "units": 0.5,
+   "confidence": 54.0,
+   "ev_pct": 3.0,
+   "units": 1.0,
    "price_floor": 46.0,
    "floor_text": "Good to under 46 at -110",
    "fair_source": "sharp",
    "market_home_margin": 46.7,
-   "model_home_margin": 42.2,
-   "model_weight": 0.276,
-   "hours_to_kick": 164.6,
+   "model_home_margin": 42.1,
+   "model_weight": 0.281,
+   "hours_to_kick": 161.1,
    "signals": [],
-   "why": "BetOnline/LowVig's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.2 points from both offenses' efficiency and pace.",
+   "why": "BetOnline/LowVig's fair total is 46.5; DraftKings has Under 46.5 (-110). Our model projects 42.1 points from both offenses' efficiency and pace.",
    "flags": [],
    "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
   },
@@ -2395,7 +2177,7 @@
    "tier": "pass",
    "edges": [
     "SF passing vs PHI pass D: +0.18 EPA/play vs average",
-    "PHI passing vs SF pass D: -0.11 EPA/play vs average"
+    "PHI passing vs SF pass D: -0.12 EPA/play vs average"
    ],
    "matchup": "Philadelphia Eagles @ San Francisco 49ers",
    "kickoff_utc": "2027-01-03T21:05:00Z",
@@ -2416,9 +2198,9 @@
    "floor_text": "Only at -17.5 -102 or better",
    "fair_source": "sharp",
    "market_home_margin": 17.5,
-   "model_home_margin": 17.3,
+   "model_home_margin": 16.5,
    "model_weight": -0.0,
-   "hours_to_kick": 164.6,
+   "hours_to_kick": 161.1,
    "signals": [],
    "why": "BetOnline/LowVig makes 49ers -17.5; FanDuel has -17.5 (-105). SF is without Mike Evans (WR, out); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [],
@@ -2435,7 +2217,7 @@
    "tier": "pass",
    "edges": [
     "SF passing vs PHI pass D: +0.18 EPA/play vs average",
-    "PHI passing vs SF pass D: -0.11 EPA/play vs average"
+    "PHI passing vs SF pass D: -0.12 EPA/play vs average"
    ],
    "matchup": "Philadelphia Eagles @ San Francisco 49ers",
    "kickoff_utc": "2027-01-03T21:05:00Z",
@@ -2456,11 +2238,11 @@
    "floor_text": "Only at 46.5 -110 or better",
    "fair_source": "sharp",
    "market_home_margin": 45.9,
-   "model_home_margin": 47.7,
+   "model_home_margin": 47.1,
    "model_weight": 0.0,
-   "hours_to_kick": 164.6,
+   "hours_to_kick": 161.1,
    "signals": [],
-   "why": "BetOnline/LowVig's fair total is 46; DraftKings has Under 46.5 (-110). Our model projects 47.7 points from both offenses' efficiency and pace.",
+   "why": "BetOnline/LowVig's fair total is 46; DraftKings has Under 46.5 (-110). Our model projects 47.1 points from both offenses' efficiency and pace.",
    "flags": [],
    "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
   },
@@ -2491,11 +2273,11 @@
    "floor_text": "Only at -3.5 -100 or better",
    "fair_source": "consensus",
    "market_home_margin": 4.8,
-   "model_home_margin": 2.8,
+   "model_home_margin": 3.0,
    "model_weight": -0.0,
-   "hours_to_kick": 164.9,
+   "hours_to_kick": 161.4,
    "signals": [],
-   "why": "The market average makes Bears -5; DraftKings has -3.5 (-110). Our NFL model makes Bears -3, 2.0 pts worse than the market.",
+   "why": "The market average makes Bears -5; DraftKings has -3.5 (-110). Our NFL model makes Bears -3, 1.9 pts worse than the market.",
    "flags": [
     "no sharp book has this game, so the fair line is a market average"
    ],
@@ -2531,13 +2313,91 @@
    "fair_source": "consensus",
    "market_home_margin": 52.1,
    "model_home_margin": 48.7,
-   "model_weight": 0.206,
-   "hours_to_kick": 164.9,
+   "model_weight": 0.207,
+   "hours_to_kick": 161.4,
    "signals": [],
    "why": "The market average's fair total is 52; FanDuel has Under 51.5 (-105). Our model projects 48.7 points from both offenses' efficiency and pace.",
    "flags": [
     "no sharp book has this total, so the fair number is a market average"
    ],
+   "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
+  },
+  {
+   "id": "f62dba1e231083f489c391271a1f171c",
+   "pick_key": "f62dba1e231083f489c391271a1f171c|New England Patriots",
+   "market": "spread",
+   "league": "nfl",
+   "slot": "snf",
+   "tier": "pass",
+   "edges": [
+    "NE passing vs DEN pass D: -0.12 EPA/play vs average",
+    "NE QB faces pressure on ~18% of dropbacks"
+   ],
+   "matchup": "Denver Broncos @ New England Patriots",
+   "kickoff_utc": "2027-01-04T01:20:00Z",
+   "kickoff_pt": "Sun Jan 3, 5:20 PM PST",
+   "side": "New England Patriots",
+   "opponent": "Denver Broncos",
+   "side_is_home": true,
+   "line": 3.5,
+   "price": -109,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC84695651P350_1",
+   "fair_line": 3.5,
+   "open_line": null,
+   "confidence": 51.9,
+   "ev_pct": -0.53,
+   "units": 0.0,
+   "price_floor": null,
+   "floor_text": "Only at +3.5 -108 or better",
+   "fair_source": "sharp",
+   "market_home_margin": -3.5,
+   "model_home_margin": -2.3,
+   "model_weight": 0.0,
+   "hours_to_kick": 165.3,
+   "signals": [],
+   "why": "BetOnline/LowVig makes Patriots +3.5; DraftKings has +3.5 (-109). Our NFL model makes Patriots +2.5, 1.2 pts better than the market.",
+   "flags": [],
+   "inj_check": null,
+   "held": false,
+   "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
+  },
+  {
+   "id": "f62dba1e231083f489c391271a1f171c",
+   "pick_key": "f62dba1e231083f489c391271a1f171c|Over",
+   "market": "total",
+   "league": "nfl",
+   "slot": "snf",
+   "tier": "play",
+   "edges": [
+    "NE passing vs DEN pass D: -0.12 EPA/play vs average",
+    "NE QB faces pressure on ~18% of dropbacks"
+   ],
+   "matchup": "Denver Broncos @ New England Patriots",
+   "kickoff_utc": "2027-01-04T01:20:00Z",
+   "kickoff_pt": "Sun Jan 3, 5:20 PM PST",
+   "side": "Over",
+   "opponent": "",
+   "side_is_home": true,
+   "line": 39.5,
+   "price": 100,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180136&selectionId=7017916",
+   "fair_line": 37.5,
+   "open_line": null,
+   "confidence": 52.8,
+   "ev_pct": 5.63,
+   "units": 1.5,
+   "price_floor": 39.5,
+   "floor_text": "Good to over 39.5 at -110",
+   "fair_source": "sharp",
+   "market_home_margin": 37.5,
+   "model_home_margin": 42.5,
+   "model_weight": 0.302,
+   "hours_to_kick": 165.3,
+   "signals": [],
+   "why": "BetOnline/LowVig's fair total is 37.5; FanDuel has Over 39.5 (+100). Our model projects 42.5 points from both offenses' efficiency and pace.",
+   "flags": [],
    "odds_pulled_at": "2026-12-28T00:30:30.831408+00:00"
   },
   {
@@ -2569,7 +2429,7 @@
    "market_home_margin": -3.4,
    "model_home_margin": 1.1,
    "model_weight": 0.1,
-   "hours_to_kick": 88.5,
+   "hours_to_kick": 85.0,
    "signals": [],
    "why": "Pinnacle makes Nebraska +3.5; FanDuel has +2.5 (+100). Our in-season power ratings have Nebraska 4.5 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": [
@@ -2608,7 +2468,7 @@
    "market_home_margin": 5.9,
    "model_home_margin": 7.8,
    "model_weight": 0.028,
-   "hours_to_kick": 90.5,
+   "hours_to_kick": 87.0,
    "signals": [],
    "why": "Pinnacle makes UCLA -6; DraftKings has -6.5 (-112). Our in-season power ratings have UCLA 1.9 pts better than the market. The line opened -4.5 and has moved toward UCLA.",
    "flags": [
@@ -2647,7 +2507,7 @@
    "market_home_margin": -1.1,
    "model_home_margin": -6.9,
    "model_weight": 0.0,
-   "hours_to_kick": 92.2,
+   "hours_to_kick": 88.7,
    "signals": [],
    "why": "Pinnacle makes Ole Miss +1; FanDuel has +1.5 (-108).",
    "flags": [
@@ -2687,7 +2547,7 @@
    "market_home_margin": 3.7,
    "model_home_margin": 3.2,
    "model_weight": 0.028,
-   "hours_to_kick": 96.0,
+   "hours_to_kick": 92.5,
    "signals": [],
    "why": "Pinnacle makes Missouri -3.5; FanDuel has -2.5 (-120). The line opened -6.5 and has moved toward Baylor.",
    "flags": [
@@ -2726,7 +2586,7 @@
    "market_home_margin": 11.2,
    "model_home_margin": 18.0,
    "model_weight": 0.028,
-   "hours_to_kick": 112.5,
+   "hours_to_kick": 109.0,
    "signals": [],
    "why": "Pinnacle makes Notre Dame -11; DraftKings has -10 (-108). Our in-season power ratings have Notre Dame 6.8 pts better than the market.",
    "flags": [
@@ -2765,7 +2625,7 @@
    "market_home_margin": 18.2,
    "model_home_margin": 14.7,
    "model_weight": 0.1,
-   "hours_to_kick": 116.5,
+   "hours_to_kick": 113.0,
    "signals": [],
    "why": "Pinnacle makes BYU +18; DraftKings has +17.5 (-115). Our in-season power ratings have BYU 3.5 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": [
@@ -2804,7 +2664,7 @@
    "market_home_margin": -4.3,
    "model_home_margin": 14.5,
    "model_weight": 0.1,
-   "hours_to_kick": 120.5,
+   "hours_to_kick": 117.0,
    "signals": [],
    "why": "Pinnacle makes Wake Forest +4.5; FanDuel has +3.5 (-115). Our in-season power ratings have Wake Forest 18.8 pts better than the market.",
    "flags": [
@@ -2844,7 +2704,7 @@
    "market_home_margin": -3.4,
    "model_home_margin": -2.2,
    "model_weight": 0.028,
-   "hours_to_kick": 136.5,
+   "hours_to_kick": 133.0,
    "signals": [],
    "why": "Pinnacle makes Wisconsin +3.5; FanDuel has +2.5 (+104). The line opened +5.5 and has moved toward Wisconsin.",
    "flags": [
@@ -2883,7 +2743,7 @@
    "market_home_margin": -9.5,
    "model_home_margin": 2.2,
    "model_weight": 0.0,
-   "hours_to_kick": 140.0,
+   "hours_to_kick": 136.5,
    "signals": [],
    "why": "Pinnacle makes Louisiana Tech +9.5; FanDuel has +8.5 (-105). The line opened -2.5 and has moved toward Memphis.",
    "flags": [
@@ -2923,7 +2783,7 @@
    "market_home_margin": 12.0,
    "model_home_margin": 1.4,
    "model_weight": 0.0,
-   "hours_to_kick": 141.0,
+   "hours_to_kick": 137.5,
    "signals": [],
    "why": "Pinnacle makes North Dakota State -12; DraftKings has -10 (-112).",
    "flags": [
@@ -2963,7 +2823,7 @@
    "market_home_margin": 6.4,
    "model_home_margin": 14.0,
    "model_weight": 0.1,
-   "hours_to_kick": 144.0,
+   "hours_to_kick": 140.5,
    "signals": [],
    "why": "Pinnacle makes LSU -6.5; FanDuel has -6.5 (-124). Our in-season power ratings have LSU 7.6 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": [
