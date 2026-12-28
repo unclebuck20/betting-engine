@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 588,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-28T17:00:33.537006+00:00",
-  "previous_pull": "2026-12-28T15:00:37.804967+00:00",
-  "matched_absences": 43
+  "injury_pull": "2026-12-28T18:00:45.112096+00:00",
+  "previous_pull": "2026-12-28T17:00:33.537006+00:00",
+  "matched_absences": 44
  },
  "teams": {
   "ATL": {
@@ -141,7 +141,7 @@
      "note": "Collins tore his Achilles during Sunday's overtime loss to Baltimore and will miss the remainder of the campaign, Adam Schefter of ESPN reports."
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "DAL": {
@@ -345,9 +345,17 @@
    "new_absences": []
   },
   "MIA": {
-   "adj_points": 0.06,
+   "adj_points": 1.06,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Malik Willis",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-28T17:50Z",
+     "note": "Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis -- who previously dealt with a groin injury -- is \"sore,\" adding that "
+    },
     {
      "player": "Jacob Rodriguez",
      "pos": "LB",
@@ -357,8 +365,17 @@
      "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 1.0,
+   "new_absences": [
+    {
+     "player": "Malik Willis",
+     "pos": "QB",
+     "status": "Questionable",
+     "points": 1.0,
+     "updated": "2026-12-28T17:50Z",
+     "note": "Following Sunday's 22-20 loss to the Chargers, coach Jeff Hafley noted Monday that Willis -- who previously dealt with a groin injury -- is \"sore,\" adding that "
+    }
+   ]
   },
   "NE": {
    "adj_points": 0.06,
@@ -441,8 +458,8 @@
      "pos": "TE",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-26T17:21Z",
-     "note": "Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site repo"
+     "updated": "2026-12-28T16:52Z",
+     "note": "Freiermuth said Monday that he aggravated his knee and hamstring injuries during the Steelers' Week 15 tie with Baltimore, Brooke Pryor of ESPN.com reports."
     },
     {
      "player": "Keeanu Benton",
