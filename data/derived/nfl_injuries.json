@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 600,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-27T23:30:32.810688+00:00",
-  "previous_pull": "2026-12-27T23:00:27.752460+00:00",
+  "injury_pull": "2026-12-28T00:30:30.831408+00:00",
+  "previous_pull": "2026-12-27T23:30:32.810688+00:00",
   "matched_absences": 57
  },
  "teams": {
@@ -125,7 +125,7 @@
      "note": "Hamilton (groin) has been ruled out for the rest of Sunday's game against the Browns, Sam Cohn of The Baltimore Sun reports."
     }
    ],
-   "delta_since_last_pull": -0.5,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BUF": {
@@ -313,9 +313,25 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.56,
+   "adj_points": 1.2,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Travis Hunter",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-27T23:58Z",
+     "note": "Hunter (thumb) is listed as inactive Sunday in Dallas."
+    },
+    {
+     "player": "Daniel Faalele",
+     "pos": "OL",
+     "status": "Out",
+     "points": 0.35,
+     "updated": "2026-12-28T00:04Z",
+     "note": "Faalele (ankle) is inactive for Sunday night's contest against the Cowboys."
+    },
     {
      "player": "Cole Van Lanen",
      "pos": "OL",
@@ -323,25 +339,9 @@
      "points": 0.35,
      "updated": "2026-12-22T21:17Z",
      "note": "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday."
-    },
-    {
-     "player": "Travis Hunter",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-26T00:25Z",
-     "note": "Hunter (thumb) is listed as questionable for Sunday's game in Dallas."
-    },
-    {
-     "player": "Daniel Faalele",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-20T20:46Z",
-     "note": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.64,
    "new_absences": []
   },
   "LV": {
@@ -389,17 +389,8 @@
      "note": "Linderbaum (elbow) has been ruled out for the remainder of Sunday's contest against the Titans, Sam Warren of The Athletic reports."
     }
    ],
-   "delta_since_last_pull": 0.1,
-   "new_absences": [
-    {
-     "player": "Tyler Linderbaum",
-     "pos": "C",
-     "status": "Questionable",
-     "points": 0.1,
-     "updated": "2026-12-27T23:04Z",
-     "note": "Linderbaum (elbow) has been ruled out for the remainder of Sunday's contest against the Titans, Sam Warren of The Athletic reports."
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "LA": {
    "adj_points": 0.12,
