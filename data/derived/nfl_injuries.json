@@ -3,8 +3,8 @@
   "season": 2026,
   "starters_identified": 588,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-28T23:30:51.138642+00:00",
-  "previous_pull": "2026-12-28T21:00:38.470700+00:00",
+  "injury_pull": "2026-12-29T00:30:38.628354+00:00",
+  "previous_pull": "2026-12-28T23:30:51.138642+00:00",
   "matched_absences": 46
  },
  "teams": {
@@ -25,7 +25,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.49,
+   "adj_points": 0.61,
    "qb_out": false,
    "absences": [
     {
@@ -35,6 +35,14 @@
      "points": 0.3,
      "updated": "2026-12-28T18:21Z",
      "note": "out"
+    },
+    {
+     "player": "Marlon Humphrey",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T00:15Z",
+     "note": "questionable"
     },
     {
      "player": "Ronnie Stanley",
@@ -53,8 +61,17 @@
      "note": "Hamilton (groin) has been ruled out for the rest of Sunday's game against the Browns, Sam Cohn of The Baltimore Sun reports."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Marlon Humphrey",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T00:15Z",
+     "note": "questionable"
+    }
+   ]
   },
   "BUF": {
    "adj_points": 0.19,
@@ -112,22 +129,6 @@
    "delta_since_last_pull": 0.0,
    "new_absences": []
   },
-  "CIN": {
-   "adj_points": 0.2,
-   "qb_out": false,
-   "absences": [
-    {
-     "player": "Chase Brown",
-     "pos": "HB",
-     "status": "Out",
-     "points": 0.2,
-     "updated": "2026-12-28T18:14Z",
-     "note": "Head coach Zac Taylor said Monday that the Bengals are going to take it day-to-day with Brown (ankle) ahead of Thursday night's game against the Ravens, Kelsey "
-    }
-   ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
-  },
   "CLE": {
    "adj_points": 0.3,
    "qb_out": false,
@@ -177,20 +178,29 @@
    "new_absences": []
   },
   "DET": {
-   "adj_points": 0.12,
+   "adj_points": 0.5,
    "qb_out": false,
    "absences": [
     {
-     "player": "Amon-Ra St. Brown",
+     "player": "Isaac TeSlaa",
      "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-28T22:32Z",
-     "note": "According to Tom Pelissero of Netflix, St. Brown (ribs) has a \"good chance\" to play Monday night against the Giants."
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-28T23:59Z",
+     "note": "TeSlaa (coach's decision) is inactive for Monday's game against the Giants."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.38,
+   "new_absences": [
+    {
+     "player": "Isaac TeSlaa",
+     "pos": "WR",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-28T23:59Z",
+     "note": "TeSlaa (coach's decision) is inactive for Monday's game against the Giants."
+    }
+   ]
   },
   "GB": {
    "adj_points": 0.07,
@@ -357,25 +367,8 @@
      "note": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today repo"
     }
    ],
-   "delta_since_last_pull": 0.16,
-   "new_absences": [
-    {
-     "player": "David Quessenberry",
-     "pos": "OL",
-     "status": "Questionable",
-     "points": 0.09,
-     "updated": "2026-12-28T21:42Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Colby Parkinson",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-28T23:06Z",
-     "note": "Head coach Sean McVay said Monday that Parkinson sustained a hip injury during the Rams' 20-13 loss to the Seahawks on Friday, Cameron DaSilva of USA Today repo"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   },
   "MIA": {
    "adj_points": 4.06,
@@ -398,7 +391,7 @@
      "note": "Rodriguez (quadriceps) is questionable to return to Sunday's game against the Chargers."
     }
    ],
-   "delta_since_last_pull": 3.0,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NE": {
@@ -422,28 +415,28 @@
    "qb_out": false,
    "absences": [
     {
-     "player": "Deonte Banks",
-     "pos": "CB",
-     "status": "Out",
-     "points": 0.5,
-     "updated": "2026-12-27T00:34Z",
-     "note": "Banks (concussion) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
-    },
-    {
      "player": "Paulson Adebo",
      "pos": "CB",
      "status": "Out",
      "points": 0.5,
-     "updated": "2026-12-27T00:31Z",
-     "note": "Adebo (shoulder) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
+     "updated": "2026-12-28T23:56Z",
+     "note": "inactive"
+    },
+    {
+     "player": "Deonte Banks",
+     "pos": "CB",
+     "status": "Out",
+     "points": 0.5,
+     "updated": "2026-12-28T23:56Z",
+     "note": "inactive"
     },
     {
      "player": "Jon Runyan",
      "pos": "G",
      "status": "Out",
      "points": 0.3,
-     "updated": "2026-12-27T01:57Z",
-     "note": "Runyan (knee) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
+     "updated": "2026-12-28T23:56Z",
+     "note": "inactive"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -458,8 +451,8 @@
      "pos": "QB",
      "status": "Questionable",
      "points": 1.0,
-     "updated": "2026-12-28T15:56Z",
-     "note": "According to head coach Aaron Glenn, Smith (knee) will remain the Jets' starting quarterback if he's available for Week 17 against the Vikings, Rich Cimini of E"
+     "updated": "2026-12-29T00:08Z",
+     "note": "Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL N"
     }
    ],
    "delta_since_last_pull": 0.0,
@@ -591,6 +584,13 @@
     }
    ],
    "delta_since_last_pull": 0.0,
+   "new_absences": []
+  },
+  "CIN": {
+   "adj_points": 0.0,
+   "qb_out": false,
+   "absences": [],
+   "delta_since_last_pull": -0.2,
    "new_absences": []
   }
  }
