@@ -45333,7 +45333,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-27T23:30:32.810688+00:00",
   "published_at": "2026-12-27T23:30:39.477902+00:00",
-  "status": "live",
+  "status": "moved",
   "history": [
    [
     "2026-12-27T23:30:39.477902+00:00",
@@ -45371,18 +45371,18 @@
    "price": -104,
    "book": "fanduel",
    "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636180084&selectionId=50200",
-   "ev_pct": 2.81,
-   "confidence": 52.4
+   "ev_pct": 1.88,
+   "confidence": 51.9
   },
   "scout": null,
   "latest": {
-   "tier": "lean",
-   "ev_pct": 2.81,
-   "confidence": 52.4,
+   "tier": "pass",
+   "ev_pct": 1.88,
+   "confidence": 51.9,
    "line": 4.5,
    "price": -104,
    "book": "fanduel",
-   "why": "Pinnacle makes Colts +5.5; FanDuel has +4.5 (-104). Our NFL model makes Colts +2.5, 3.0 pts better than the market.",
+   "why": "Pinnacle makes Colts +5.5; FanDuel has +4.5 (-104). Our NFL model makes Colts +2.5, 2.9 pts better than the market. IND is without Bernhard Raimann (T, out); injuries are worth ~0.2 pts to them by our injury model.",
    "flags": []
   }
  },
@@ -46126,25 +46126,31 @@
     10.5,
     -110,
     "draftkings"
+   ],
+   [
+    "2026-12-30T18:00:56.000674+00:00",
+    10.5,
+    -108,
+    "fanduel"
    ]
   ],
   "current": {
    "line": 10.5,
-   "price": -110,
-   "book": "draftkings",
-   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597375P1050_1",
-   "ev_pct": -0.82,
+   "price": -108,
+   "book": "fanduel",
+   "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.631819637&selectionId=612809",
+   "ev_pct": 0.05,
    "confidence": 51.9
   },
   "scout": null,
   "latest": {
    "tier": "pass",
-   "ev_pct": -0.82,
+   "ev_pct": 0.05,
    "confidence": 51.9,
    "line": 10.5,
-   "price": -110,
-   "book": "draftkings",
-   "why": "Pinnacle makes Louisiana Tech +13; DraftKings has +10.5 (-110). Our in-season power ratings have Louisiana Tech 15.0 pts better than the market. The line opened -2.5 and has moved toward Memphis.",
+   "price": -108,
+   "book": "fanduel",
+   "why": "Pinnacle makes Louisiana Tech +13; FanDuel has +10.5 (-108). Our in-season power ratings have Louisiana Tech 15.0 pts better than the market. The line opened -2.5 and has moved toward Memphis.",
    "flags": [
     "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
     "college injuries not checked yet"
