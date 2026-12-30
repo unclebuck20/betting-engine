@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 588,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-29T21:30:30.837796+00:00",
-  "previous_pull": "2026-12-29T20:30:30.866437+00:00",
-  "matched_absences": 48
+  "injury_pull": "2026-12-30T00:00:36.430335+00:00",
+  "previous_pull": "2026-12-29T21:30:30.837796+00:00",
+  "matched_absences": 54
  },
  "teams": {
   "ATL": {
@@ -53,7 +53,7 @@
      "note": "Hamilton (groin) was listed as a DNP on Monday's injury report."
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "BUF": {
@@ -185,8 +185,8 @@
      "pos": "DB",
      "status": "Questionable",
      "points": 0.09,
-     "updated": "2026-12-29T18:40Z",
-     "note": "Branch avoided a serious back injury Monday night against the Giants but remains in concussion protocol Tuesday, Jeremy Fowler of ESPN.com reports."
+     "updated": "2026-12-29T03:08Z",
+     "note": "Branch (head/back) is questionable to return to Monday night's game against the Giants."
     },
     {
      "player": "Jahmyr Gibbs",
@@ -289,7 +289,7 @@
    "new_absences": []
   },
   "LV": {
-   "adj_points": 0.78,
+   "adj_points": 1.01,
    "qb_out": false,
    "absences": [
     {
@@ -299,6 +299,14 @@
      "points": 0.4,
      "updated": "2026-12-28T20:06Z",
      "note": "Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday."
+    },
+    {
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "status": "Injured Reserve",
+     "points": 0.3,
+     "updated": "2026-12-29T23:51Z",
+     "note": "ir"
     },
     {
      "player": "Maxx Crosby",
@@ -317,14 +325,6 @@
      "note": "Johnson (concussion) has been ruled out for the remainder of Sunday's game against the Titans, Sam Warren of The Athletic reports."
     },
     {
-     "player": "Michael Mayer",
-     "pos": "TE",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-29T12:07Z",
-     "note": "questionable"
-    },
-    {
      "player": "Jeremy Chinn",
      "pos": "S",
      "status": "Questionable",
@@ -333,7 +333,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
+   "delta_since_last_pull": 0.23,
    "new_absences": []
   },
   "LA": {
@@ -437,7 +437,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.6,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "NYJ": {
@@ -577,20 +577,117 @@
    "new_absences": []
   },
   "WAS": {
-   "adj_points": 0.12,
+   "adj_points": 0.68,
    "qb_out": false,
    "absences": [
+    {
+     "player": "Amik Robertson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:38Z",
+     "note": "Robertson (ankle) was limited in Tuesday's practice."
+    },
     {
      "player": "Treylon Burks",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-29T17:04Z",
-     "note": "Commanders head coach Dan Quinn said that Burks (quadriceps) won't participate in Tuesday's walkthrough practice, Nicki Jhabvala of The Athletic reports."
+     "updated": "2026-12-29T23:33Z",
+     "note": "Burks (quadriceps) did not practice Tuesday."
+    },
+    {
+     "player": "Brandon Coleman",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:27Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Stefon Diggs",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:18Z",
+     "note": "Diggs (illness) was listed as a non-participant on Tuesday's injury report."
+    },
+    {
+     "player": "Tim Settle",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-29T23:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Lucas Patrick",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-29T23:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "K'Lavon Chaisson",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-29T23:27Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.56,
+   "new_absences": [
+    {
+     "player": "Amik Robertson",
+     "pos": "CB",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:38Z",
+     "note": "Robertson (ankle) was limited in Tuesday's practice."
+    },
+    {
+     "player": "Brandon Coleman",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:27Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Stefon Diggs",
+     "pos": "WR",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-29T23:18Z",
+     "note": "Diggs (illness) was listed as a non-participant on Tuesday's injury report."
+    },
+    {
+     "player": "Tim Settle",
+     "pos": "DT",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-29T23:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Lucas Patrick",
+     "pos": "G",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-29T23:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "K'Lavon Chaisson",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-29T23:27Z",
+     "note": "questionable"
+    }
+   ]
   }
  }
 }
