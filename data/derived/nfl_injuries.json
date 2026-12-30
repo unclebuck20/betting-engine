@@ -3,9 +3,9 @@
   "season": 2026,
   "starters_identified": 588,
   "teams_with_qb": 31,
-  "injury_pull": "2026-12-30T00:00:36.430335+00:00",
-  "previous_pull": "2026-12-29T21:30:30.837796+00:00",
-  "matched_absences": 54
+  "injury_pull": "2026-12-30T01:00:38.310790+00:00",
+  "previous_pull": "2026-12-30T00:00:36.430335+00:00",
+  "matched_absences": 57
  },
  "teams": {
   "ATL": {
@@ -25,7 +25,7 @@
    "new_absences": []
   },
   "BAL": {
-   "adj_points": 0.49,
+   "adj_points": 0.61,
    "qb_out": false,
    "absences": [
     {
@@ -35,6 +35,14 @@
      "points": 0.3,
      "updated": "2026-12-29T21:08Z",
      "note": "The Ravens placed Hawkins (back) on injured reserve Tuesday."
+    },
+    {
+     "player": "Ronnie Stanley",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-30T00:36Z",
+     "note": "Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday."
     },
     {
      "player": "Marlon Humphrey",
@@ -53,8 +61,17 @@
      "note": "Hamilton (groin) was listed as a DNP on Monday's injury report."
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": 0.12,
+   "new_absences": [
+    {
+     "player": "Ronnie Stanley",
+     "pos": "T",
+     "status": "Questionable",
+     "points": 0.12,
+     "updated": "2026-12-30T00:36Z",
+     "note": "Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday."
+    }
+   ]
   },
   "BUF": {
    "adj_points": 0.19,
@@ -257,36 +274,77 @@
    "new_absences": []
   },
   "JAX": {
-   "adj_points": 0.54,
+   "adj_points": 0.41,
    "qb_out": false,
    "absences": [
-    {
-     "player": "Cole Van Lanen",
-     "pos": "OL",
-     "status": "Injured Reserve",
-     "points": 0.35,
-     "updated": "2026-12-22T21:17Z",
-     "note": "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday."
-    },
     {
      "player": "Travis Hunter",
      "pos": "WR",
      "status": "Questionable",
      "points": 0.12,
-     "updated": "2026-12-28T15:15Z",
-     "note": "Jaguars head coach Liam Cohen said Sunday that he expects Hunter (thumb) to be back in action before the beginning of the playoffs, Michael DiRocco of ESPN.com "
+     "updated": "2026-12-30T00:45Z",
+     "note": "Hunter (thumb) was estimated as limited on Tuesday's practice report."
+    },
+    {
+     "player": "Wyatt Milum",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-30T00:29Z",
+     "note": "questionable"
     },
     {
      "player": "Jessie Bates III",
      "pos": "S",
      "status": "Questionable",
      "points": 0.07,
-     "updated": "2026-12-28T03:57Z",
-     "note": "Bates (concussion) will not return to Sunday night's game against the Cowboys."
+     "updated": "2026-12-30T00:42Z",
+     "note": "Bates (concussion) did not participate at the Jaguars' walkthrough practice Tuesday."
+    },
+    {
+     "player": "Antonio Johnson",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-30T00:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Ventrell Miller",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-30T00:29Z",
+     "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.0,
-   "new_absences": []
+   "delta_since_last_pull": -0.13,
+   "new_absences": [
+    {
+     "player": "Wyatt Milum",
+     "pos": "OL",
+     "status": "Questionable",
+     "points": 0.09,
+     "updated": "2026-12-30T00:29Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Antonio Johnson",
+     "pos": "S",
+     "status": "Questionable",
+     "points": 0.07,
+     "updated": "2026-12-30T00:28Z",
+     "note": "questionable"
+    },
+    {
+     "player": "Ventrell Miller",
+     "pos": "LB",
+     "status": "Questionable",
+     "points": 0.06,
+     "updated": "2026-12-30T00:29Z",
+     "note": "questionable"
+    }
+   ]
   },
   "LV": {
    "adj_points": 1.01,
@@ -295,18 +353,18 @@
     {
      "player": "Tyler Linderbaum",
      "pos": "C",
-     "status": "Out",
+     "status": "Injured Reserve",
      "points": 0.4,
-     "updated": "2026-12-28T20:06Z",
-     "note": "Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday."
+     "updated": "2026-12-30T00:38Z",
+     "note": "Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday."
     },
     {
      "player": "Michael Mayer",
      "pos": "TE",
      "status": "Injured Reserve",
      "points": 0.3,
-     "updated": "2026-12-29T23:51Z",
-     "note": "ir"
+     "updated": "2026-12-30T00:02Z",
+     "note": "The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports."
     },
     {
      "player": "Maxx Crosby",
@@ -333,7 +391,7 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.23,
+   "delta_since_last_pull": 0.0,
    "new_absences": []
   },
   "LA": {
@@ -637,57 +695,8 @@
      "note": "questionable"
     }
    ],
-   "delta_since_last_pull": 0.56,
-   "new_absences": [
-    {
-     "player": "Amik Robertson",
-     "pos": "CB",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-29T23:38Z",
-     "note": "Robertson (ankle) was limited in Tuesday's practice."
-    },
-    {
-     "player": "Brandon Coleman",
-     "pos": "T",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-29T23:27Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Stefon Diggs",
-     "pos": "WR",
-     "status": "Questionable",
-     "points": 0.12,
-     "updated": "2026-12-29T23:18Z",
-     "note": "Diggs (illness) was listed as a non-participant on Tuesday's injury report."
-    },
-    {
-     "player": "Tim Settle",
-     "pos": "DT",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-29T23:28Z",
-     "note": "questionable"
-    },
-    {
-     "player": "Lucas Patrick",
-     "pos": "G",
-     "status": "Questionable",
-     "points": 0.07,
-     "updated": "2026-12-29T23:28Z",
-     "note": "questionable"
-    },
-    {
-     "player": "K'Lavon Chaisson",
-     "pos": "LB",
-     "status": "Questionable",
-     "points": 0.06,
-     "updated": "2026-12-29T23:27Z",
-     "note": "questionable"
-    }
-   ]
+   "delta_since_last_pull": 0.0,
+   "new_absences": []
   }
  }
 }
