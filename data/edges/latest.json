@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built_at": "2026-12-31T19:00:39.908819+00:00",
+  "built_at": "2026-12-31T20:00:53.882302+00:00",
   "nfl_history_games": 5671,
   "cfb_history_games": 3730,
-  "games": 32
+  "games": 31
  },
  "games": [
   {
@@ -504,37 +504,6 @@
   },
   {
    "league": "cfb",
-   "id": "4ccfae94cd012a831b8e7b9fbcbe8b02",
-   "matchup": "SMU Mustangs @ UCLA Bruins",
-   "kickoff_pt": "Thu Dec 31 11:10 AM PST",
-   "fair_source": "pinnacle",
-   "fair_home_margin": 11.9,
-   "best": [
-    {
-     "book": "espnbet",
-     "side": "home",
-     "home_line": -9.5,
-     "price": -120,
-     "ev": -0.0182
-    },
-    {
-     "book": "lowvig",
-     "side": "away",
-     "home_line": -10.5,
-     "price": -109,
-     "ev": -0.0195
-    },
-    {
-     "book": "betmgm",
-     "side": "home",
-     "home_line": -10.0,
-     "price": -110,
-     "ev": -0.0203
-    }
-   ]
-  },
-  {
-   "league": "cfb",
    "id": "6fb5560b2b032d7240a494cbc5000df2",
    "matchup": "USC Trojans @ Ole Miss Rebels",
    "kickoff_pt": "Thu Dec 31 12:45 PM PST",
@@ -570,28 +539,28 @@
    "matchup": "Baylor Bears @ Missouri Tigers",
    "kickoff_pt": "Thu Dec 31 4:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 4.7,
+   "fair_home_margin": 4.8,
    "best": [
+    {
+     "book": "lowvig",
+     "side": "home",
+     "home_line": -3.5,
+     "price": -106,
+     "ev": -0.015
+    },
+    {
+     "book": "pinnacle",
+     "side": "away",
+     "home_line": -3.5,
+     "price": -102,
+     "ev": -0.0234
+    },
     {
      "book": "fanduel",
      "side": "home",
      "home_line": -3.5,
-     "price": -105,
-     "ev": -0.0196
-    },
-    {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": -3.5,
-     "price": -105,
-     "ev": -0.0196
-    },
-    {
-     "book": "draftkings",
-     "side": "home",
-     "home_line": -3.5,
-     "price": -105,
-     "ev": -0.0196
+     "price": -110,
+     "ev": -0.0324
     }
    ]
   },
@@ -603,6 +572,13 @@
    "fair_source": "pinnacle",
    "fair_home_margin": 12.0,
    "best": [
+    {
+     "book": "espnbet",
+     "side": "home",
+     "home_line": -10.5,
+     "price": 105,
+     "ev": 0.0079
+    },
     {
      "book": "hardrockbet",
      "side": "home",
@@ -616,13 +592,6 @@
      "home_line": -10.0,
      "price": -109,
      "ev": -0.0109
-    },
-    {
-     "book": "lowvig",
-     "side": "home",
-     "home_line": -10.5,
-     "price": 100,
-     "ev": -0.0167
     }
    ]
   },
@@ -673,11 +642,11 @@
      "ev": -0.009
     },
     {
-     "book": "hardrockbet",
-     "side": "away",
-     "home_line": 3.5,
-     "price": 100,
-     "ev": -0.009
+     "book": "betrivers",
+     "side": "home",
+     "home_line": 4.0,
+     "price": -113,
+     "ev": -0.0213
     },
     {
      "book": "betonlineag",
@@ -704,18 +673,18 @@
      "ev": 0.0207
     },
     {
-     "book": "espnbet",
+     "book": "betonlineag",
      "side": "home",
      "home_line": 2.5,
      "price": -105,
      "ev": 0.0013
     },
     {
-     "book": "betonlineag",
+     "book": "espnbet",
      "side": "home",
      "home_line": 2.5,
-     "price": -105,
-     "ev": 0.0013
+     "price": -110,
+     "ev": -0.0209
     }
    ]
   },
@@ -756,28 +725,28 @@
    "matchup": "Ohio Bobcats @ North Dakota State Bison",
    "kickoff_pt": "Sat Jan 2 1:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 11.7,
+   "fair_home_margin": 11.8,
    "best": [
     {
      "book": "betmgm",
      "side": "home",
      "home_line": -9.5,
      "price": -112,
-     "ev": 0.0051
+     "ev": 0.0092
     },
     {
      "book": "lowvig",
      "side": "home",
      "home_line": -10.0,
-     "price": -106,
-     "ev": -0.0133
+     "price": -108,
+     "ev": -0.0171
     },
     {
-     "book": "bovada",
+     "book": "draftkings",
      "side": "home",
      "home_line": -10.0,
      "price": -108,
-     "ev": -0.0218
+     "ev": -0.0171
     }
    ]
   },
@@ -973,28 +942,28 @@
    "matchup": "Iowa Hawkeyes @ Utah Utes",
    "kickoff_pt": "Fri Jan 15 4:31 PM PST",
    "fair_source": "consensus",
-   "fair_home_margin": 1.5,
+   "fair_home_margin": 2.1,
    "best": [
+    {
+     "book": "fanduel",
+     "side": "away",
+     "home_line": -2.5,
+     "price": -104,
+     "ev": -0.0425
+    },
     {
      "book": "draftkings",
      "side": "home",
      "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0427
+     "price": -115,
+     "ev": -0.043
     },
     {
      "book": "fanduel",
      "side": "home",
      "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0427
-    },
-    {
-     "book": "draftkings",
-     "side": "away",
-     "home_line": -2.5,
-     "price": -110,
-     "ev": -0.0482
+     "price": -116,
+     "ev": -0.0469
     }
    ]
   }
