@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T03:00:39.239245+00:00",
+ "run_at": "2026-12-31T06:30:32.864955+00:00",
  "sources": {
   "nflverse_games": {
    "rows_total": 7548,
@@ -10,21 +10,15 @@
   "injuries_nfl": {
    "rows": 800,
    "teams": 32,
-   "newest": "2026-12-31T02:51Z"
+   "newest": "2026-12-31T04:01Z"
   },
   "injuries_cfb": {
    "rows": 3,
    "teams": 3,
    "newest": "2022-11-26T22:30Z"
-  },
-  "cfbd": {
-   "week": 1,
-   "season_type": "postseason",
-   "games": 52,
-   "fbs_games": 44,
-   "games_with_lines": 48,
-   "calls": 3
   }
  },
- "failed_sources": []
+ "failed_sources": [
+  "fetch_cfbd"
+ ]
 }
