@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2027-01-02T14:30:37.946877+00:00",
+  "built_at": "2027-01-02T14:51:26.494937+00:00",
   "odds_pulled_at": {
    "nfl": "2027-01-02T11:30:31.515639+00:00",
    "cfb": "2027-01-02T11:30:31.515639+00:00"
@@ -30,7 +30,7 @@
  "board": {
   "sat": {
    "games": 9,
-   "passed": 6,
+   "passed": 7,
    "best_pass": null,
    "cap_applied_from": null,
    "picks": [
@@ -56,7 +56,7 @@
      "open_line": -6.5,
      "confidence": 55.9,
      "ev_pct": 4.88,
-     "units": 1.0,
+     "units": 0.5,
      "price_floor": -7.0,
      "floor_text": "Good to -7 at -110",
      "fair_source": "pinnacle",
@@ -69,7 +69,17 @@
      "flags": [
       "college injuries not checked yet"
      ],
-     "inj_check": null,
+     "inj_check": {
+      "at": "2027-01-02T14:50:53Z",
+      "text": "LSU QB Leavitt expected to start; edge Umanmielen out, Pinnacle 7 to 6.5 since. LB Dottery uncertain. ISU lacks its C and two DL.",
+      "hold": false,
+      "opp_out": false,
+      "sources": [
+       "https://www.el-balad.com/17081839",
+       "https://www.el-balad.com/17081839",
+       "https://www.koogaprops.com/college-football/liberty-bowl-game-opt-outs"
+      ]
+     },
      "held": false,
      "odds_pulled_at": "2026-12-29T17:00:34.782765+00:00",
      "published_at": "2026-12-29T17:01:03.770442+00:00",
@@ -108,7 +118,16 @@
       "ev_pct": 3.25,
       "confidence": 54.5
      },
-     "scout": null,
+     "scout": {
+      "verdict": "caution",
+      "reason": "LSU without Umanmielen, W. Weeks, Benefield, TE Green and both coordinators; ratings don't know and Pinnacle only went 7 to 6.5.",
+      "at": "2027-01-02T14:50:53Z",
+      "sources": [
+       "https://audacy.com/wwl/local-sports/lsu/lsu-five-things-liberty-bowl",
+       "https://www.newstribune.com/news/2027/jan/02/flora-iowa-state-take-on-depleted-lsu-at-liberty-bowl/",
+       "https://sports.yahoo.com/college-football/articles/liberty-bowl-opt-outs-injury-215511565.html"
+      ]
+     },
      "latest": {
       "tier": "play",
       "ev_pct": 3.25,
@@ -117,9 +136,7 @@
       "price": -112,
       "book": "draftkings",
       "why": "Pinnacle makes LSU -6; DraftKings has -6.5 (-112). Our in-season power ratings have LSU 8.1 pts better than the market. SP+ agrees with our ratings on the direction.",
-      "flags": [
-       "college injuries not checked yet"
-      ]
+      "flags": []
      }
     },
     {
@@ -158,11 +175,21 @@
       "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
       "college injuries not checked yet"
      ],
-     "inj_check": null,
+     "inj_check": {
+      "at": "2027-01-02T14:50:53Z",
+      "text": "Both starting QBs in the portal; La Tech also lost Finley, Jackson and about 15 starters. Priced: line went from -2.5 to +13.5.",
+      "hold": false,
+      "opp_out": false,
+      "sources": [
+       "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/",
+       "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/",
+       "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/"
+      ]
+     },
      "held": false,
      "odds_pulled_at": "2026-12-28T11:30:35.228377+00:00",
      "published_at": "2026-12-28T11:30:41.661745+00:00",
-     "status": "live",
+     "status": "vetoed",
      "history": [
       [
        "2026-12-28T11:30:41.661745+00:00",
@@ -227,9 +254,18 @@
       "ev_pct": 8.14,
       "confidence": 55.1
      },
-     "scout": null,
+     "scout": {
+      "verdict": "veto",
+      "reason": "Ratings edge is a roster that's gone: top 3 QBs, top 5 WRs, 3 OL out; Vodicka, no passes this year, starts. Pinnacle +14.",
+      "at": "2027-01-02T14:50:53Z",
+      "sources": [
+       "https://sports.yahoo.com/betting/articles/college-football-best-bets-saturday-113943606.html",
+       "https://www.newstribune.com/news/2027/jan/02/memphis-louisiana-tech-dealing-with-turmoil-ahead-of-first-responder-bowl/",
+       "https://bossierpress.com/college-football-depleted-louisiana-tech-to-face-memphis-saturday-in-first-responder-bowl/"
+      ]
+     },
      "latest": {
-      "tier": "lean",
+      "tier": "pass",
       "ev_pct": 8.14,
       "confidence": 55.1,
       "line": 13.5,
@@ -237,8 +273,7 @@
       "book": "fanduel",
       "why": "Pinnacle makes Louisiana Tech +13.5; FanDuel has +13.5 (-104). Our in-season power ratings have Louisiana Tech 15.8 pts better than the market. The line opened -2.5 and has moved toward Memphis.",
       "flags": [
-       "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
-       "college injuries not checked yet"
+       "our ratings are 10+ pts off the market; they may be missing a roster or QB change"
       ]
      }
     },
@@ -335,7 +370,7 @@
      }
     }
    ],
-   "units_live": 1.5
+   "units_live": 0.5
   },
   "sun": {
    "games": 22,
@@ -1627,7 +1662,7 @@
    "market_home_margin": 7.0,
    "model_home_margin": 6.5,
    "model_weight": -0.0,
-   "hours_to_kick": 7.0,
+   "hours_to_kick": 6.7,
    "signals": [],
    "why": "Pinnacle makes Jaguars -7; DraftKings has -6.5 (-110). WAS is without Treylon Burks (WR, out); injuries are worth ~0.4 pts to them by our injury model.",
    "flags": [],
@@ -1664,7 +1699,7 @@
    "market_home_margin": 43.4,
    "model_home_margin": 43.6,
    "model_weight": 0.0,
-   "hours_to_kick": 7.0,
+   "hours_to_kick": 6.7,
    "signals": [],
    "why": "Pinnacle's fair total is 43.5; FanDuel has Under 43.5 (-110).",
    "flags": [],
@@ -1702,7 +1737,7 @@
    "market_home_margin": -9.1,
    "model_home_margin": -7.3,
    "model_weight": 0.0,
-   "hours_to_kick": 10.5,
+   "hours_to_kick": 10.2,
    "signals": [],
    "why": "Pinnacle makes Chiefs -9; DraftKings has -7 (-112). Our NFL model makes Chiefs -7.5, 1.8 pts worse than the market.",
    "flags": [],
@@ -1742,7 +1777,7 @@
    "market_home_margin": 44.4,
    "model_home_margin": 47.8,
    "model_weight": 0.201,
-   "hours_to_kick": 10.5,
+   "hours_to_kick": 10.2,
    "signals": [],
    "why": "Pinnacle's fair total is 44.5; FanDuel has Over 44.5 (-104). Our model projects 47.8 points from both offenses' efficiency and pace. Indoors, so no weather adjustment.",
    "flags": [],
@@ -1779,7 +1814,7 @@
    "market_home_margin": -0.2,
    "model_home_margin": -1.2,
    "model_weight": -0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Falcons PK; FanDuel has +2.5 (-110). Our NFL model makes Falcons +1, 1.0 pts worse than the market.",
    "flags": [],
@@ -1818,7 +1853,7 @@
    "market_home_margin": 46.0,
    "model_home_margin": 42.2,
    "model_weight": 0.235,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 46; DraftKings has Under 45.5 (-113). Our model projects 42.2 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -1856,7 +1891,7 @@
    "market_home_margin": -17.0,
    "model_home_margin": -12.6,
    "model_weight": 0.272,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Dolphins +17; FanDuel has +16.5 (-105). Our NFL model makes Dolphins +12.5, 4.4 pts better than the market. BUF is without DJ Moore (WR, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": [],
@@ -1896,7 +1931,7 @@
    "market_home_margin": 45.2,
    "model_home_margin": 45.0,
    "model_weight": -0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 45; FanDuel has Over 43.5 (-120).",
    "flags": [],
@@ -1934,7 +1969,7 @@
    "market_home_margin": -4.4,
    "model_home_margin": -5.0,
    "model_weight": -0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Seahawks -4.5; DraftKings has -3.5 (-111).",
    "flags": [],
@@ -1974,7 +2009,7 @@
    "market_home_margin": 45.7,
    "model_home_margin": 43.5,
    "model_weight": 0.045,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 45.5; DraftKings has Under 45.5 (-110). Our model projects 43.5 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2013,7 +2048,7 @@
    "market_home_margin": 7.0,
    "model_home_margin": 2.5,
    "model_weight": 0.277,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Colts +7; DraftKings has +6.5 (-110). Our NFL model makes Colts +2.5, 4.5 pts better than the market. IND is without Bernhard Raimann (T, injured reserve); injuries are worth ~0.2 pts to them by our injury model.",
    "flags": [],
@@ -2054,7 +2089,7 @@
    "market_home_margin": 41.7,
    "model_home_margin": 40.6,
    "model_weight": -0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 41.5; DraftKings has Over 41.5 (-110). Our model projects 40.6 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2091,7 +2126,7 @@
    "market_home_margin": 3.2,
    "model_home_margin": 4.9,
    "model_weight": 0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Cowboys -3; FanDuel has -2.5 (-120). Our NFL model makes Cowboys -5, 1.7 pts better than the market.",
    "flags": [],
@@ -2130,7 +2165,7 @@
    "market_home_margin": 53.5,
    "model_home_margin": 47.7,
    "model_weight": 0.302,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 53.5; DraftKings has Under 53.5 (-120). Our model projects 47.7 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2165,7 +2200,7 @@
    "market_home_margin": -4.2,
    "model_home_margin": -2.6,
    "model_weight": 0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Buccaneers +4; DraftKings has +3.5 (-103). Our NFL model makes Buccaneers +2.5, 1.6 pts better than the market. TB is without Jacob Parrish (CB, out); injuries are worth ~0.6 pts to them by our injury model.",
    "flags": [],
@@ -2202,7 +2237,7 @@
    "market_home_margin": 39.1,
    "model_home_margin": 44.4,
    "model_weight": 0.311,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 39; DraftKings has Over 40.5 (-105). Our model projects 44.4 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2241,7 +2276,7 @@
    "market_home_margin": -4.1,
    "model_home_margin": -0.7,
    "model_weight": 0.21,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Jets +4; FanDuel has +4.5 (-120). Our NFL model makes Jets +0.5, 3.4 pts better than the market.",
    "flags": [],
@@ -2282,7 +2317,7 @@
    "market_home_margin": 37.5,
    "model_home_margin": 41.0,
    "model_weight": 0.21,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 37.5; FanDuel has Over 38.5 (-105). Our model projects 41.0 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2320,7 +2355,7 @@
    "market_home_margin": -2.0,
    "model_home_margin": -0.9,
    "model_weight": 0.0,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle makes Steelers -2; FanDuel has -2.5 (-115). Our NFL model makes Steelers -1, 1.1 pts worse than the market. TEN is without Cor'Dale Flott (CB, out); injuries are worth ~0.3 pts to them by our injury model.",
    "flags": [],
@@ -2360,7 +2395,7 @@
    "market_home_margin": 37.0,
    "model_home_margin": 40.2,
    "model_weight": 0.186,
-   "hours_to_kick": 27.5,
+   "hours_to_kick": 27.2,
    "signals": [],
    "why": "Pinnacle's fair total is 37; DraftKings has Over 38.5 (-106). Our model projects 40.2 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2398,7 +2433,7 @@
    "market_home_margin": -5.3,
    "model_home_margin": 0.1,
    "model_weight": 0.316,
-   "hours_to_kick": 30.6,
+   "hours_to_kick": 30.2,
    "signals": [],
    "why": "Pinnacle makes Cardinals +5.5; DraftKings has +4.5 (-105). Our NFL model makes Cardinals PK, 5.4 pts better than the market. ARI is without Denzel Burke (CB, out); injuries are worth ~0.2 pts to them by our injury model.",
    "flags": [],
@@ -2438,7 +2473,7 @@
    "market_home_margin": 46.4,
    "model_home_margin": 42.1,
    "model_weight": 0.266,
-   "hours_to_kick": 30.6,
+   "hours_to_kick": 30.2,
    "signals": [],
    "why": "Pinnacle's fair total is 46.5; FanDuel has Under 46.5 (-108). Our model projects 42.1 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2473,7 +2508,7 @@
    "market_home_margin": 6.0,
    "model_home_margin": 2.8,
    "model_weight": 0.188,
-   "hours_to_kick": 30.9,
+   "hours_to_kick": 30.6,
    "signals": [],
    "why": "Pinnacle makes Lions +6; FanDuel has +5.5 (-104). Our NFL model makes Lions +3, 3.2 pts better than the market.",
    "flags": [],
@@ -2510,7 +2545,7 @@
    "market_home_margin": 50.4,
    "model_home_margin": 48.4,
    "model_weight": 0.007,
-   "hours_to_kick": 30.9,
+   "hours_to_kick": 30.6,
    "signals": [],
    "why": "Pinnacle's fair total is 50.5; DraftKings has Over 49.5 (-105). Our model projects 48.4 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2548,7 +2583,7 @@
    "market_home_margin": 16.1,
    "model_home_margin": 17.5,
    "model_weight": 0.0,
-   "hours_to_kick": 30.9,
+   "hours_to_kick": 30.6,
    "signals": [],
    "why": "Pinnacle makes 49ers -16; DraftKings has -15.5 (-115). Our NFL model makes 49ers -17.5, 1.4 pts better than the market. PHI is without Quinyon Mitchell (CB, out); injuries are worth ~0.8 pts to them by our injury model.",
    "flags": [],
@@ -2588,7 +2623,7 @@
    "market_home_margin": 37.0,
    "model_home_margin": 47.1,
    "model_weight": 0.173,
-   "hours_to_kick": 30.9,
+   "hours_to_kick": 30.6,
    "signals": [],
    "why": "Pinnacle's fair total is 37; DraftKings has Over 38.5 (-105). Our model projects 47.1 points from both offenses' efficiency and pace.",
    "flags": [
@@ -2629,7 +2664,7 @@
    "market_home_margin": -1.4,
    "model_home_margin": -2.4,
    "model_weight": -0.0,
-   "hours_to_kick": 34.8,
+   "hours_to_kick": 34.5,
    "signals": [],
    "why": "Pinnacle makes Patriots +1.5; DraftKings has +2.5 (-102). Our NFL model makes Patriots +2.5, 1.0 pts worse than the market.",
    "flags": [],
@@ -2669,7 +2704,7 @@
    "market_home_margin": 37.7,
    "model_home_margin": 42.5,
    "model_weight": 0.293,
-   "hours_to_kick": 34.8,
+   "hours_to_kick": 34.5,
    "signals": [],
    "why": "Pinnacle's fair total is 37.5; DraftKings has Over 38.5 (-115). Our model projects 42.5 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2706,7 +2741,7 @@
    "market_home_margin": 4.7,
    "model_home_margin": 2.5,
    "model_weight": 0.052,
-   "hours_to_kick": 58.8,
+   "hours_to_kick": 58.4,
    "signals": [],
    "why": "Pinnacle makes Texans +4.5; FanDuel has +3.5 (-110). Our NFL model makes Texans +2.5, 2.2 pts better than the market.",
    "flags": [],
@@ -2745,7 +2780,7 @@
    "market_home_margin": 40.7,
    "model_home_margin": 46.6,
    "model_weight": 0.295,
-   "hours_to_kick": 58.8,
+   "hours_to_kick": 58.4,
    "signals": [],
    "why": "Pinnacle's fair total is 40.5; DraftKings has Over 41.5 (-105). Our model projects 46.6 points from both offenses' efficiency and pace.",
    "flags": [],
@@ -2780,7 +2815,7 @@
    "market_home_margin": -0.5,
    "model_home_margin": -2.2,
    "model_weight": 0.1,
-   "hours_to_kick": 2.5,
+   "hours_to_kick": 2.1,
    "signals": [
     "steam"
    ],
@@ -2799,7 +2834,7 @@
    "market": "spread",
    "league": "cfb",
    "slot": "sat",
-   "tier": "lean",
+   "tier": "pass",
    "edges": [],
    "matchup": "Memphis Tigers @ Louisiana Tech Bulldogs",
    "kickoff_utc": "2027-01-02T21:00:00Z",
@@ -2815,23 +2850,43 @@
    "open_line": -2.5,
    "confidence": 55.1,
    "ev_pct": 8.14,
-   "units": 0.5,
+   "units": 0.0,
    "price_floor": 12.0,
    "floor_text": "Good to +12 at -110",
    "fair_source": "pinnacle",
    "market_home_margin": -13.6,
    "model_home_margin": 2.2,
    "model_weight": 0.1,
-   "hours_to_kick": 6.5,
+   "hours_to_kick": 6.1,
    "signals": [],
    "why": "Pinnacle makes Louisiana Tech +13.5; FanDuel has +13.5 (-104). Our in-season power ratings have Louisiana Tech 15.8 pts better than the market. The line opened -2.5 and has moved toward Memphis.",
    "flags": [
-    "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
-    "college injuries not checked yet"
+    "our ratings are 10+ pts off the market; they may be missing a roster or QB change"
    ],
-   "inj_check": null,
+   "inj_check": {
+    "at": "2027-01-02T14:50:53Z",
+    "text": "Both starting QBs in the portal; La Tech also lost Finley, Jackson and about 15 starters. Priced: line went from -2.5 to +13.5.",
+    "hold": false,
+    "opp_out": false,
+    "sources": [
+     "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/",
+     "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/",
+     "https://vsin.com/college-football/memphis-vs-louisiana-tech-prediction-first-responder-bowl-january-2-2027/"
+    ]
+   },
    "held": false,
-   "odds_pulled_at": "2027-01-02T11:30:31.515639+00:00"
+   "odds_pulled_at": "2027-01-02T11:30:31.515639+00:00",
+   "scout": {
+    "verdict": "veto",
+    "reason": "Ratings edge is a roster that's gone: top 3 QBs, top 5 WRs, 3 OL out; Vodicka, no passes this year, starts. Pinnacle +14.",
+    "at": "2027-01-02T14:50:53Z",
+    "sources": [
+     "https://sports.yahoo.com/betting/articles/college-football-best-bets-saturday-113943606.html",
+     "https://www.newstribune.com/news/2027/jan/02/memphis-louisiana-tech-dealing-with-turmoil-ahead-of-first-responder-bowl/",
+     "https://bossierpress.com/college-football-depleted-louisiana-tech-to-face-memphis-saturday-in-first-responder-bowl/"
+    ]
+   },
+   "vetoed": true
   },
   {
    "id": "5baeead62b33b3045724e68cfa228992",
@@ -2862,15 +2917,15 @@
    "market_home_margin": -4.3,
    "model_home_margin": 14.5,
    "model_weight": 0.1,
-   "hours_to_kick": 6.5,
+   "hours_to_kick": 6.1,
    "signals": [],
    "why": "Pinnacle makes Wake Forest +4.5; DraftKings has +3.5 (-118). Our in-season power ratings have Wake Forest 18.8 pts better than the market.",
    "flags": [
     "our ratings are 10+ pts off the market; they may be missing a roster or QB change"
    ],
    "inj_check": {
-    "at": "2027-01-01T23:47:00Z",
-    "text": "Game moved to Sat 1 PM PT. No new absences: both QBs off the report; Wake RB Clark and LB Nelson out, Texas LT Goosby out; line flat.",
+    "at": "2027-01-02T14:50:53Z",
+    "text": "No new absences since the move to Saturday: Manning and Lopez not listed; Wake RB Clark and Texas LT Goosby long out; line flat at 3.5.",
     "hold": false,
     "opp_out": false,
     "sources": [
@@ -2921,7 +2976,7 @@
    "market_home_margin": 9.6,
    "model_home_margin": 1.4,
    "model_weight": 0.056,
-   "hours_to_kick": 7.0,
+   "hours_to_kick": 6.6,
    "signals": [
     "steam"
    ],
@@ -2955,22 +3010,41 @@
    "open_line": -6.5,
    "confidence": 54.5,
    "ev_pct": 3.25,
-   "units": 1.0,
+   "units": 0.5,
    "price_floor": -6.5,
    "floor_text": "Good to -6.5 at -110",
    "fair_source": "pinnacle",
    "market_home_margin": 5.9,
    "model_home_margin": 14.0,
    "model_weight": 0.1,
-   "hours_to_kick": 10.3,
+   "hours_to_kick": 10.0,
    "signals": [],
    "why": "Pinnacle makes LSU -6; DraftKings has -6.5 (-112). Our in-season power ratings have LSU 8.1 pts better than the market. SP+ agrees with our ratings on the direction.",
-   "flags": [
-    "college injuries not checked yet"
-   ],
-   "inj_check": null,
+   "flags": [],
+   "inj_check": {
+    "at": "2027-01-02T14:50:53Z",
+    "text": "LSU QB Leavitt expected to start; edge Umanmielen out, Pinnacle 7 to 6.5 since. LB Dottery uncertain. ISU lacks its C and two DL.",
+    "hold": false,
+    "opp_out": false,
+    "sources": [
+     "https://www.el-balad.com/17081839",
+     "https://www.el-balad.com/17081839",
+     "https://www.koogaprops.com/college-football/liberty-bowl-game-opt-outs"
+    ]
+   },
    "held": false,
-   "odds_pulled_at": "2027-01-02T11:30:31.515639+00:00"
+   "odds_pulled_at": "2027-01-02T11:30:31.515639+00:00",
+   "scout": {
+    "verdict": "caution",
+    "reason": "LSU without Umanmielen, W. Weeks, Benefield, TE Green and both coordinators; ratings don't know and Pinnacle only went 7 to 6.5.",
+    "at": "2027-01-02T14:50:53Z",
+    "sources": [
+     "https://audacy.com/wwl/local-sports/lsu/lsu-five-things-liberty-bowl",
+     "https://www.newstribune.com/news/2027/jan/02/flora-iowa-state-take-on-depleted-lsu-at-liberty-bowl/",
+     "https://sports.yahoo.com/college-football/articles/liberty-bowl-opt-outs-injury-215511565.html"
+    ]
+   },
+   "units_pre_scout": 1.0
   }
  ]
 }
