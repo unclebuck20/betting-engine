@@ -1,6 +1,6 @@
 {
  "meta": {
-  "built_at": "2027-01-02T14:51:23.350407+00:00",
+  "built_at": "2027-01-02T15:01:36.266822+00:00",
   "nfl_history_games": 5672,
   "cfb_history_games": 3730,
   "games": 23
@@ -476,29 +476,29 @@
    "id": "497a309c88d6879588346836f8b74c4f",
    "matchup": "Oklahoma Sooners @ Wisconsin Badgers",
    "kickoff_pt": "Sat Jan 2 9:00 AM PST",
-   "fair_source": "sharp",
-   "fair_home_margin": -0.5,
+   "fair_source": "pinnacle",
+   "fair_home_margin": 0.1,
    "best": [
     {
      "book": "lowvig",
+     "side": "away",
+     "home_line": -1.0,
+     "price": -106,
+     "ev": -0.0147
+    },
+    {
+     "book": "betmgm",
      "side": "home",
      "home_line": 1.0,
-     "price": -106,
-     "ev": -0.0269
+     "price": -110,
+     "ev": -0.0152
     },
     {
-     "book": "fanduel",
-     "side": "home",
-     "home_line": 1.5,
-     "price": -112,
-     "ev": -0.0273
-    },
-    {
-     "book": "lowvig",
+     "book": "pinnacle",
      "side": "away",
      "home_line": 1.0,
-     "price": -106,
-     "ev": -0.0282
+     "price": 101,
+     "ev": -0.0257
     }
    ]
   },
@@ -512,24 +512,24 @@
    "best": [
     {
      "book": "lowvig",
+     "side": "away",
+     "home_line": 14.0,
+     "price": 100,
+     "ev": -0.0196
+    },
+    {
+     "book": "fanduel",
      "side": "home",
      "home_line": 13.5,
-     "price": 104,
-     "ev": 0.0167
+     "price": -104,
+     "ev": -0.0224
     },
     {
      "book": "espnbet",
      "side": "home",
      "home_line": 13.5,
-     "price": 100,
-     "ev": -0.0032
-    },
-    {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": 13.5,
-     "price": 100,
-     "ev": -0.0032
+     "price": -105,
+     "ev": -0.027
     }
    ]
   },
@@ -542,25 +542,25 @@
    "fair_home_margin": -4.3,
    "best": [
     {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": 3.0,
-     "price": 107,
-     "ev": 0.0089
-    },
-    {
      "book": "lowvig",
      "side": "home",
      "home_line": 3.0,
-     "price": 107,
-     "ev": 0.0089
+     "price": 101,
+     "ev": -0.0185
+    },
+    {
+     "book": "betmgm",
+     "side": "home",
+     "home_line": 3.0,
+     "price": 100,
+     "ev": -0.0231
     },
     {
      "book": "pinnacle",
-     "side": "home",
+     "side": "away",
      "home_line": 3.0,
-     "price": -101,
-     "ev": -0.0276
+     "price": -111,
+     "ev": -0.0245
     }
    ]
   },
@@ -570,28 +570,28 @@
    "matchup": "Ohio Bobcats @ North Dakota State Bison",
    "kickoff_pt": "Sat Jan 2 1:30 PM PST",
    "fair_source": "pinnacle",
-   "fair_home_margin": 9.6,
+   "fair_home_margin": 11.6,
    "best": [
     {
-     "book": "espnbet",
-     "side": "away",
-     "home_line": -10.5,
-     "price": -115,
-     "ev": 0.0224
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": -8.5,
+     "price": -110,
+     "ev": 0.0251
     },
     {
-     "book": "betonlineag",
-     "side": "away",
-     "home_line": -10.0,
-     "price": -105,
-     "ev": 0.0137
+     "book": "betrivers",
+     "side": "home",
+     "home_line": -9.0,
+     "price": -110,
+     "ev": 0.0179
     },
     {
      "book": "lowvig",
-     "side": "away",
+     "side": "home",
      "home_line": -10.0,
      "price": -106,
-     "ev": 0.0093
+     "ev": -0.0177
     }
    ]
   },
@@ -618,7 +618,7 @@
      "ev": -0.0269
     },
     {
-     "book": "hardrockbet",
+     "book": "pinnacle",
      "side": "home",
      "home_line": -6.5,
      "price": -110,
@@ -697,13 +697,6 @@
    "fair_home_margin": -5.8,
    "best": [
     {
-     "book": "betonlineag",
-     "side": "home",
-     "home_line": 6.0,
-     "price": -105,
-     "ev": 0.0181
-    },
-    {
      "book": "fanduel",
      "side": "home",
      "home_line": 6.5,
@@ -711,11 +704,18 @@
      "ev": -0.0016
     },
     {
+     "book": "hardrockbet",
+     "side": "home",
+     "home_line": 6.5,
+     "price": -120,
+     "ev": -0.0249
+    },
+    {
      "book": "draftkings",
      "side": "home",
-     "home_line": 6.0,
+     "home_line": 5.5,
      "price": -110,
-     "ev": -0.004
+     "ev": -0.0253
     }
    ]
   }
