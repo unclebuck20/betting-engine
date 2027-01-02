@@ -46785,7 +46785,7 @@
   "held": false,
   "odds_pulled_at": "2026-12-29T17:00:34.782765+00:00",
   "published_at": "2026-12-29T17:01:03.770442+00:00",
-  "status": "live",
+  "status": "faded",
   "history": [
    [
     "2026-12-29T17:01:03.770442+00:00",
@@ -46810,15 +46810,21 @@
     -6.5,
     -112,
     "draftkings"
+   ],
+   [
+    "2027-01-02T16:01:16.584143+00:00",
+    -6.5,
+    -118,
+    "draftkings"
    ]
   ],
   "current": {
    "line": -6.5,
-   "price": -112,
+   "price": -118,
    "book": "draftkings",
    "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597371N650_1",
-   "ev_pct": 3.25,
-   "confidence": 54.5
+   "ev_pct": 1.44,
+   "confidence": 54.9
   },
   "scout": {
    "verdict": "caution",
@@ -46831,13 +46837,13 @@
    ]
   },
   "latest": {
-   "tier": "play",
-   "ev_pct": 3.25,
-   "confidence": 54.5,
+   "tier": "pass",
+   "ev_pct": 1.44,
+   "confidence": 54.9,
    "line": -6.5,
-   "price": -112,
+   "price": -118,
    "book": "draftkings",
-   "why": "Pinnacle makes LSU -6; DraftKings has -6.5 (-112). Our in-season power ratings have LSU 8.1 pts better than the market. SP+ agrees with our ratings on the direction.",
+   "why": "Pinnacle makes LSU -6; DraftKings has -6.5 (-118). Our in-season power ratings have LSU 8.0 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": []
   }
  },
@@ -47024,6 +47030,80 @@
    "why": "Pinnacle makes USC +8; DraftKings has +7.5 (-105). Our in-season power ratings have USC 14.8 pts better than the market. SP+ agrees with our ratings on the direction.",
    "flags": [
     "our ratings are 10+ pts off the market; they may be missing a roster or QB change",
+    "college injuries not checked yet"
+   ]
+  }
+ },
+ "93abbd32f55bb5a1000a9fb5cb0081dd|North Dakota State Bison": {
+  "id": "93abbd32f55bb5a1000a9fb5cb0081dd",
+  "pick_key": "93abbd32f55bb5a1000a9fb5cb0081dd|North Dakota State Bison",
+  "market": "spread",
+  "league": "cfb",
+  "slot": "sat",
+  "tier": "lean",
+  "edges": [],
+  "matchup": "Ohio Bobcats @ North Dakota State Bison",
+  "kickoff_utc": "2027-01-02T21:30:00Z",
+  "kickoff_pt": "Sat Jan 2, 1:30 PM PST",
+  "side": "North Dakota State Bison",
+  "opponent": "Ohio Bobcats",
+  "side_is_home": true,
+  "line": -8.5,
+  "price": -108,
+  "book": "draftkings",
+  "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597383N850_1",
+  "fair_line": -11.5,
+  "open_line": -10,
+  "confidence": 53.7,
+  "ev_pct": 3.42,
+  "units": 0.5,
+  "price_floor": -9.5,
+  "floor_text": "Good to -9.5 at -110",
+  "fair_source": "pinnacle",
+  "market_home_margin": 11.6,
+  "model_home_margin": 1.4,
+  "model_weight": 0.0,
+  "hours_to_kick": 5.5,
+  "signals": [],
+  "why": "Pinnacle makes North Dakota State -11.5; DraftKings has -8.5 (-108). The line opened -10 and has moved toward Ohio.",
+  "flags": [
+   "sharp price hasn't moved while every other book has; it may be stale",
+   "our ratings disagree with SP+ and the market by 10 pts; likely a roster or QB change, so no model weight",
+   "college injuries not checked yet"
+  ],
+  "inj_check": null,
+  "held": false,
+  "odds_pulled_at": "2027-01-02T16:00:34.219352+00:00",
+  "published_at": "2027-01-02T16:01:16.584143+00:00",
+  "status": "live",
+  "history": [
+   [
+    "2027-01-02T16:01:16.584143+00:00",
+    -8.5,
+    -108,
+    "draftkings"
+   ]
+  ],
+  "current": {
+   "line": -8.5,
+   "price": -108,
+   "book": "draftkings",
+   "link": "https://sportsbook.draftkings.com/?outcomes=0HC87597383N850_1",
+   "ev_pct": 3.42,
+   "confidence": 53.7
+  },
+  "scout": null,
+  "latest": {
+   "tier": "lean",
+   "ev_pct": 3.42,
+   "confidence": 53.7,
+   "line": -8.5,
+   "price": -108,
+   "book": "draftkings",
+   "why": "Pinnacle makes North Dakota State -11.5; DraftKings has -8.5 (-108). The line opened -10 and has moved toward Ohio.",
+   "flags": [
+    "sharp price hasn't moved while every other book has; it may be stale",
+    "our ratings disagree with SP+ and the market by 10 pts; likely a roster or QB change, so no model weight",
     "college injuries not checked yet"
    ]
   }
